@@ -1,0 +1,417 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.6
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Uniform Public Expression Protection Act.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to civil procedure; enacting the Uniform
+2 Public Expression Protection Act; specifying requirements
+3 and procedures for strategic lawsuits against public
+4 participation; specifying remedies; authorizing the award
+5 of fees and costs as specified; providing definitions;
+6 specifying applicability; and providing for an effective
+7 date.
+8
+9 Be It Enacted by the Legislature of the State of Wyoming:
+10
+11 Section 1. W.S. 1-44-101 through 1-44-108 are created
+12 to read:
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 1-44-101. Short title; scope and applicability;
+2 construction.
+3
+4 (a) This act shall be known and may be cited as the
+5 "Uniform Public Expression Protection Act."
+6
+7 ***********************************************************
+8 *******************
+9 STAFF COMMENT
+10
+11 In light of paragraph (b)(iii) below, which broadly
+12 references the exercise of First Amendment rights of
+13 expression, speech, and association, the Committee may wish
+14 to consider whether paragraphs (b)(i) or (ii) are necessary
+15 and, if they are, whether the term "communication" should
+16 be defined for purposes of this act.
+17
+18 ***********************************************************
+19 *******************
+20
+21 (b) Except as provided in subsection (c) of this
+22 section, this act shall apply to a cause of action asserted
+23 against a person based on the person's:
+24
+25 (i) Communication in a legislative, executive,
+26 judicial, administrative or other governmental proceeding;
+27
+28 (ii) Communication on an issue under
+29 consideration or review in a legislative, executive,
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 judicial, administrative or other governmental proceeding;
+2 or
+3
+4 (iii) Exercise of the right of freedom of speech,
+5 the right of freedom of the press, the right to assemble
+6 and petition or the right of association, as guaranteed by
+7 the United States constitution and the Wyoming
+8 constitution, on a matter of public concern or religious
+9 expression.
+10
+11 (c) This act shall not apply to a cause of action:
+12
+13 (i) Against a governmental entity or an employee
+14 or agent of a governmental entity acting or purporting to
+15 act in an official capacity;
+16
+17 (ii) By a governmental entity, or an employee or
+18 agent of a governmental entity acting in an official
+19 capacity, to enforce a law to protect against an imminent
+20 threat to public health or safety;
+21
+22 (iii) Against a person primarily engaged in the
+23 business of selling or leasing goods or services if the
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 cause of action arises out of a communication related to
+2 the person's sale or lease of goods or services; or
+3
+4 (iv) Any communication not protected by the
+5 United States constitution or the Wyoming constitution.
+6
+7 (d) This act shall be broadly construed and applied to
+8 substantively protect the exercise of the right of freedom
+9 of speech, the right of freedom of the press, the right to
+10 assemble and petition and the right of association, as
+11 guaranteed by the United States constitution and the
+12 Wyoming constitution.
+13
+14 1-44-102. Definitions.
+15
+16 (a) As used in this act:
+17
+18 (i) "Goods or services" means any good or service
+19 that does not include the creation, dissemination,
+20 exhibition or advertisement or similar promotion of a
+21 dramatic, literary, musical, political, journalistic or
+22 artistic work;
+23
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 (ii) "Governmental entity" means the state of
+2 Wyoming, the University of Wyoming, cities and towns,
+3 counties, school districts, joint powers boards, airport
+4 boards, public corporations, entities formed by a county
+5 memorial hospital, special hospital district, rural health
+6 care district or senior health care district that are
+7 wholly owned by one (1) or more governmental entities,
+8 community college districts, special districts and their
+9 governing bodies and all political subdivisions of the
+10 state, and their agencies, instrumentalities and
+11 institutions;
+12
+13 (iii) "This act" means W.S. 1-44-101 through 1-
+14 44-108.
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19
+20 The Uniform Act's language includes a definition of
+21 "person." Wyoming law already generally provides a
+22 definition of person; that definition is included below for
+23 the Committee's reference.
+24
+25 8-1-102. Definitions.
+26
+27 (a) As used in the statutes unless the legislature
+28 clearly specifies a different meaning or interpretation or
+29 the context clearly requires a different meaning:
+30
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 (vi) "Person" includes an individual,
+2 partnership, corporation, joint stock company or any other
+3 association or entity, public or private;
+4
+5 ***********************************************************
+6 *******************
+7
+8 1-44-103. Protected expression; special motion for
+9 expedited relief.
+10
+11 Not later than sixty (60) days after a party is served with
+12 a complaint, petition, crossclaim, counterclaim, third-
+13 party claim or other pleading that asserts a cause of
+14 action to which this act applies, or at a later time after
+15 a showing of good cause, the party may file a special
+16 motion for expedited relief to dismiss the cause of action
+17 or part of the cause of action.
+18
+19 1-44-104. Protected expression; stays.
+20
+21 (a) Except as otherwise provided in this section, upon
+22 the filing of a motion under W.S. 1-44-103:
+23
+24 (i) All other proceedings between the moving
+25 party and the responding party, including discovery and any
+26 pending hearing or motion, shall be stayed;
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1
+2 ***********************************************************
+3 *******************
+4 STAFF COMMENT
+5
+6 In light of W.S. 1-44-103 (above), which contemplates a
+7 party seeking to dismiss a part of the cause of action, the
+8 Committee may wish consider whether additional language in
+9 paragraph (i) is necessary to allow for proceedings
+10 unrelated to the part of the cause of action subject to an
+11 anti-SLAPP motion to proceed.
+12
+13 ***********************************************************
+14 *******************
+15
+16 (ii) On motion by the moving party, the court may
+17 stay a hearing or motion involving another party, or
+18 discovery by another party, if the hearing or ruling on the
+19 motion would adjudicate, or the discovery would relate to,
+20 an issue material to the motion filed under W.S. 1-44-103.
+21
+22 (b) A stay entered under subsection (a) of this
+23 section shall remain in effect until the entry of an order
+24 ruling on the motion filed under W.S. 1-44-103 and the
+25 expiration of the time under W.S. 1-44-107(b) for the
+26 moving party to appeal the order.
+27
+28 (c) Except as otherwise provided in this section, if a
+29 party filed an appeal from an order ruling on a motion
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 filed under W.S. 1-44-103, all proceedings between all
+2 parties in the action shall be stayed until the conclusion
+3 of the appeal.
+4
+5 (d) During a stay entered under subsection (a) of this
+6 section, the court may allow limited discovery if a party
+7 shows that specific information is necessary to establish
+8 whether a party has satisfied or failed to satisfy a burden
+9 under W.S. 1-44-106(a) and the information is not
+10 reasonably available unless discovery is allowed.
+11
+12 (e) A request for costs, attorney fees and expenses
+13 under W.S. 1-44-108 in connection with a motion filed under
+14 W.S. 1-44-103 shall not be subject to any stay under this
+15 section.
+16
+17 (f) A stay entered under this section shall not affect
+18 a party's ability to voluntarily dismiss a cause of action
+19 or a part of a cause of action or to file a motion and
+20 obtain a ruling for severing a cause of action.
+21
+22 (g) During a stay entered under this section, the
+23 court, for good cause, may hear and rule on:
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1
+2 (i) A motion raising an issue that is unrelated
+3 to the motion filed under W.S. 1-44-103;
+4
+5 (ii) A motion seeking a special or preliminary
+6 injunction to protect against an imminent threat to public
+7 health or safety.
+8
+9 1-44-105. Protected expression; hearings; proof.
+10
+11 (a) The court shall hear a motion filed under W.S. 1-
+12 44-103 not later than sixty (60) days after filing of the
+13 motion, unless the court orders a later hearing:
+14
+15 (i) To allow discovery under W.S. 1-44-104(d); or
+16
+17 (ii) For other good cause.
+18
+19 (b) If the court orders a later hearing under
+20 paragraph (a)(i) of this section, the court shall hear the
+21 motion filed under W.S. 1-44-103 not later than sixty (60)
+22 days after the court order allowing the discovery, unless
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 the court orders a later hearing for the purposes specified
+2 under paragraph (a)(ii) of this section.
+3
+4 (c) In ruling on a motion filed under W.S. 1-44-103,
+5 the court shall consider the pleadings, the motion, any
+6 reply or response to the motion and any evidence that could
+7 be considered in ruling on a motion for summary judgment
+8 under the Wyoming Rules of Civil Procedure.
+9
+10 1-44-106. Protected expression; dismissal of a cause
+11 of action.
+12
+13 (a) In ruling on a motion filed under W.S. 1-44-103,
+14 the court shall dismiss with prejudice a cause of action,
+15 or a part of a cause of action to which the motion filed
+16 under W.S. 1-44-103 applies, if:
+17
+18 (i) The moving party establishes under W.S. 1-44-
+19 101(b) that this act applies;
+20
+21 (ii) The responding party fails to establish
+22 under W.S. 1-44-101(c) that this act does not apply; and
+23
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 (iii) Either:
+2
+3 (A) The responding party fails to establish
+4 a prima facie case as to each element of the cause of
+5 action; or
+6
+7 (B) The moving party establishes that:
+8
+9 (I) The responding party failed to
+10 state a cause of action upon which relief can be granted;
+11 or
+12
+13 (II) There is no genuine issue as to
+14 any material fact and the moving party is entitled to
+15 judgment as a matter of law on the cause of action or part
+16 of the cause of action.
+17
+18 (b) A voluntary dismissal without prejudice of a
+19 responding party's cause of action, or part of a cause of
+20 action, that is the subject of a motion under W.S. 1-44-103
+21 shall not affect a moving party's right to obtain a ruling
+22 on the motion filed under W.S. 1-44-103 and seek costs,
+23 attorney fees and expenses under W.S. 1-44-108.
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1
+2 (c) A voluntary dismissal with prejudice of a
+3 responding party's cause of action, or part of a cause of
+4 action, that is the subject of a motion filed under W.S. 1-
+5 44-103 shall establish for purposes of W.S. 1-44-108 that
+6 the moving party prevailed on the motion filed under W.S.
+7 1-44-103.
+8
+9 1-44-107. Protected expression; ruling; appeal.
+10
+11 (a) The court shall rule on a motion filed under W.S.
+12 1-44-103 not later than sixty (60) days after a hearing is
+13 held under W.S. 1-44-105.
+14
+15 (b) A moving party may appeal as a matter of right
+16 from an order denying, in whole or in part, a motion filed
+17 under W.S. 1-44-103, provided that the appeal shall be
+18 filed not later than thirty (30) days after entry of the
+19 order.
+20
+21 1-44-108. Protected expression; costs, attorney fees
+22 and expenses.
+23
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 (a) On a motion filed under W.S. 1-44-103, the court
+2 shall award costs, reasonable attorney fees and reasonable
+3 litigation expenses related to the motion to:
+4
+5 (i) The moving party if the moving party prevails
+6 on the motion; or
+7
+8 (ii) The responding party if the responding party
+9 prevails on the motion and the court finds that the motion
+10 was frivolous or filed solely with the intent to delay the
+11 proceeding.
+12
+13 Section 2. This act shall apply to all causes of
+14 action filed on and after the effective date of this act.
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19
+20 The language of the uniform act includes a severability
+21 clause. This language is unnecessary given W.S. 8-1-
+22 103(a)(viii), which applies to all enacted laws.
+23
+24 8-1-103. Rules of construction for statutes.
+25
+26 (a) The construction of all statutes of this state
+27 shall be by the following rules, unless that construction
+28 is plainly contrary to the intent of the legislature:
+29
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0050
+Working Draft
+0.6
+1 (viii) If any provision of any act enacted by
+2 the Wyoming legislature or its application to any person or
+3 circumstance is held invalid, the invalidity does not
+4 affect other provisions or applications of the act which
+5 can be given effect without the invalid provision or
+6 application, and to this end the provisions of any such act
+7 are severable;
+8
+9 ***********************************************************
+10 *******************
+11
+12 Section 3. This act is effective July 1, 2027.
+13
+14 (END)
+14 [Bill Number]

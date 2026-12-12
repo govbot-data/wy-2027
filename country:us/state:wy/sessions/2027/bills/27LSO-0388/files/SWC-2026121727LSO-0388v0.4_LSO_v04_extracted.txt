@@ -1,0 +1,1145 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Omnibus water bill-construction.
+Sponsored by: Select Water Committee
+A BILL
+for
+1 AN ACT relating to water development projects; authorizing
+2 construction of designated water projects; describing
+3 projects; specifying terms and conditions of funding for
+4 projects; providing grants; providing loans; providing
+5 appropriations; amending amounts and terms of
+6 appropriations for specified prior projects; amending the
+7 sponsor's contingency fund; amending commission contracting
+8 terms; and providing for an effective date.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 Section 1. W.S. 99-3-3201 through 99-3-3204 are
+13 created to read:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 ARTICLE 32
+3 2027 CONSTRUCTION PROJECTS
+4
+5 99-3-3201. Definitions.
+6
+7 The definitions in W.S. 99-3-101 apply to this article.
+8
+9 99-3-3202. General authorization.
+10
+11 The provisions of W.S. 99-3-102 apply to this article.
+12
+13 99-3-3203. Level III construction projects – new
+14 development.
+15
+16 (a) Authorization is granted for the Level III new
+17 development construction projects identified in this
+18 section subject to the general conditions specified in W.S.
+19 99-3-103, provided that W.S. 99-3-103(a)(iii) shall not
+20 apply to the projects identified in this section unless
+21 required by W.S. 41-2-121.
+22
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (b) Project – Colorado River Basin Precipitation
+2 Enhancement Project: Wind River and Sierra Madre mountain
+3 ranges 2028 (ground-based):
+4
+5 (i) Project sponsor: The state of Wyoming;
+6
+7 (ii) Project purpose: To enhance the winter
+8 snowpack in the Wind River and Sierra Madre mountain
+9 ranges;
+10
+11 (iii) Project description: Conduct a ground-
+12 based operational winter snowpack augmentation program
+13 during the 2027-2028 season;
+14
+15 (iv) Total project budget: Nine hundred thousand
+16 dollars ($900,000.00);
+17
+18 (v) Appropriation: There is appropriated from
+19 water development account I to the Wyoming water
+20 development office three hundred twenty-five thousand
+21 dollars ($325,000.00) or as much thereof as is necessary to
+22 carry out the purpose of this subsection. Unexpended funds
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 appropriated under this subsection shall revert to water
+2 development account I on July 1, 2029;
+3
+4 (vi) Special conditions:
+5
+6 (A) The state of Wyoming shall participate
+7 in actual project operations costs up to an amount not to
+8 exceed three hundred twenty-five thousand dollars
+9 ($325,000.00);
+10
+11 (B) Prior to commencing project operations,
+12 the Wyoming water development office shall acquire funding
+13 commitments from other Colorado River basin water users or
+14 other interested parties for actual project operations
+15 costs that exceed the appropriation;
+16
+17 (C) If the project is cancelled, the
+18 Wyoming water development office is authorized to use the
+19 appropriated funds to remove weather modification equipment
+20 and reclaim project sites.
+21
+22 (c) Project – Gillette Regional Extensions Phase VII
+23 Project 2027:
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 (i) Project sponsor: City of Gillette;
+3
+4 (ii) Project purpose: Municipal and rural
+5 domestic water supply;
+6
+7 (iii) Project description: Design and pre-
+8 construction of a water transmission pipeline, structures
+9 and appurtenances necessary to make the project function in
+10 the manner intended;
+11
+12 (iv) Total project budget: Two hundred forty-
+13 seven thousand dollars ($247,000.00);
+14
+15 (v) Project grant: The state of Wyoming shall
+16 grant to the sponsor from water development account I
+17 through the commission for the design and pre-construction
+18 of the project an amount not to exceed one hundred twenty-
+19 three thousand five hundred dollars ($123,500.00) or fifty
+20 percent (50%) of these actual development costs, whichever
+21 is less;
+22
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (vi) Appropriations: There is appropriated from
+2 water development account I to the commission one hundred
+3 twenty-three thousand five hundred dollars ($123,500.00) or
+4 as much thereof as is necessary to carry out the purpose of
+5 this subsection. Unexpended funds appropriated under this
+6 subparagraph shall revert to water development account I on
+7 July 1, 2032;
+8
+9 (vii) Special conditions: The sponsor is
+10 responsible for acquiring fifty percent (50%) of the total
+11 project budget from other sources.
+12
+13 (d) Project – Pavillion Well No. 9 Completion 2027:
+14
+15 (i) Project sponsor: Town of Pavillion;
+16
+17 (ii) Project purpose: Municipal and rural
+18 domestic water supply;
+19
+20 (iii) Project description: Design and
+21 construction of a well connection, well treatment, pumping
+22 facilities, transmission pipelines, structures and
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 appurtenances necessary to make the project function in the
+2 manner intended;
+3
+4 (iv) Total project budget: Eight hundred fifty-
+5 four thousand six hundred dollars ($854,600.00);
+6
+7 (v) Project grant: The state of Wyoming shall
+8 grant to the sponsor from water development account I
+9 through the commission for the design, permit procurement,
+10 project land procurement, construction engineering and
+11 construction of the project an amount not to exceed four
+12 hundred twenty-seven thousand three hundred dollars
+13 ($427,300.00) or fifty percent (50%) of these actual
+14 development costs, whichever is less;
+15
+16 (vi) Appropriation: There is appropriated from
+17 water development account I to the commission four hundred
+18 twenty-seven thousand three hundred dollars ($427,300.00)
+19 or as much thereof as is necessary to carry out the purpose
+20 of this subsection. Unexpended funds appropriated under
+21 this subsection shall revert to water development account I
+22 on July 1, 2032;
+23
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (vii) Special conditions:
+2
+3 (A) The sponsor is responsible for
+4 acquiring fifty percent (50%) of the total project budget
+5 from other sources;
+6
+7 (B) The sponsor is responsible for
+8 acquiring one hundred percent (100%) of the total well
+9 purchase price from other sources;
+10
+11 (C) The sponsor shall purchase the well
+12 drilled during the level II study for a price not to exceed
+13 fifty percent (50%) of the well's actual construction
+14 costs. The sponsor shall purchase the well with a lump sum
+15 payment.
+16
+17 (e) Project - Small Water Development Projects – New
+18 Development 2027:
+19
+20 (i) Project sponsor: Eligible public entities;
+21
+22 (ii) Project purpose: Multi-purpose -
+23 agriculture, recreation and environmental;
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 (iii) Project description: Small dams,
+3 windmills, springs, guzzlers and other water collection,
+4 storage and drinking systems, pipelines, etc., to impound,
+5 develop and convey water for livestock, wildlife,
+6 irrigation, environmental and recreational purposes;
+7
+8 (iv) Total project budget: Two million dollars
+9 ($2,000,000.00);
+10
+11 (v) Project grant: The state of Wyoming shall
+12 grant to sponsors of small water development projects from
+13 water development account I through the commission for the
+14 design, permit procurement, project land procurement,
+15 construction engineering and construction of the project a
+16 total amount not to exceed one million dollars
+17 ($1,000,000.00) or fifty percent (50%) of the actual
+18 development costs of the small water development projects,
+19 whichever is less;
+20
+21 (vi) Appropriation: There is appropriated from
+22 water development account I to the commission one million
+23 dollars ($1,000,000.00) or as much thereof as is necessary
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 to carry out the purpose of this subsection. Unexpended
+2 funds appropriated under this subsection shall revert to
+3 water development account I on July 1, 2032;
+4
+5 (vii) Definition: "Small water development
+6 project" means a project where the maximum financial
+7 contribution from the commission is thirty-five thousand
+8 dollars ($35,000.00) or less;
+9
+10 (viii) Special conditions:
+11
+12 (A) The commission may grant a sponsor
+13 fifty percent (50%) of the design, permit procurement,
+14 project land procurement, construction engineering and
+15 construction cost of a small water development project. No
+16 grant shall be more than thirty-five thousand dollars
+17 ($35,000.00);
+18
+19 (B) The small water development project
+20 sponsors shall substantiate the public benefit that will be
+21 derived from proposed small water development projects;
+22
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (C) The commission may make monthly
+2 progress payments for not more than fifty percent (50%) of
+3 eligible monthly project expenses;
+4
+5 (D) The small water development project
+6 engineer or an appropriate land management or resource
+7 management entity, other than the small water development
+8 project sponsor, shall certify that the small water
+9 development project operates and functions as intended. The
+10 small water development project sponsor shall comply with
+11 all applicable local, state and federal laws and
+12 regulations in the design, construction, operation and
+13 maintenance of any small water development project. The
+14 commission may withhold payment of, or require repayment
+15 of, grant funds from a sponsor that fails to comply with
+16 this subsection;
+17
+18 (E) The establishment of criteria and
+19 administrative procedures for the development of small
+20 water development projects under this subsection and
+21 decisions of the commission relating to the
+22 recommendations, prioritization or disqualification of
+23 small water development projects are specifically exempt
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 from the provisions of the Wyoming Administrative Procedure
+2 Act including judicial review under W.S. 16-3-114 and 16-3-
+3 115;
+4
+5 (F) W.S. 16-6-116 shall not apply to a
+6 small water development project unless the project sponsor
+7 determines the small water development project meets the
+8 definition of a "public work" as defined in W.S. 16-6-
+9 101(a)(ix).
+10
+11 99-3-3204. Level III construction projects –
+12 rehabilitation.
+13
+14 (a) Authorization is granted for the Level III
+15 rehabilitation construction projects identified in this
+16 section subject to the general conditions specified in W.S.
+17 99-3-104, provided that W.S. 99-3-104(a)(iii) shall not
+18 apply to the projects identified in this section unless
+19 required by W.S. 41-2-121.
+20
+21 (b) Project – Cody Canal ID Diamond Creek Check-Spill
+22 Structure 2027:
+23
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (i) Project sponsor: Cody Canal Irrigation
+2 District;
+3
+4 (ii) Project purpose: Agricultural water supply;
+5
+6 (iii) Project description: Design and pre-
+7 construction of a control structure, automation,
+8 measurement and appurtenances necessary to make the project
+9 function in the manner intended;
+10
+11 (iv) Total project budget: One hundred fourteen
+12 thousand dollars ($114,000.00);
+13
+14 (v) Project grant: The state of Wyoming shall
+15 grant to the sponsor from water development account II
+16 through the commission for the design and pre-construction
+17 of the project an amount not to exceed fifty-seven thousand
+18 dollars ($57,000.00) or fifty percent (50%) of these actual
+19 development costs, whichever is less;
+20
+21 (vi) Project loan: The state of Wyoming shall
+22 loan to the sponsor from water development account II
+23 through the commission for the design and pre-construction
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 of the project an amount not to exceed fifty-seven thousand
+2 dollars ($57,000.00) or fifty percent (50%) of these actual
+3 development costs, whichever is less, for a term of twenty
+4 (20) years from the date the commission determines that
+5 project benefits accrue to the sponsor, at an annual
+6 interest rate of four percent (4%);
+7
+8 (vii) Appropriation: There is appropriated from
+9 water development account II to the commission one hundred
+10 fourteen thousand dollars ($114,000.00) or as much thereof
+11 as is necessary to carry out the purpose of this
+12 subsection. Unexpended funds appropriated under this
+13 subsection shall revert to water development account II on
+14 July 1, 2032.
+15
+16 (c) Project – Elk Water Users ID Bench Lateral Phase
+17 I 2027:
+18
+19 (i) Project sponsor: Elk Water Users Irrigation
+20 District;
+21
+22 (ii) Project purpose: Agricultural water supply;
+23
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (iii) Project description: Design and pre-
+2 construction of pipelines, structures and appurtenances
+3 necessary to make the project function in the manner
+4 intended;
+5
+6 (iv) Total project budget: Two hundred sixty-
+7 five thousand two hundred dollars ($265,200.00);
+8
+9 (v) Project grant: The state of Wyoming shall
+10 grant to the sponsor from water development account II
+11 through the commission for the design and pre-construction
+12 of the project an amount not to exceed one hundred thirty-
+13 two thousand six hundred dollars ($132,600.00) or fifty
+14 percent (50%) of these actual development costs, whichever
+15 is less;
+16
+17 (vi) Project loan: The state of Wyoming shall
+18 loan to the sponsor from water development account II
+19 through the commission for the design and pre-construction
+20 of the project an amount not to exceed one hundred thirty-
+21 two thousand six hundred dollars ($132,600.00) or fifty
+22 percent (50%) of these actual development costs, whichever
+23 is less, for a term of thirty (30) years from the date the
+15 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 commission determines that project benefits accrue to the
+2 sponsor, at an annual interest rate of four percent (4%);
+3
+4 (vii) Appropriation: There is appropriated from
+5 water development account II to the commission two hundred
+6 sixty-five thousand two hundred dollars ($265,200.00) or as
+7 much thereof as is necessary to carry out the purpose of
+8 this subsection. Unexpended funds appropriated under this
+9 subsection shall revert to water development account II on
+10 July 1, 2032.
+11
+12 (d) Project – Hartville Transmission Line Project
+13 2027:
+14
+15 (i) Project sponsor: Town of Hartville;
+16
+17 (ii) Project purpose: Municipal and rural
+18 domestic water supply;
+19
+20 (iii) Project description: Design and pre-
+21 construction of water transmission pipelines, structures
+22 and appurtenances necessary to make the project function in
+23 the manner intended;
+16 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 (iv) Total project budget: Three hundred
+3 seventy-three thousand dollars ($373,000.00);
+4
+5 (v) Project grant: The state of Wyoming shall
+6 grant to the sponsor from water development account II
+7 through the commission for the design and pre-construction
+8 of the project an amount not to exceed one hundred eighty-
+9 six thousand five hundred dollars ($186,500.00) or fifty
+10 percent (50%) of these actual development costs, whichever
+11 is less;
+12
+13 (vi) Appropriation: There is appropriated from
+14 water development account II to the commission one hundred
+15 eighty-six thousand five hundred dollars ($186,500.00) or
+16 as much thereof as is necessary to carry out the purpose of
+17 this subsection. Unexpended funds appropriated under this
+18 subsection shall revert to water development account II on
+19 July 1, 2032;
+20
+21 (vii) Special conditions: The sponsor is
+22 responsible for acquiring fifty percent (50%) of the total
+23 project budget from other sources.
+17 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 (e) Project – Horse Creek CD Malcolm Pipeline
+3 Replacement 2027:
+4
+5 (i) Project sponsor: Horse Creek Conservation
+6 District;
+7
+8 (ii) Project purpose: Agricultural water supply;
+9
+10 (iii) Project description: Design and
+11 construction of pipelines, structures and appurtenances
+12 necessary to make the project function in the manner
+13 intended;
+14
+15 (iv) Total project budget: One million three
+16 hundred thirteen thousand dollars ($1,313,000.00);
+17
+18 (v) Project funding option one (1):
+19
+20 (A) Project grant: The state of Wyoming may
+21 grant to the sponsor from water development account II
+22 through the commission for the design, permit procurement,
+23 project land procurement, construction engineering and
+18 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 construction of the project an amount not to exceed nine
+2 hundred eighty-four thousand seven hundred fifty dollars
+3 ($984,750.00) or seventy-five percent (75%) of these actual
+4 development costs, whichever is less;
+5
+6 (B) Project loan: The state of Wyoming may
+7 loan to the sponsor from water development account II
+8 through the commission for the design, permit procurement,
+9 project land procurement, construction engineering and
+10 construction of the project an amount not to exceed three
+11 hundred twenty-eight thousand two hundred fifty dollars
+12 ($328,250.00) or twenty-five percent (25%) of these actual
+13 development costs, whichever is less, for a term of twenty
+14 (20) years from the date the commission determines that
+15 project benefits accrue to the sponsor, at an annual
+16 interest rate of four percent (4%).
+17
+18 (vi) Project funding option two (2):
+19
+20 (A) Project grant: The state of Wyoming may
+21 grant to the sponsor from water development account II
+22 through the commission for the design, permit procurement,
+23 project land procurement, construction engineering and
+19 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 construction of the project an amount not to exceed six
+2 hundred fifty-six thousand five hundred dollars
+3 ($656,500.00) or fifty percent (50%) of these actual
+4 development costs, whichever is less;
+5
+6 (B) Project loan: The state of Wyoming may
+7 loan to the sponsor from water development account II
+8 through the commission for the design, permit procurement,
+9 project land procurement, construction engineering and
+10 construction of the project an amount not to exceed six
+11 hundred fifty-six thousand five hundred dollars
+12 ($656,500.00) or fifty percent (50%) of these actual
+13 development costs, whichever is less, for a term of twenty
+14 (20) years from the date the commission determines that
+15 project benefits accrue to the sponsor, at an annual
+16 interest rate of four percent (4%).
+17
+18 (vii) Appropriation: There is appropriated from
+19 water development account II to the commission one million
+20 three hundred thirteen thousand dollars ($1,313,000.00) or
+21 as much thereof as is necessary to carry out the purpose of
+22 this subsection. Unexpended funds appropriated under this
+20 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 subsection shall revert to water development account II on
+2 July 1, 2032;
+3
+4 (viii) Special conditions:
+5
+6 (A) The sponsor shall be required to inform
+7 the Wyoming water development office of the source and
+8 amount of funding of the total project budget that will
+9 come from other sources before entering into a project
+10 agreement with the commission;
+11
+12 (B) The sponsor shall be required to inform
+13 the Wyoming water development office of the preferred
+14 funding option under paragraph (v) or (vi) of this
+15 subsection before entering into a project agreement with
+16 the commission;
+17
+18 (C) The commission shall make the final
+19 determination as to which funding option under paragraph
+20 (v) or (vi) of this subsection is appropriate for the
+21 project, including grant and loan amounts, based on the
+22 amount of funding from other sources acquired by the
+23 sponsor;
+21 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 (D) W.S. 99-3-104(a)(i) shall not apply to
+3 any loan granted to the sponsor under subsection (e)(vi)(B)
+4 of this section.
+5
+6 (f) Project – Pioneer Canal Lake Hattie ID Big
+7 Laramie Improvements 2027:
+8
+9 (i) Project sponsor: Pioneer Canal Lake Hattie
+10 Irrigation District;
+11
+12 (ii) Project purpose: Agricultural water supply;
+13
+14 (iii) Project description: Design and pre-
+15 construction of control structures, automation, monitoring
+16 and appurtenances necessary to make the project function in
+17 the manner intended;
+18
+19 (iv) Total project budget: Two hundred nineteen
+20 thousand six hundred dollars ($219,600.00);
+21
+22 (v) Project grant: The state of Wyoming shall
+23 grant to the sponsor from water development account II
+22 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 through the commission for the design and pre-construction
+2 of the project an amount not to exceed fifty-four thousand
+3 nine hundred dollars ($54,900.00) or twenty-five percent
+4 (25%) of these actual development costs, whichever is less;
+5
+6 (vi) Project loan: The state of Wyoming shall
+7 loan to the sponsor from water development account II
+8 through the commission for the design and pre-construction
+9 of the project an amount not to exceed one hundred sixty-
+10 four thousand seven hundred dollars ($164,700.00) or
+11 seventy-five percent (75%) of these actual development
+12 costs, whichever is less, for a term of ten (10) years from
+13 the date the commission determines that project benefits
+14 accrue to the sponsor, at an annual interest rate of four
+15 percent (4%);
+16
+17 (vii) Appropriation: There is appropriated from
+18 water development account II to the commission two hundred
+19 nineteen thousand six hundred dollars ($219,600.00) or as
+20 much thereof as is necessary to carry out the purpose of
+21 this subsection. Unexpended funds appropriated under this
+22 subsection shall revert to water development account II on
+23 July 1, 2032.
+23 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 (g) Project - Small Water Development Projects –
+3 Rehabilitation 2027:
+4
+5 (i) Project sponsor: Eligible public entities;
+6
+7 (ii) Project purpose: Multi-purpose -
+8 agriculture, recreation and environmental;
+9
+10 (iii) Project description: Rehabilitation and
+11 replacement of small dams, windmills, springs, guzzlers and
+12 other water collection, storage and drinking systems,
+13 pipelines, etc., to impound, develop and convey water for
+14 livestock, wildlife, irrigation, environmental and
+15 recreational purposes;
+16
+17 (iv) Total project budget: One million dollars
+18 ($1,000,000.00);
+19
+20 (v) Project grant: The state of Wyoming shall
+21 grant to sponsors of small water development projects from
+22 water development account II through the commission for the
+23 design, permit procurement, project land procurement,
+24 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 construction engineering and construction of small water
+2 development projects a total amount not to exceed five
+3 hundred thousand dollars ($500,000.00) or fifty percent
+4 (50%) of the actual development costs of the small water
+5 development projects, whichever is less;
+6
+7 (vi) Appropriation: There is appropriated from
+8 water development account II to the commission five hundred
+9 thousand dollars ($500,000.00) or as much thereof as is
+10 necessary to carry out the purpose of this subsection.
+11 Unexpended funds appropriated under this subsection shall
+12 revert to water development account II on July 1, 2032;
+13
+14 (vii) Definition: "Small water development
+15 project" means a project where the maximum financial
+16 contribution from the commission is thirty-five thousand
+17 dollars ($35,000.00) or less;
+18
+19 (viii) Special conditions:
+20
+21 (A) The commission may grant a sponsor
+22 fifty percent (50%) of the design, permit procurement,
+23 project land procurement, construction engineering and
+25 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 construction cost of a small water development project. No
+2 grant shall be more than thirty-five thousand dollars
+3 ($35,000.00);
+4
+5 (B) The small water development project
+6 sponsors shall substantiate the public benefit that will be
+7 derived from proposed small water development projects;
+8
+9 (C) The commission may make monthly
+10 progress payments for not more than fifty percent (50%) of
+11 eligible monthly project expenses;
+12
+13 (D) The small water development project
+14 engineer or an appropriate land management or resource
+15 management entity, other than the small water development
+16 project sponsor, shall certify that the small water
+17 development project operates and functions as intended. The
+18 small water development project sponsor shall comply with
+19 all applicable local, state and federal laws and
+20 regulations in the design, construction, operation and
+21 maintenance of any small water development project. The
+22 commission may withhold payment of, or require repayment
+26 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 of, grant funds from a sponsor that fails to comply with
+2 this subsection;
+3
+4 (E) The establishment of criteria and
+5 administrative procedures for the development of small
+6 water development projects under this subsection and
+7 decisions of the commission relating to the
+8 recommendations, prioritization or disqualification of
+9 small water development projects are specifically exempt
+10 from the provisions of the Wyoming Administrative Procedure
+11 Act including judicial review under W.S. 16-3-114 and 16-3-
+12 115;
+13
+14 (F) W.S. 16-6-116 shall not apply to a
+15 small water development project unless the project sponsor
+16 determines the small water development project meets the
+17 definition of a "public work" as defined in W.S. 16-6-
+18 101(a)(ix).
+19
+20 (h) Project – Town of Chugwater Water Storage Tank
+21 2027:
+22
+23 (i) Project sponsor: Town of Chugwater;
+27 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 (ii) Project purpose: Municipal water supply;
+3
+4 (iii) Project description: Design and
+5 construction of tank, structures and appurtenances
+6 necessary to make the project function in the manner
+7 intended;
+8
+9 (iv) Total project budget: One million one
+10 hundred two thousand dollars ($1,102,000.00);
+11
+12 (v) Project grant: The state of Wyoming shall
+13 grant to the sponsor from water development account II
+14 through the commission for the design, permit procurement,
+15 project land procurement, construction engineering and
+16 construction of the project an amount not to exceed five
+17 hundred fifty-one thousand dollars ($551,000.00) or fifty
+18 percent (50%) of these actual development costs, whichever
+19 is less;
+20
+21 (vi) Appropriation: There is appropriated from
+22 water development account II to the commission five hundred
+23 fifty-one thousand dollars ($551,000.00) or as much thereof
+28 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 as is necessary to carry out the purpose of this
+2 subsection. Unexpended funds appropriated under this
+3 subsection shall revert to water development account II on
+4 July 1, 2032;
+5
+6 (vii) Special conditions: The sponsor is
+7 responsible for acquiring fifty percent (50%) of the total
+8 project budget from other sources.
+9
+10 (j) Project – Wheatland ID Wheatland No. 2 Reservoir
+11 Outlet Pipes 2027:
+12
+13 (i) Project sponsor: Wheatland Irrigation
+14 District;
+15
+16 (ii) Project purpose: Agricultural water supply;
+17
+18 (iii) Project description: Design and
+19 construction of reservoir outlet pipes, structures and
+20 appurtenances necessary to make the project function in the
+21 manner intended;
+22
+29 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (iv) Total project budget: One million sixty-
+2 seven thousand dollars ($1,067,000.00);
+3
+4 (v) Project grant: The state of Wyoming shall
+5 grant to the sponsor from water development account II
+6 through the commission for the design, permit procurement,
+7 project land procurement, construction engineering and
+8 construction of the project an amount not to exceed five
+9 hundred thirty-three thousand five hundred dollars
+10 ($533,500.00) or fifty percent (50%) of these actual
+11 development costs, whichever is less;
+12
+13 (vi) Appropriation: There is appropriated from
+14 water development account II to the commission five hundred
+15 thirty-three thousand five hundred dollars ($533,500.00) or
+16 as much thereof as is necessary to carry out the purpose of
+17 this subsection. Unexpended funds appropriated under this
+18 subsection shall revert to water development account II on
+19 July 1, 2032;
+20
+21 (vii) Special conditions: The sponsor is
+22 responsible for acquiring fifty percent (50%) of the total
+23 project budget from other sources.
+30 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 Section 2. W.S. 99-3-1106(a)(vii), 99-3-2504(g)(vii),
+3 (j)(vii), 99-3-2904(g)(iv), (v), by creating a new
+4 paragraph (vi), by amending and renumbering (vi) as (vii)
+5 and by amending and renumbering (vii) as (viii),
+6 99-3-3003(b)(iii) through (vi) and 99-3-3104(k)(iii)
+7 through (vi), (q)(iv) through (vi) and (s)(iii) through
+8 (vi) are amended to read:
+9
+10 99-3-1106. Sponsor's Contingency Funds.
+11
+12 (a) Project – Sponsor's Contingency Fund – New
+13 Development:
+14
+15 (vii) Appropriation: There is appropriated from
+16 water development account I to the commission seven million
+17 dollars ($7,000,000.00) or as much thereof as is necessary
+18 to carry out the purpose of this subsection. Unexpended
+19 funds appropriated under this subsection shall revert to
+20 water development account I on July 1, 2027 2030; and
+21
+22 99-3-2504. Level III construction projects –
+23 rehabilitation.
+31 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 (g) Project – Enterprise Watershed Improvement
+3 District Canal Lining 2020:
+4
+5 (vii) Appropriation: There is appropriated from
+6 water development account II to the commission six hundred
+7 ten thousand dollars ($610,000.00) or as much thereof as is
+8 necessary to carry out the purpose of this subsection.
+9 Unexpended funds appropriated under this subsection shall
+10 revert to water development account II on July 1, 2027
+11 2028.
+12
+13 (j) Project – Laramie Valley Diversion Structure
+14 2020:
+15
+16 (vii) Appropriation: There is appropriated from
+17 water development account II to the commission one million
+18 eight hundred fifty thousand dollars ($1,850,000.00) or as
+19 much thereof as is necessary to carry out the purpose of
+20 this subsection. Unexpended funds appropriated under this
+21 subsection shall revert to water development account II on
+22 July 1, 2027 2028.
+23
+32 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 99-3-2904. Level III construction projects -
+2 rehabilitation.
+3
+4 (g) Project – Hanover ID Bighorn River Flume
+5 Replacement 2024:
+6
+7 (iv) Total project budget: Three million dollars
+8 ($3,000,000.00) Four million seven hundred seventy-nine
+9 thousand dollars ($4,779,000.00);
+10
+11 (v) Project grant: The state of Wyoming shall
+12 grant to the sponsor from water development account II
+13 through the commission for the design, permit procurement,
+14 project land procurement, construction engineering and
+15 construction of the project an amount not to exceed one
+16 million five hundred thousand dollars ($1,500,000.00) two
+17 million two hundred thirty-one thousand dollars
+18 ($2,231,000.00) or fifty percent (50%) of these actual
+19 development costs, whichever is less;
+20
+21 (vi) Project loan: The state of Wyoming shall
+22 loan to the sponsor from water development account II
+23 through the commission for the design, permit procurement,
+33 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 project land procurement, construction engineering and
+2 construction of the project an amount not to exceed five
+3 hundred twenty-three thousand dollars ($523,000.00) or
+4 fifty (50%) of these actual development costs, whichever is
+5 less, for a term of twenty (20) years from the date the
+6 commission determines that project benefits accrue to the
+7 sponsor, at an annual interest rate of four percent (4%);
+8
+9 (vi) (vii) Appropriation: There is appropriated
+10 from water development account II to the commission one
+11 million five hundred thousand dollars ($1,500,000.00) two
+12 million seven hundred fifty-four thousand dollars
+13 ($2,754,000.00) or as much thereof as is necessary to carry
+14 out the purpose of this subsection. Unexpended funds
+15 appropriated under this subsection shall revert to water
+16 development account II on July 1, 2029;
+17
+18 (vii) (viii) Special conditions:
+19
+20 (A) The sponsor is responsible for
+21 acquiring fifty percent (50%) any portion of the total
+22 project budget that exceeds the appropriation under this
+23 subsection from other sources;
+34 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1
+2 (B) The appropriation of funds for this
+3 project is contingent upon the transfer of funds to water
+4 development account II as described in section 4 of this
+5 act or a transfer from another funding source.
+6
+7 99-3-3003. Level III construction projects – new
+8 development.
+9
+10 (b) Project – Big Horn Regional JPB South
+11 Transmission Project 2025:
+12
+13 (iii) Project description: Design, and pre-
+14 construction and construction of water transmission
+15 pipelines, structures and appurtenances necessary to make
+16 the project function in the manner intended;
+17
+18 (iv) Total project budget: Eight hundred ten
+19 thousand dollars ($810,000.00) Six million five hundred
+20 seventy-four thousand dollars ($6,574,000.00);
+21
+22 (v) Project grant: The state of Wyoming shall
+23 grant to the sponsor from water development account I
+35 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 through the commission for the design, permit procurement,
+2 project land procurement, and pre-construction,
+3 construction engineering and construction of the project an
+4 amount not to exceed four hundred five thousand dollars
+5 ($405,000.00) three million two hundred eighty-seven
+6 thousand dollars ($3,287,000.00) or fifty percent (50%) of
+7 these actual development costs, whichever is less;
+8
+9 (vi) Appropriations: There is appropriated from
+10 water development account I to the commission four hundred
+11 five thousand dollars ($405,000.00) three million two
+12 hundred eighty-seven thousand dollars ($3,287,000.00) or as
+13 much thereof as is necessary to carry out the purpose of
+14 this subsection. Unexpended funds appropriated under this
+15 subsection shall revert to water development account I on
+16 July 1, 2030;
+17
+18 99-3-3104. Level III construction projects –
+19 rehabilitation.
+20
+21 (k) Project – Greybull Tank and Phase I Pipeline
+22 2026:
+23
+36 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (iii) Project description: Design, and pre-
+2 construction and construction of water transmission
+3 pipelines, structures and appurtenances and design and
+4 construction of tank, structures and appurtenances
+5 necessary to make the project function in the manner
+6 intended;
+7
+8 (iv) Total project budget: Three million one
+9 hundred sixty-four thousand dollars ($3,164,000.00) Ten
+10 million four hundred twenty thousand dollars
+11 ($10,420,000.00);
+12
+13 (v) Project grant: The state of Wyoming shall
+14 grant to the sponsor from water development account II
+15 through the commission for the design, permit procurement,
+16 project land procurement, construction engineering and
+17 construction of the project an amount not to exceed one
+18 million five hundred eighty-two thousand dollars
+19 ($1,582,000.00) five million two hundred ten thousand
+20 dollars ($5,210,000.00) or fifty percent (50%) of these
+21 actual development costs, whichever is less;
+22
+37 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (vi) Appropriation: There is appropriated from
+2 water development account II to the commission one million
+3 five hundred eighty-two thousand dollars ($1,582,000.00)
+4 five million two hundred ten thousand dollars
+5 ($5,210,000.00) or as much thereof as is necessary to carry
+6 out the purpose of this subsection. Unexpended funds
+7 appropriated under this subsection shall revert to water
+8 development account II on July 1, 2031;
+9
+10 (q) Project – Riverton West Main Street Transmission
+11 Pipeline 2026:
+12
+13 (iv) Total project budget: Five million six
+14 hundred ninety-five thousand dollars ($5,695,000.00) Ten
+15 million three hundred sixty-seven thousand dollars
+16 ($10,367,000.00);
+17
+18 (v) Project grant: The state of Wyoming shall
+19 grant to the sponsor from water development account II
+20 through the commission for the design, permit procurement,
+21 project land procurement, construction engineering and
+22 construction of the project an amount not to exceed two
+23 million eight hundred forty-seven thousand five hundred
+38 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 dollars ($2,847,500.00) five million one hundred eighty-
+2 three thousand five hundred dollars ($5,183,500.00) or
+3 fifty percent (50%) of these actual development costs,
+4 whichever is less;
+5
+6 (vi) Appropriation: There is appropriated from
+7 water development account II to the commission two million
+8 eight hundred forty-seven thousand five hundred dollars
+9 ($2,847,500.00) five million one hundred eighty-three
+10 thousand five hundred dollars ($5,183,500.00) or as much
+11 thereof as is necessary to carry out the purpose of this
+12 subsection. Unexpended funds appropriated under this
+13 subsection shall revert to water development account II on
+14 July 1, 2031;
+15
+16 (s) Project – Sidon ID Byron Lateral 2026:
+17
+18 (iii) Project description: Design, and pre-
+19 construction and construction of pipelines, structures and
+20 appurtenances necessary to make the project function in the
+21 manner intended;
+22
+39 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 (iv) Total project budget: Four hundred eighteen
+2 thousand dollars ($418,000.00) Six million two hundred
+3 thirty-six thousand dollars ($6,236,000.00);
+4
+5 (v) Project grant: The state of Wyoming shall
+6 grant to the sponsor from water development account II
+7 through the commission for the design, and pre-construction
+8 permit procurement, project land procurement, construction
+9 engineering and construction of the project an amount not
+10 to exceed two hundred nine thousand dollars ($209,000.00)
+11 three million one hundred eighteen thousand dollars
+12 ($3,118,000.00) or fifty percent (50%) of these actual
+13 development costs, whichever is less;
+14
+15 (vi) Appropriation: There is appropriated from
+16 water development account II to the commission two hundred
+17 nine thousand dollars ($209,000.00) three million one
+18 hundred eighteen thousand dollars ($3,118,000.00) or as
+19 much thereof as is necessary to carry out the purpose of
+20 this subsection. Unexpended funds appropriated under this
+21 subsection shall revert to water development account II on
+22 July 1, 2031;
+23
+40 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0388
+Working Draft
+0.4
+1 Section 3. W.S. 28-11-101(c)(ii) is amended to read:
+2
+3 28-11-101. Appointment of members; powers and duties;
+4 related duties of water development commission.
+5
+6 (c) The water development commission shall:
+7
+8 (ii) Not enter into any contract or contract
+9 amendment involving the expenditure of more than five
+10 thousand dollars ($5,000.00) fifty thousand dollars
+11 ($50,000.00) of any funds authorized for any project under
+12 Chapter 60, 1982 Session Laws or under W.S. 41-2-114, until
+13 thirty (30) days after the contract or contract amendment
+14 has been submitted to the legislative service office for
+15 distribution to members of the select committee for review
+16 and recommendation;
+17
+18 Section 4. This act is effective immediately upon
+19 completion of all acts necessary for a bill to become law
+20 as provided by Article 4, Section 8 of the Wyoming
+21 Constitution.
+22
+23 (END)
+41 [Bill Number]

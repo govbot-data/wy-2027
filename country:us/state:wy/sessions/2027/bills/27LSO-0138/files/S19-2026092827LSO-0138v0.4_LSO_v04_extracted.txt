@@ -1,0 +1,100 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0138
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Virtual currency kiosks-civil penalties.
+Sponsored by: Select Committee on Blockchain, Financial
+Technology and Digital Innovation Technology
+A BILL
+for
+1 AN ACT relating to trade and commerce; authorizing the
+2 state banking commissioner to impose civil penalties for
+3 violations relating to virtual currency kiosks; and
+4 providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 40-32-102 by creating a new subsection
+9 (d) is amended to read:
+10
+11 40-32-102. Virtual currency kiosks authorized;
+12 regulation; penalties.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0138
+Working Draft
+0.4
+1
+2 (d) The commissioner, after notice and opportunity for
+3 hearing, may assess a civil penalty against any person the
+4 commissioner finds has violated subsection (a) of this
+5 section or any rule promulgated by the commissioner under
+6 subsection (c) of this section. The civil penalty may be
+7 imposed in addition to the criminal penalty authorized
+8 under subsection (b) of this section. The civil penalty
+9 shall be in an amount determined by the commissioner. In
+10 determining the amount of the civil penalty to be assessed
+11 under this subsection, the commissioner shall consider:
+12
+13 (i) The seriousness of the violation, including
+14 the number of affected transactions or customers;
+15
+16 (ii) The good faith of the person;
+17
+18 (iii) The history of previous violations by the
+19 person relating to virtual currency kiosks;
+20
+21 (iv) The financial resources of the person;
+22
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0138
+Working Draft
+0.4
+1 (v) Any other matters the commissioner deems
+2 appropriate.
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 The Select Committee may wish to consider whether to
+8 provide additional statutory guidance regarding the
+9 assessment of civil penalties under this section. As
+10 currently drafted, the commissioner is authorized to
+11 determine the amount of a civil penalty after considering
+12 the factors listed in this subsection. The Select Committee
+13 may wish to consider whether to establish a maximum civil
+14 penalty amount, specify whether a civil penalty applies on
+15 a per violation, per transaction, per customer or per day
+16 basis, require the commissioner to adopt rules establishing
+17 a penalty schedule, or provide additional standards for
+18 assessing civil penalties. With respect to a maximum civil
+19 penalty amount, many Wyoming statutes authorizing civil
+20 penalties specify a maximum penalty amount.
+21
+22 In addition, the factors listed in this subsection are
+23 similar to the factors listed in W.S. 13-10-207 for civil
+24 penalties imposed by the commissioner against financial
+25 institutions. The Select Committee may wish to consider
+26 whether those factors should be further modified for
+27 application to violations of virtual currency kiosks.
+28 ***********************************************************
+29 *******************
+30
+31 Section 2. This act is effective July 1, 2027.
+32
+33 (END)
+3 [Bill Number]

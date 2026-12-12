@@ -1,0 +1,1079 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Wyoming large electric load service act.
+Sponsored by: Joint Corporations, Elections & Political
+Subdivisions Interim Committee
+A BILL
+for
+1 AN ACT relating to public utilities; providing definitions;
+2 providing a process for the provision of service to new
+3 large electric loads; preserving certificated service
+4 territories and certificates of public convenience and
+5 necessity; providing an opportunity for neighboring
+6 utilities to serve large loads under agreements with the
+7 incumbent utility; specifying duties of the public service
+8 commission; providing for reintegration of large loads with
+9 the incumbent utility and a right of first refusal over
+10 specified assets; establishing a statewide large load
+11 threshold; requiring large load customers to bear the costs
+12 of service; requiring compliance with reliability
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 standards; providing that conflicting federal law, tariffs
+2 and reliability standards control; making conforming
+3 amendments; specifying applicability; and providing for an
+4 effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 37-19-101 through 37-19-114 are
+9 created to read:
+10
+11 CHAPTER 19
+12 WYOMING LARGE ELECTRIC LOAD SERVICE ACT
+13
+14 37-19-101. Short title; legislative findings;
+15 purpose.
+16
+17 (a) This act shall be known and may be cited as the
+18 "Wyoming Large Electric Load Service Act."
+19
+20 (b) The legislature finds that:
+21
+22 (i) Wyoming's electric utilities, including
+23 cooperative electric utilities and investor-owned
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 utilities, have a long record of bringing electric power to
+2 the industries that drive the state's economy;
+3
+4 (ii) Wyoming's continued economic development
+5 requires access to reliable, dispatchable, affordable and
+6 timely electrical generation, and that new industrial
+7 development, including manufacturing, mineral processing,
+8 data processing, advanced computing and other energy-
+9 intensive industries, may require electrical loads that
+10 cannot always be served by the incumbent utility within
+11 commercially reasonable development timelines. The
+12 processes in this act are intended to provide those loads a
+13 predictable, transparent process to obtain service.
+14
+15 (c) The purpose of this act is to provide a
+16 responsible, responsive process for serving new large loads
+17 when an incumbent utility cannot reasonably provide
+18 service, and to protect the existing and future customers
+19 of electric utilities.
+20
+21 (d) Service by an electric provider other than the
+22 incumbent utility under this act is intended to be an
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 exception to the rule that service is to be provided by the
+2 incumbent utility.
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 The language in subsection (d) above is repeated in W.S.
+8 37-19-106(a) and could likely be deleted from this section.
+9 ***********************************************************
+10 *******************
+11
+12 (e) Arrangements and agreements authorized under this
+13 act shall not result in increased costs to existing
+14 residential, commercial, agricultural or other utility
+15 customers, shall contribute to Wyoming's tax base and shall
+16 not avoid otherwise applicable state or local taxes.
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21 Subsection (e) above is more substantive than the other
+22 provisions of this section, which are primarily related to
+23 legislative findings and describing the general purpose of
+24 the act. The Committee could consider relocating subsection
+25 (e) to another section.
+26 ***********************************************************
+27 *******************
+28
+29 37-19-102. Definitions.
+30
+31 (a) As used in this act:
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1
+2 (i) "Alternative service arrangement" means
+3 service to a large load by a neighboring utility under W.S.
+4 37-19-104;
+5
+6 (ii) "Certificate of public convenience and
+7 necessity" or "certificate" means a certificate of public
+8 convenience and necessity issued under W.S. 37-2-205;
+9
+10 (iii) "Certificated service territory" means the
+11 area where an electric utility is authorized to provide
+12 retail electric service under a certificate of public
+13 convenience and necessity or, for a cooperative electric
+14 utility, under existing law;
+15
+16 (iv) "Commercially reasonable timeframe":
+17
+18 (A) Means a period for commencing the
+19 requested electric service that is reasonable in light of
+20 all relevant circumstances, which include:
+21
+22 (I) The magnitude and complexity of
+23 the requested load;
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1
+2 (II) The nature and extent of
+3 generation, transmission and distribution upgrades
+4 necessary to provide the service;
+5
+6 (III) Equipment procurement and
+7 construction lead times;
+8
+9 (IV) The milestones of any applicable
+10 federally approved tariff, open access transmission tariff
+11 or interconnection process;
+12
+13 (V) Permitting and regulatory
+14 approvals required;
+15
+16 (VI) Timeframes for comparable service
+17 to similarly situated loads in the region; and
+18
+19 (VII) The customer's requested date
+20 for commencing service including any flexibility in that
+21 requested date.
+22
+23 (B) Includes the following:
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1
+2 (I) Acting in compliance with a
+3 deadline specified in a tariff approved by the Federal
+4 energy regulatory commission;
+5
+6 (II) Incremental, bridging or phased
+7 service that reaches the requested electric demand on a
+8 commercially reasonable schedule.
+9
+10 (v) "Commission" means the Wyoming public
+11 service commission;
+12
+13 (vi) "Cooperative electric utility" means as
+14 defined by W.S. 37-17-101(a)(i);
+15
+16 (vii) "Electric utility" means a public utility
+17 as defined in W.S. 37-1-101(a)(vi) that provides retail
+18 electric service in this state or a cooperative electric
+19 utility;
+20
+21 (viii) "Enhanced customer allocation agreement"
+22 means a written agreement between an incumbent utility and
+23 a neighboring utility, entered into under W.S. 37-19-104,
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 under which the neighboring utility provides electric
+2 service to a specific large load at an identified site
+3 within the incumbent utility's certificated service
+4 territory without transferring, revoking or amending either
+5 utility's certificate of public convenience and necessity
+6 or certificated service territory;
+7
+8 (ix) "Incumbent utility" means the electric
+9 utility holding the certificated service territory where a
+10 large load is proposed to be located;
+11
+12 (x) "Large load" means a new electric service
+13 load that meets the threshold established in W.S. 37-19-
+14 107;
+15
+16 (xi) "Large load customer" means a person
+17 requesting electric service for a large load;
+18
+19 (xii) "Neighboring utility" means an electric
+20 utility whose certificated service territory adjoins the
+21 certificated service territory of the incumbent utility
+22 where the large load is proposed to be located, or that
+23 does not adjoin the certificated service territory but that
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 provides retail electric service within X (X) miles of that
+2 location;
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 The above distance is left blank for Committee discussion.
+8 ***********************************************************
+9 *******************
+10
+11 (xiii) "Service adequacy determination" means a
+12 determination of the commission under W.S. 37-19-105;
+13
+14 (xiv) "This act" means W.S. 37-19-101 through
+15 37-19-114.
+16
+17 37-19-103. Certificated service territory not
+18 affected; existing obligations not affected.
+19
+20 (a) Nothing in this act shall be construed to affect
+21 Wyoming's existing structure of certificated service
+22 territories or requirements for certificates of public
+23 convenience and necessity.
+24
+25 (b) Any remedy under this act related to service for
+26 large loads is narrow and specific. Nothing in this act
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 shall be construed to transfer, revoke or amend any
+2 certificate of public convenience and necessity or
+3 certificated service territory, to authorize the issuance
+4 of a new certificate or to give any customer or other
+5 person a right to choose among electric utilities except as
+6 specifically provided under this act.
+7
+8 (c) A remedy under this act is limited to the
+9 specific large load for which it is sought. This act shall
+10 not relieve any electric utility of its obligation to serve
+11 existing customers or any other load in its certificated
+12 service territory.
+13
+14 37-19-104. Request for large load service; response
+15 by incumbent utility; neighboring utilities; enhanced
+16 customer allocation agreement; concurrent requests.
+17
+18 (a) A large load customer seeking electric service
+19 for a large load shall submit a written request for service
+20 to the incumbent utility. A written request for service
+21 under this subsection shall include, at a minimum, all of
+22 the following:
+23
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 (i) The anticipated maximum electrical demand;
+2
+3 (ii) The requested date for the commencement of
+4 electric service;
+5
+6 (iii) The location where the proposed electric
+7 service will be taken;
+8
+9 (iv) Reasonably anticipated load
+10 characteristics, including any anticipated load ramp
+11 schedule;
+12
+13 (v) A deposit or other financial assurance
+14 required by the incumbent utility in an amount reasonably
+15 related to the cost of evaluating the request for service
+16 and providing the requested service;
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21 Because the electric utility may not ultimately provide the
+22 electric service under this act, it is unclear how the
+23 deposit would be related to the cost of providing the
+24 requested service. It may also be appropriate for the
+25 Committee to consider whether any portion of the deposit
+26 would be required to be returned if the incumbent utility
+27 determines that it is unable to provide service.
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 ***********************************************************
+2 *******************
+3
+4 (vi) Information reasonably sufficient to
+5 demonstrate the customer's financial ability to provide
+6 service;
+7
+8 ***********************************************************
+9 *******************
+10 STAFF COMMENT
+11 Rather than "provide service", it may be appropriate to
+12 instead say "pay for the costs of the requested electric
+13 service including incremental costs associated with the
+14 provision of service to the large load" or similar
+15 language. It may also be appropriate to refer to W.S. 37-
+16 19-108 below dealing with costs.
+17 ***********************************************************
+18 *******************
+19
+20 (vii) Any other information reasonably necessary
+21 for the incumbent utility to determine its ability to
+22 provide the requested electric service.
+23
+24 (b) Not later than thirty (30) days after receiving a
+25 request under subsection (a) of this section, the incumbent
+26 utility shall acknowledge receipt of the request in writing
+27 and shall notify the customer that that request is complete
+28 or provide the customer a list of additional information
+29 required to process the request. Not later than fifteen
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 (15) days after receiving the customer's additional
+2 information under this subsection, the incumbent utility
+3 shall notify the customer in writing that the request is
+4 complete or identify with specificity any information still
+5 required. If the incumbent utility does not identify
+6 deficiencies within the periods specified in this
+7 subsection, the request shall be deemed complete. If the
+8 customer fails to provide the requested information, the
+9 incumbent utility has no further obligations until the
+10 requested information is provided. Additional exchanges may
+11 continue under this subsection until the request is
+12 complete.
+13
+14 (c) Not later than one hundred eighty (180) days
+15 after the request is complete under subsection (b) of this
+16 section, the incumbent utility shall respond to the large
+17 load customer in writing stating one (1) of the following:
+18
+19 (i) That the incumbent utility wants to pursue
+20 serving the large load along with a proposed timeline to
+21 serve the large load, subject to any tariff milestones or
+22 milestones from an open access transmission tariff on file
+23 with the Federal energy regulatory commission on which that
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 timeline depends. The response under this paragraph shall
+2 also state, subject to any Federal energy regulatory
+3 commission tariff:
+4
+5 (A) The reasonably anticipated date
+6 electric service can commence;
+7
+8 (B) The material infrastructure
+9 improvements that would be required to provide the electric
+10 service;
+11
+12 (C) A reasonable, nonbinding estimate of
+13 the costs attributable to providing the requested electric
+14 service, with reasonable documentation;
+15
+16 (D) Any material contingencies affecting
+17 the incumbent utility's ability to provide the requested
+18 electric service. A response proposing incremental,
+19 bridging or phased service that reaches the requested
+20 electric demand within a commercially reasonable timeframe
+21 constitutes a response that the incumbent utility wants to
+22 pursue serving the large load.
+23
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 (ii) That the incumbent utility declines to
+2 serve the large load and the basis for that conclusion.
+3
+4 (d) An incumbent utility may decline to serve the
+5 large load under paragraph (c)(ii) of this section at any
+6 time before the one hundred eighty (180) day deadline
+7 specified in subsection (c) of this section. If the
+8 incumbent utility fails to respond within the one hundred
+9 eighty (180) day period, the incumbent utility shall be
+10 deemed to have declined service and the large load customer
+11 shall notify the commission and the incumbent utility that
+12 the incumbent utility has been deemed to have declined
+13 service not more than ten (10) days after the expiration of
+14 the deadline.
+15
+16 (e) Not more than thirty (30) days after declining to
+17 provide service under this section, whether actual or
+18 deemed, the incumbent utility shall:
+19
+20 (i) Offer in writing to negotiate an enhanced
+21 customer allocation agreement with each neighboring
+22 utility; and
+23
+15 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 (ii) Provide each neighboring utility and the
+2 customer with the request and all information submitted
+3 under subsection (a) of this section and all studies, load
+4 data, system information and other work products developed
+5 by the incumbent utility in evaluating the request, subject
+6 to reasonable protection of confidential information.
+7
+8 (f) A neighboring utility that receives an offer
+9 under subsection (e) of this section shall notify the
+10 incumbent utility and the customer in writing not later
+11 than sixty (60) days after receiving the offer stating
+12 whether the neighboring utility is interested in evaluating
+13 serving the load. If more than one (1) utility is
+14 interested, the customer may select among them. If a
+15 neighboring utility fails to respond under this subsection,
+16 the neighboring utility is deemed to be unable to serve the
+17 load.
+18
+19 (g) An enhanced customer allocation agreement between
+20 a large load customer and a neighboring utility shall:
+21
+22 ***********************************************************
+23 *******************
+24 STAFF COMMENT
+16 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 Subsection (g) provides details on what is intended to be
+2 included in an enhanced allocation agreement. However, it
+3 is unclear exactly when that agreement is authorized or
+4 required. The Committee may want to consider specifying
+5 whether the agreement is authorized after a neighboring
+6 utility has stated that it is interested in evaluating
+7 serving the load under subsection (f) above or only after
+8 the neighboring utility has completed the evaluation and
+9 has determined to serve the load.
+10
+11 There does not appear to be a timeline for a neighboring
+12 utility to complete an evaluation under subsection (f).
+13 ***********************************************************
+14 *******************
+15
+16 (i) Authorize the neighboring utility to serve
+17 only the identified large load at the identified site,
+18 without otherwise changing either utility's certificated
+19 service territory;
+20
+21 (ii) Address any use of the incumbent's
+22 facilities, including but not limited to any wheeling,
+23 facilities or compensation arrangements;
+24
+25 (iii) Provide that service rights shall revert
+26 to the incumbent utility if the large load permanently
+27 ceases operation or the agreement terminates;
+28
+29 (iv) Be filed with the commission. The
+30 commission shall approve, reject or modify an enhanced
+17 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 customer allocation agreement not later than ninety (90)
+2 days after the agreement is filed with the commission. If
+3 the commission does not act on an agreement within the
+4 period specified in this paragraph, the agreement shall be
+5 deemed approved.
+6
+7 (h) If no neighboring utility agrees to evaluate
+8 serving the load as provided in subsection (f) of this
+9 section, the customer may apply for a service adequacy
+10 determination under W.S. 37-19-105.
+11
+12 (j) The time periods in subsections (b) and (c) of
+13 this section may be tolled for any time during which the
+14 customer has failed to provide information reasonably
+15 requested by the utility, or by written agreement of the
+16 customer and the utility.
+17
+18 (k) A large load customer may elect, at the time it
+19 submits a request under subsection (a) of this section, to
+20 submit its request and any associated service or
+21 interconnection studies concurrently to the incumbent
+22 utility and to one (1) additional electric utility
+23 certificated in Wyoming, provided the customer pays the
+18 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 full cost of each utility's evaluation including processing
+2 of the request and conducting studies. Concurrent
+3 processing under this subsection shall not alter or impair
+4 the incumbent utility's first right to serve the request,
+5 and any offer by the additional utility shall become
+6 effective only if the incumbent utility declines to provide
+7 service, whether actual or deemed, under subsection (d) of
+8 this section.
+9
+10 ***********************************************************
+11 *******************
+12 STAFF COMMENT
+13 Subsection (k) authorizes the customer to submit the
+14 request to one (1) additional electric utility at the time
+15 the request is submitted. It is unclear if this would be
+16 required to be a neighboring utility or if it could be any
+17 utility.
+18 ***********************************************************
+19 *******************
+20
+21 (m) The incumbent utility and each neighboring
+22 electric utility subsequently evaluating the large load
+23 shall make all reasonable efforts to use, rely upon and
+24 build on the studies, data and other information already
+25 developed with respect to the load under this section, so
+26 that the large load customer is not required to duplicate
+27 completed studies or restart the evaluation process. The
+28 large load customer shall reimburse each electric utility
+19 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 for the reasonable incremental costs of any subsequent
+2 evaluation determined to be required under this section.
+3
+4 37-19-105. Service adequacy determination; duties of
+5 the commission; rulemaking.
+6
+7 (a) A large load customer may apply to the commission
+8 for a service adequacy determination under this section if:
+9
+10 (i) The incumbent utility declined to provide
+11 service, whether actual or deemed, under W.S. 37-19-104(d)
+12 or did not meet a commercially reasonable timeframe;
+13
+14 (ii) No neighboring utility agreed to serve the
+15 large load under W.S. 37-19-104(f).
+16
+17 (b) Not later than thirty (30) days after receiving
+18 an application under subsection (a) of this section, the
+19 commission shall confirm in writing whether the application
+20 is complete and, if it is not, identify any additional
+21 information required to complete the application.
+22
+20 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 (c) Not later than ninety (90) days after confirming
+2 that an application is complete under subsection (b) of
+3 this section and after giving the incumbent utility and
+4 neighboring utilities notice and an opportunity to be
+5 heard, the commission shall determine whether the incumbent
+6 utility or any neighboring utility can or cannot provide
+7 service on a timeline that adheres to industry standards,
+8 business practices and the incumbent utility's tariffs in
+9 light of all relevant circumstances including generation
+10 availability, transmission capability, distribution
+11 capability, interconnection requirements, equipment
+12 procurement, permitting and other applicable regulatory
+13 requirements and processes.
+14
+15 (d) The role of the commission under this act is
+16 limited to the following:
+17
+18 (i) Confirming that an application is complete
+19 under this section;
+20
+21 (ii) Determining whether the incumbent utility
+22 and any neighboring utility can or cannot provide service
+23 for the large load as provided in this act; and
+21 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1
+2 (iii) Enforcing the timelines specified in this
+3 act.
+4
+5 (e) The commission shall adopt any rules necessary to
+6 administer this act. In administering this act, the
+7 commission shall not:
+8
+9 (i) Determine electricity reliability standards,
+10 or decide whether the system of any electric utility meets
+11 any electricity reliability standards;
+12
+13 (ii) Establish, review or approve any rate,
+14 charge, tariff or contract of an electric utility that is
+15 not subject to the commission's rate authority under law;
+16
+17 (iii) Allocate costs, determine the prudence of
+18 incurred costs or negotiate, arbitrate or prescribe
+19 commercial terms between any parties; or
+20
+21 (iv) Exercise any authority other than that
+22 provided in this act.
+23
+22 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 (f) Nothing in this act shall be construed to expand
+2 the commission's rate authority over any utility not
+3 already subject to the authority of the commission.
+4
+5 (g) Serving a large load under this act or
+6 participating in a proceeding under this section shall not
+7 subject a cooperative electric utility to rate regulation
+8 by the commission.
+9
+10 (h) If the commission determines that the incumbent
+11 utility can provide service in the timeframe specified in
+12 subsection (c) of this section, the incumbent utility shall
+13 provide service and no further action under this act is
+14 required.
+15
+16 (j) Service of a large load by the incumbent electric
+17 utility, or a neighboring utility authorized to participate
+18 under this act, shall be presumed to be in the public
+19 interest. The party seeking a determination that electric
+20 service cannot reasonably be provided for the large load by
+21 an electric utility shall bear the burden of proof. Any
+22 determination that a large load cannot reasonably be served
+23 shall be established by clear and convincing evidence. A
+23 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 response period established by this act shall determine
+2 when review may begin under this section but shall not, by
+3 itself, establish that utility service is unavailable.
+4
+5 ***********************************************************
+6 *******************
+7 STAFF COMMENT
+8 This act does not appear to include a process on how to
+9 proceed if the commission determines that no incumbent
+10 utility or neighboring utility is able to reasonably
+11 provide service for the large load after a service adequacy
+12 determination under this section.
+13 ***********************************************************
+14 *******************
+15
+16 (k) In any proceeding under this section, the
+17 following shall apply:
+18
+19 (i) An incumbent utility or neighboring utility
+20 providing to the customer a definite and commercially
+21 reasonable construction and service schedule for the
+22 requested service shall constitute prima facie evidence
+23 that the utility can provide service on the timeline
+24 described in subsection (c) of this section;
+25
+26 (ii) A representation that the requested
+27 electric service may become available at an unspecified
+28 future date shall not, by itself, establish that the
+24 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 incumbent utility or neighboring utility can provide
+2 service on the timeline described in subsection (c) of this
+3 section.
+4
+5 37-19-106. Reintegration of large load service;
+6 incumbent utility first right of refusal.
+7
+8 (a) Service by an electric provider other than the
+9 incumbent utility under this act is an exception to the
+10 rule that service is to be provided by an electric utility
+11 within its certificated service territory. An incumbent
+12 utility that is initially unable to serve a new large load
+13 shall use the existing process to reintegrate it in a
+14 manner that benefits the ratepayers of this state.
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19 In the second sentence of subsection (a) above, staff is
+20 unsure what the phrase "existing process to reintegrate it"
+21 is intended to mean.
+22
+23 The Committee could consider adding additional requirements
+24 to clarify the process under this subsection such as
+25 requiring an agreement between the incumbent utility and
+26 the neighboring utility on the transfer of assets and other
+27 clarification on specifics of when service of a large load
+28 can be integrated into an incumbent utility that initially
+29 declined service.
+30
+25 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 ***********************************************************
+2 *******************
+3
+4 (b) The incumbent utility shall have a right of first
+5 refusal over any Wyoming assets dedicated primarily to an
+6 approved alternative service arrangement for the service of
+7 a large load under this act if the owner of the assets
+8 receives a bona fide transfer offer, proposes abandonment,
+9 suffers operator failure or becomes subject to foreclosure,
+10 receivership, bankruptcy sale or a similar disposition.
+11
+12 37-19-107. Large load service threshold.
+13
+14 This act applies to new electric service load with an
+15 anticipated peak demand of not less than forty-five (45)
+16 megawatts for which service is first requested on or after
+17 the effective date of this act. The threshold established
+18 under this section shall be the same number statewide and
+19 shall apply to all electric utilities. No other threshold
+20 shall be established for any specific electric utility
+21 under this act.
+22
+23 ***********************************************************
+24 *******************
+25 STAFF COMMENT
+26 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 Using the phrase "on or after the effective date of this
+2 act" may cause questions because the act is effective
+3 immediately and the date is not known without referring to
+4 the actual effective date of the law. The Committee could
+5 consider setting a certain date in the statute, such as
+6 April 1, 2027.
+7 ***********************************************************
+8 *******************
+9
+10 37-19-108. Cost responsibility; protection of
+11 existing customers.
+12
+13 (a) The costs and risks of evaluating, studying,
+14 planning for, interconnecting, serving, disconnecting or
+15 reconnecting any large load shall be borne by the large
+16 load customer that causes those costs to be incurred and
+17 shall not be borne by, recovered from or subsidized by the
+18 existing customers or member-owners of any electric
+19 utility.
+20
+21 (b) The costs described in subsection (a) include,
+22 without limitation, costs reasonably attributable to
+23 interconnection, transmission, distribution, substation
+24 construction or modification, system upgrades, metering,
+25 backup or standby service, capacity reservation, wheeling
+26 charges and stranded investments specifically incurred to
+27 serve the large load, together with all other
+27 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 infrastructure and operating costs reasonably attributable
+2 to serving the large load, subject to any applicable tariff
+3 approved by the Federal energy regulatory commission or any
+4 wholesale power supplier tariff or process.
+5
+6 (c) An electric utility that charges a large load
+7 customer a fee, deposit or other financial assurance for
+8 evaluating, studying or planning for service to the large
+9 load under this act shall, upon request by the customer,
+10 provide the customer reasonable documentation of the costs
+11 incurred by the electric utility. The electric utility
+12 shall state in writing at the time the fee, deposit or
+13 assurance is collected its amount or the method of its
+14 calculation, what the fee, deposit or assurance will be
+15 used for and whether, and on what conditions, it is
+16 refundable. Nothing in this subsection authorizes the
+17 commission to set, review or approve the amount of any fee,
+18 deposit or assurance of a utility under this act.
+19
+20 (d) If any direct or indirect costs of serving a
+21 large load customer under an alternative service
+22 arrangement, or of the provider under that arrangement, are
+23 shifted, assigned or allocated to customers that are not
+28 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 parties to the arrangement, the authorization for the
+2 alternative service arrangement under this act shall be
+3 void.
+4
+5 37-19-109. Reliability, safety and interconnection
+6 standards apply.
+7
+8 An electric utility that serves a large load under this
+9 act, whether an incumbent utility or a neighboring utility,
+10 shall meet all reliability, safety and interconnection
+11 standards specified in federal law, state law and rules of
+12 the commission to the extent applicable to the electric
+13 utility.
+14
+15 37-19-110. Conflicts with existing tariffs, rules,
+16 orders, processes or standards.
+17
+18 (a) The following tariffs, rules, orders, processes
+19 or standards shall control over this act, to the extent of
+20 the conflict:
+21
+22 (i) A Federal energy regulatory commission
+23 approved tariff, rule or order;
+29 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1
+2 (ii) A process required under an open access
+3 transmission tariff on file with the Federal energy
+4 regulatory commission;
+5
+6 (iii) A standard established by the North
+7 American electric reliability corporation or the western
+8 electricity coordinating council.
+9
+10 (b) If the tariff or process of a wholesale power
+11 supplier is approved by its board or by a regulator and
+12 governs the timing of resource acquisition, interconnection
+13 or transmission service for a large load, that tariff or
+14 process shall control over any conflicting timeline in this
+15 act, to the extent of the conflict.
+16
+17 37-19-111. Conflicts with federal energy regulatory
+18 commission or Federal Power Act.
+19
+20 (a) Nothing in this act shall be construed or applied
+21 in any manner that conflicts with, is preempted by or
+22 purports to regulate any matter within the exclusive
+23 jurisdiction of the federal energy regulatory commission
+30 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 under the Federal Power Act, including any of the
+2 following:
+3
+4 (i) The transmission of electric energy in
+5 interstate commerce and the sale of electric energy at
+6 wholesale in interstate commerce;
+7
+8 (ii) Any rate, tariff, rate schedule or
+9 agreement on file with or approved or accepted by the
+10 federal energy regulatory commission, including any open
+11 access transmission tariff and any wholesale power contract
+12 or formula rate;
+13
+14 (iii) Any rule, regulation, order or other action
+15 of the federal energy regulatory commission.
+16
+17 (b) To the extent any provision of this act, or any
+18 application thereof, conflicts with the Federal Power Act
+19 or any rule, order or tariff described in subsection (a) of
+20 this section, federal law shall control and the provisions
+21 of this act shall be given effect only to the maximum
+22 extent consistent with federal law.
+23
+31 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 (c) Nothing in this act shall impair the obligations
+2 of any electric utility under any wholesale power supply
+3 agreement or all-requirements contract on file with or
+4 subject to the jurisdiction of the federal energy
+5 regulatory commission.
+6
+7 37-19-112. Conflicts with reliability standards.
+8
+9 (a) Nothing in this act shall be construed or applied
+10 in any manner that conflicts with, or that requires any
+11 electric utility to act inconsistently with:
+12
+13 (i) Any reliability standard approved by the
+14 federal energy regulatory commission under 16 U.S.C. § 824o
+15 and enforced by the North American electric reliability
+16 corporation or its successor; or
+17
+18 (ii) Any requirement of the western electricity
+19 coordinating council or other regional entity with
+20 delegated enforcement authority applicable to the utility.
+21
+22 (b) No service obligation, service adequacy
+23 determination or alternative service arrangement arising
+32 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 under this act shall require any electric utility to
+2 provide, expand or interconnect service where doing so
+3 would violate, or create a material risk of violating, any
+4 standard or requirement described in subsection (a) of this
+5 section, as reasonably determined by the utility
+6 responsible for compliance.
+7
+8 37-19-113. Public service commission jurisdiction not
+9 expanded.
+10
+11 (a) Except for the limited determinations of the
+12 commission under W.S. 37-19-105, nothing in this act shall
+13 be construed to:
+14
+15 (i) Modify, limit or impair the exemption of any
+16 cooperative electric utility from retail rate regulation
+17 under W.S. 37-17-101 through 37-17-106, or any election
+18 made thereunder; or
+19
+20 (ii) Expand the jurisdiction of the public
+21 service commission beyond that expressly conferred by
+22 statute.
+23
+33 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 (b) No provision of this act, and no determination or
+2 proceeding authorized by this act, shall be cited or relied
+3 upon as a basis for asserting commission jurisdiction over
+4 any entity, rate, tariff or program not subject to
+5 commission jurisdiction under law.
+6
+7 37-19-114. No statewide template adopted.
+8
+9 Nothing in this act shall be construed to codify, endorse
+10 or require any electric utility's existing large load
+11 program, tariff or contract, and no utility's existing
+12 large load program, tariff or contract shall be deemed to
+13 establish a process that is required to be implemented
+14 under this act.
+15
+16 Section 2. W.S. 37-2-205(a) and 37-17-102(b) are
+17 amended to read:
+18
+19 37-2-205. Certificate of convenience and necessity;
+20 hearings.
+21
+22 (a) Except as provided in this subsection or except
+23 as specifically authorized in the Wyoming Large Electric
+34 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 Load Service Act, no public utility shall begin
+2 construction or complete the purchase of a line or plant,
+3 or of any extension of a line or material addition to a
+4 plant, without having first obtained from the commission a
+5 certificate that the present or future public convenience
+6 and necessity require or will require such construction or
+7 purchase. This act shall not be construed to require any
+8 public utility operating outside of a city or town to
+9 secure a certificate for an extension into an area within
+10 which it has lawfully commenced operation, or for an
+11 extension into territory contiguous to its line or plant
+12 for which no certificate is in force and is not served by a
+13 public utility of like character or for any extension
+14 within or to territory already served by it, necessary in
+15 the ordinary course of its business. If any public
+16 utility, in constructing or extending its line or plant
+17 interferes or is about to interfere with the operation of
+18 the line or plant of any other public utility already
+19 authorized or constructed, the commission on complaint of
+20 the public utility claiming to be injuriously affected, may
+21 after hearing make such order and prescribe the terms and
+22 conditions for the location of the lines or plants
+23 affected, as to it are just and reasonable. The power
+35 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 companies may, without the certificate, increase capacity
+2 of existing plants. For purposes of this subsection,
+3 "material addition" shall not include an addition to a
+4 plant that is necessary to serve load growth, provided that
+5 the capital investment in the addition shall not exceed one
+6 percent (1%) of the total capital investment in the plant
+7 on which return is earned, that is assigned or allocated to
+8 Wyoming customers, based on the public utility's most
+9 recent rate case determination.
+10
+11 37-17-102. Retail rate regulation; exemption.
+12
+13 (b) Nothing in this article shall be construed to
+14 alter the certificated service territory of a cooperative
+15 electric utility. The provisions of the Wyoming Large
+16 Electric Load Service Act shall apply to a customer seeking
+17 electric service for a large load as defined in W.S. 37-19-
+18 102(a)(xi).
+19
+20 Section 3. This act shall apply to requests for
+21 electric service for a large load made on or after the
+22 effective date of this act. This act shall not affect any
+23 load served by an electric utility or any tariff, agreement
+36 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0293
+Working Draft
+0.3
+1 or contract in effect before the effective date of this
+2 act.
+3
+4 Section 4. This act is effective immediately upon
+5 completion of all acts necessary for a bill to become law
+6 as provided by Article 4, Section 8 of the Wyoming
+7 Constitution.
+8
+9 (END)
+37 [Bill Number]

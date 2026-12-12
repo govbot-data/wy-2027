@@ -1,0 +1,377 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.10
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Public officials' compensation.
+Sponsored by: Joint Appropriations Committee
+A BILL
+for
+1 AN ACT relating to public officials; setting compensation
+2 and compensation adjustment schedules for judicial
+3 officers, district attorneys and full-time county and
+4 prosecuting attorneys; increasing the state contribution
+5 for county and prosecuting attorneys and assistant county
+6 and prosecuting attorneys salaries; repealing obsolete
+7 provisions; requiring reporting; specifying applicability;
+8 and providing for an effective date.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 Section 1. W.S. 5-1-110(a)(i) through (iii) and by
+2 creating new subsections (c) through (e), 9-1-802(d), 9-3-
+3 101(a)(intro) and 18-3-107(f), are amended to read:
+4
+5 5-1-110. Salaries of judges.
+6
+7 (a) Subject to constitutional and statutory
+8 provisions concerning when salaries can become effective,
+9 judges of the supreme court, district courts, chancery
+10 courts and circuit courts shall receive the following
+11 annual salaries which shall be paid in equal monthly
+12 installments on the last working day of the month:
+13
+14 (i) Supreme court justices shall receive an
+15 annual salary of one hundred sixty-five thousand dollars
+16 ($165,000.00) commencing July 1, 2012 and one hundred
+17 seventy-five thousand dollars ($175,000.00) commencing July
+18 1, 2019 equal to ninety percent (90%) of the annual salary
+19 provided for a judge of the United States district court
+20 pursuant to W.S. 28 U.S.C. 135, as amended, and as adjusted
+21 by 28 U.S.C. 461, as amended. The salary provided by this
+22 paragraph shall commence on July 1, 2028 and shall be
+23 adjusted every even-numbered July 1 thereafter, subject to
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 constitutional requirements and legislative approval as
+2 provided in subsection (c) of this section;
+3
+4 (ii) District court judges shall receive an
+5 annual salary one hundred fifty thousand dollars
+6 ($150,000.00) commencing July 1, 2012 and one hundred sixty
+7 thousand dollars ($160,000.00) commencing July 1, 2019
+8 equal to eighty percent (80%) of the annual salary provided
+9 for a judge of the United States district court pursuant to
+10 W.S. 28 U.S.C. 135, as amended, and as adjusted by 28
+11 U.S.C. 461, as amended. The salary provided by this
+12 paragraph shall commence on July 1, 2028 and shall be
+13 adjusted every even-numbered July 1 thereafter, subject to
+14 constitutional requirements and legislative approval as
+15 provided in subsection (c) of this section;
+16
+17 (iii) Circuit court judges shall receive an
+18 annual salary of one hundred twenty-five thousand dollars
+19 ($125,000.00) commencing July 1, 2017 and one hundred
+20 forty-five thousand dollars ($145,000.00) commencing July
+21 1, 2019 equal to seventy percent (70%) of the annual salary
+22 provided for a judge of the United States district court
+23 pursuant to W.S. 28 U.S.C. 135, as amended, and as adjusted
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 by 28 U.S.C. 461, as amended. The salary provided by this
+2 paragraph shall commence on July 1, 2028 and shall be
+3 adjusted every even-numbered July 1 thereafter, subject to
+4 constitutional requirements and legislative approval as
+5 provided in subsection (c) of this section;
+6
+7 (c) The supreme court and district courts shall
+8 include as separate line items in their standard budget
+9 requests to the joint appropriations committee for the
+10 fiscal biennium beginning July 1, 2028 and each fiscal
+11 biennium thereafter, the respective proposed judicial
+12 salaries for the upcoming fiscal biennium as calculated and
+13 provided in subsection (a) of this section. Legislative
+14 appropriation of funds specified in this line item in the
+15 general appropriations bill for the succeeding fiscal
+16 biennium shall constitute legislative approval of the
+17 judicial salary.
+18
+19 (d) The judicial branch shall adjust salaries for
+20 justices and judges as provided in subsection (a) of this
+21 section on July 1, 2028 and again on July 1 of every even-
+22 numbered year thereafter subject to legislative approval as
+23 provided in subsection (c) of this section. The judicial
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 branch shall report the new judicial salary schedule to the
+2 state auditor, the human resource division of the
+3 department of administration and information, the state
+4 budget department, management council and the joint
+5 appropriations committee by July 31 of each even-numbered
+6 year. A judicial salary adjustment under this section shall
+7 become effective subject to constitutional provisions
+8 concerning when judicial salaries can become effective.
+9
+10 (e) The judicial branch shall report the anticipated
+11 judicial salary schedule for budgeting purposes for the
+12 subsequent even-numbered year to the state auditor, the
+13 human resource division of the department of administration
+14 and information, the state budget department, and the joint
+15 appropriations committee by July 1 of each odd-numbered
+16 year.
+17
+18 9-1-802. Election; term; qualifications; full-time;
+19 private practice prohibited; exception; salary; vacancies.
+20
+21 (d) From and after January 3, 2011 until January 2,
+22 2023, each district attorney shall receive an annual salary
+23 of not less than one hundred thousand dollars
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 ($100,000.00). From and after January 2, 2023, each
+2 district attorney shall receive an annual salary not
+3 greater than the salary authorized for a circuit court
+4 judge in W.S. 5-1-110 as determined by the legislature.
+5
+6 9-3-101. Salaries; amount; date of payment.
+7
+8 (a) Salaries for clerk of the supreme court and
+9 district court reporters shall be determined by the supreme
+10 court as authorized by legislative appropriations. Subject
+11 to constitutional limitations the following state officers
+12 and members of the judiciary shall receive the salaries
+13 indicated by the figures following their respective titles:
+14
+15 18-3-107. Annual salaries of certain officers;
+16 additional compensation prohibited; exception as to
+17 traveling and other expenses; compensation of county
+18 commissioner; appointment and salaries of deputies, clerks,
+19 stenographers and other assistants.
+20
+21 (f) Subject to legislative appropriation, the state
+22 will pay a portion of each county and prosecuting attorney
+23 and assistant county and prosecuting attorney's salary as
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 provided in this subsection. The state will pay fifty
+2 thousand dollars ($50,000.00) or fifty percent (50%) of
+3 the salary of the county and prosecuting attorney,
+4 whichever is less, per year to each qualifying county. The
+5 state will pay thirty thousand dollars ($30,000.00) or
+6 fifty percent (50%) of the salary of each assistant to the
+7 county and prosecuting attorney, whichever is less, per
+8 year. Payments under this section shall be made annually on
+9 or before June 30. In any fiscal year in which the
+10 legislative appropriation is insufficient to make all
+11 payments authorized by this subsection, the state treasurer
+12 shall provide a reduced payment by multiplying the payment
+13 authorized under this subsection by a fraction, the
+14 numerator of which is equal to the remaining legislative
+15 appropriation for the program for the biennial budget
+16 period and the denominator of which is equal to the total
+17 payments to be made under this subsection for the current
+18 fiscal year.
+19
+20 [STAFF COMMENT: JAC may consider placing a cap on the
+21 state contribution each assistant to the county and
+22 prosecuting attorney. As drafted, the state will contribute
+23 50% of the total salary paid to each assistant to the
+24 county and prosecuting attorney, regardless of their
+25 salary.]
+26
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 [STAFF COMMENT: Following are other statutory
+2 salaries effected by this Act:
+3
+4 5-1-110. Salaries of judges.
+5
+6 (a) Subject to constitutional and statutory
+7 provisions concerning when salaries can become effective,
+8 judges of the supreme court, district courts, chancery
+9 courts and circuit courts shall receive the following
+10 annual salaries which shall be paid in equal monthly
+11 installments on the last working day of the month:
+12
+13 (iv) Chancery court judges shall receive an
+14 annual salary equal to the judges of the district courts.
+15
+16 18-3-107. Annual salaries of certain officers;
+17 additional compensation prohibited; exception as to
+18 traveling and other expenses; compensation of county
+19 commissioner; appointment and salaries of deputies, clerks,
+20 stenographers and other assistants.
+21
+22 (a) County officers shall be paid as follows:
+23
+24 (i) The county assessor, part-time county and
+25 prosecuting attorneys, part-time county attorneys, county
+26 clerk, clerk of district court, county sheriff and county
+27 treasurer in their respective counties shall receive as
+28 annual salaries:
+29
+30 (D) From and after January 2, 2023 not more
+31 than the salary authorized for a circuit court judge in
+32 W.S. 5-1-110.
+33
+34 (ii) Full-time county attorneys and full-time
+35 county and prosecuting attorneys shall receive as annual
+36 salaries:
+37
+38 (D) From and after January 2, 2023 and to
+39 the extent permitted under the constitution and statutory
+40 law, not less than thirty-five thousand dollars
+41 ($35,000.00) nor more than the salary authorized for a
+42 circuit court judge under W.S. 5-1-110.
+43
+44
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 Section 2. W.S. 5-1-110(b) and 18-3-107(a)(i)(C) and
+2 (ii)(C) are repealed.
+3
+4 [STAFF COMMENT: Following are the Repealed Sections:
+5
+6 5-1-110. Salaries of judges.
+7
+8 (b) In addition to the salaries provided in
+9 subsection (a) of this section, the legislature may provide
+10 through the budget process salary cost of living increases
+11 comparable to the increases provided to other state
+12 employees. Any such cost of living salary increases shall
+13 be specifically stated in a footnote to the budget bill by
+14 stating the total appropriation required as a result of any
+15 such increases along with the new salary amount to be
+16 provided to the supreme court, district court and circuit
+17 court. Any salary increase under this subsection shall be
+18 subject to constitutional and statutory provisions
+19 concerning when salaries can become effective.
+20
+21 18-3-107. Annual salaries of certain officers;
+22 additional compensation prohibited; exception as to
+23 traveling and other expenses; compensation of county
+24 commissioner; appointment and salaries of deputies, clerks,
+25 stenographers and other assistants.
+26
+27 (a) County officers shall be paid as follows:
+28
+29 (i) The county assessor, part-time county and
+30 prosecuting attorneys, part-time county attorneys, county
+31 clerk, clerk of district court, county sheriff and county
+32 treasurer in their respective counties shall receive as
+33 annual salaries:
+34
+35 (C) From and after January 3, 2011, not less than ten
+36 thousand dollars ($10,000.00) nor more than one hundred
+37 thousand dollars ($100,000.00);
+38
+39 (ii) Full-time county attorneys and full-time
+40 county and prosecuting attorneys shall receive as annual
+41 salaries:
+42
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 (C) From and after January 1, 2009 through
+2 January 1, 2023, and to the extent permitted under the
+3 constitution and statutory law, not less than thirty-five
+4 thousand dollars ($35,000.00) nor more than the salary
+5 authorized for a district attorney under W.S. 9-1-802(d);]
+6
+7
+8 Section 3.
+9
+10 (a) The amended salaries provided in section 1 of
+11 this act for judicial officers shall begin on July 1, 2028,
+12 subject to constitutional and statutory provisions
+13 concerning when salaries can become effective. Until that
+14 date the following annual salary schedule shall apply:
+15
+16 (i) Supreme court justice $187,250;
+17
+18 (ii) District court judge $171,200;
+19
+20 (iii) Circuit court judge $153,700;
+21
+22 (iv) Chancery court judge $171,200.
+23
+24 (b) The state’s portion of county and prosecuting
+25 attorneys’ salaries and assistant county and prosecuting
+26 attorneys’ salaries as provided in W.S. 18-3-107(f) as
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 amended by section 1 this act shall be effective July 1,
+2 2028. Until that date, the state will pay fifty thousand
+3 dollars ($50,000.00) or fifty percent (50%) of the salary
+4 of the county and prosecuting attorney, whichever is less,
+5 per year to each qualifying county. The state will pay
+6 thirty thousand dollars ($30,000.00) or fifty percent (50%)
+7 of the salary of each assistant to the county and
+8 prosecuting attorney, whichever is less, per year. In
+9 addition, the counties shall continue to receive the funds
+10 appropriated to support county and prosecuting attorneys’
+11 salaries and assistant to the county and prosecuting
+12 attorneys’ salaries appropriated in 2026 Wyoming Session
+13 Law, Chapter 44, Section 2, Section 160, footnote 1.
+14
+15 Section 4.
+16
+17 (a) The judicial branch shall report to the state
+18 auditor, the human resource division of the department of
+19 administration and information, the state budget
+20 department, management council and the joint appropriations
+21 committee on each date judicial salaries are adjusted under
+22 W.S. 5-1-110. The state auditor, the human resource
+23 division of the department of administration and
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0053
+Working Draft
+0.10
+1 information and the state budget department shall adjust
+2 the salaries of district attorneys on the date of each
+3 report.
+4
+5 (b) Updated and current district attorney and
+6 judicial salaries as calculated and provided by this act
+7 shall be published on the websites of the state auditor and
+8 the human resource division of the department of
+9 administration and information.
+10
+11 Section 5. This act is effective July 1, 2027.
+12
+13 (END)
+12 [Bill Number]

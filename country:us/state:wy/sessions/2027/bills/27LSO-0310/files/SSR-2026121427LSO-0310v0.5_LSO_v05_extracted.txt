@@ -1,0 +1,290 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+School resource officer reimbursements.
+Sponsored by: Select Committee on School Finance
+Recalibration
+A BILL
+for
+1 AN ACT relating to school resource officers; creating a
+2 school resource officer reimbursement program within the
+3 office of state lands and investments; authorizing
+4 reimbursement to law enforcement units for the costs of
+5 employing school resource officers; specifying program
+6 eligibility, applications, qualifying expenditures and
+7 reimbursement requirements; requiring reporting; requiring
+8 rulemaking; providing an appropriation; and providing for
+9 effective dates.
+10
+11 Be It Enacted by the Legislature of the State of Wyoming:
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+1 Section 1. W.S. 35-25-801 through 35-25-805 are
+2 created to read:
+3
+4 ARTICLE 8
+5 SCHOOL RESOURCE OFFICER REIMBURSEMENT PROGRAM
+6
+7 35-25-801. Definitions.
+8
+9 (a) As used in this article:
+10
+11 (i) "Law enforcement unit" means as defined in
+12 W.S. 9-1-701(a)(vi);
+13
+14 (ii) "Office" means the office of state lands and
+15 investments;
+16
+17 (iii) "Program" means the school resource officer
+18 reimbursement program created by W.S. 35-25-802(a);
+19
+20 (iv) "Qualifying school resource officer
+21 expenditures" means expenditures incurred by a law
+22 enforcement unit to employ a school resource officer
+23 pursuant to a written agreement with a school district,
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+1 limited to the portion of expenditures attributable to
+2 services provided to the school district;
+3
+4 (v) "School district" means a school district
+5 legally organized as a body corporate pursuant to W.S. 21-
+6 3-101;
+7
+8 (vi) "School resource officer" means a peace
+9 officer, as defined by W.S. 7-2-101(a)(iv)(A) or (B), who
+10 is certified by the peace officer standards and training
+11 commission, employed by a law enforcement unit and assigned
+12 pursuant to a written agreement with a school district to
+13 provide law enforcement services to one (1) or more public
+14 schools.
+15
+16 35-25-802. School resource officer reimbursement
+17 program; administration.
+18
+19 (a) The school resource officer reimbursement program
+20 is created. The office shall administer the program in
+21 accordance with this article.
+22
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+1 (b) Subject to legislative appropriation, the office
+2 shall reimburse law enforcement units for qualifying school
+3 resource officer expenditures as provided in this article.
+4 If the total amount approved for reimbursement exceeds the
+5 amount appropriated by the legislature for the program, the
+6 office shall proportionately reduce each law enforcement
+7 unit's reimbursement.
+8
+9 35-25-803. Applications; reimbursement; notice.
+10
+11 (a) Not later than August 15 of each year, a law
+12 enforcement unit that employed a school resource officer
+13 pursuant to a written agreement with a school district
+14 during the immediately preceding school year may apply to
+15 the office for reimbursement of qualifying school resource
+16 officer expenditures.
+17
+18 (b) The office shall prescribe application forms and
+19 procedures requiring:
+20
+21 (i) Identification of the school resource
+22 officers and school districts for which reimbursement is
+23 requested;
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+1
+2 (ii) The written agreement between the school
+3 district and the law enforcement unit governing the
+4 employment of each school resource officer;
+5
+6 (iii) Documentation of the qualifying school
+7 resource officer expenditures, including the allocation of
+8 expenditures among school districts served, amounts paid or
+9 payable by a school district pursuant to an agreement with
+10 the law enforcement unit and amounts paid or reimbursed
+11 from any other federal, state or local funding source; and
+12
+13 (iv) Any other information required by the office
+14 to administer the program.
+15
+16 (c) The office shall review each application,
+17 determine the amount approved for reimbursement and provide
+18 written notice to the law enforcement unit of the amount
+19 awarded or the denial of reimbursement. Not later than
+20 October 15 of each year, the office shall pay the amount
+21 approved for reimbursement to each law enforcement unit as
+22 determined pursuant to this subsection.
+23
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+1
+2 35-25-804. Qualifying expenditures.
+3
+4 (a) The following qualifying school resource officer
+5 expenditures, to the extent attributable to an officer's
+6 employment as a school resource officer, are eligible for
+7 reimbursement:
+8
+9 (i) Salaries and wages;
+10
+11 (ii) Employee benefits and payroll costs; and
+12
+13 (iii) Training and certification required for or
+14 specific to the performance of school resource officer
+15 duties.
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19 An additional paragraph could be added to include "any
+20 other expense approved by the office." Subsection (a) would
+21 continue to limit reimbursement to costs attributable to
+22 the officer's duties as a school resource officer.
+23
+24 This would broaden the types of expenses eligible for
+25 reimbursement and is a policy choice for the Committee.
+26
+27 ***********************************************************
+28 *******************
+29
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+1 (b) Qualifying school resource officer expenditures
+2 shall not include:
+3
+4 (i) Payment of fines, penalties, judgments or
+5 settlements;
+6
+7 (ii) Lobbying or political activities;
+8
+9 (iii) Any expenditure prohibited by state or
+10 federal law; or
+11
+12 (iv) The portion of an expenditure paid or
+13 reimbursed from another federal, state or local funding
+14 source, excluding amounts paid or payable by a school
+15 district pursuant to an agreement with the law enforcement
+16 unit.
+17
+18 (c) Reimbursement under this article shall not exceed
+19 the amount paid or payable by a school district to the law
+20 enforcement unit for qualifying school resource officer
+21 expenditures pursuant to the written agreement between the
+22 school district and the law enforcement unit.
+23
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+1 (d) A law enforcement unit shall credit any
+2 reimbursement received under this article against amounts
+3 payable by the applicable school district for qualifying
+4 school resource officer expenditures. If the amount for
+5 which reimbursement was made has already been paid, the
+6 credit shall be applied against amounts subsequently
+7 payable by the school district for qualifying school
+8 resource officer expenditures or, if there are none,
+9 remitted to the school district.
+10
+11 35-25-805. Rules; record retention; audit.
+12
+13 (a) The office shall promulgate rules necessary to
+14 administer the program that include:
+15
+16 (i) Procedures for applying for, awarding and
+17 providing notice of reimbursement of qualifying school
+18 resource officer expenditures to law enforcement units;
+19
+20 (ii) Financial management, record retention and
+21 reporting requirements;
+22
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+1 (iii) Procedures for monitoring
+2 reimbursements and recovering amounts obtained through
+3 material misrepresentation or paid for expenditures that
+4 were not eligible for reimbursement.
+5
+6 (b) A law enforcement unit receiving a reimbursement
+7 under this program shall maintain records documenting
+8 qualifying school resource officer expenditures. The office
+9 may audit the records and shall recover amounts paid for
+10 expenditures not eligible under this article.
+11
+12 Section 2. For the initial application period under
+13 W.S. 35-25-803, a law enforcement unit may apply for
+14 reimbursement of qualifying school resource officer
+15 expenditures incurred during the 2026-2027 school year.
+16
+17 Section 3. There is appropriated six million dollars
+18 ($6,000,000.00) from the general fund to the office of
+19 state lands and investments for the period beginning July
+20 1, 2027 and ending June 30, 2028. This appropriation shall
+21 be used to fund the school resource officer reimbursement
+22 program as created by section 1 of this act. This
+23 appropriation shall not be transferred or expended for any
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0310
+Working Draft
+0.5
+1 other purpose and any unexpended, unobligated funds
+2 remaining from this appropriation on June 30, 2028 shall
+3 revert as provided by law. It is the intent of the
+4 legislature that this appropriation be doubled and included
+5 in the standard budget for the office of state lands and
+6 investments for the immediately succeeding fiscal biennium.
+7
+8 Section 4. Not later than July 1, 2027, the office of
+9 state lands and investments shall promulgate rules
+10 necessary to implement this act.
+11
+12 Section 5.
+13
+14 (a) Except as provided in subsection (b) of this
+15 section, this act is effective July 1, 2027.
+16
+17 (b) Sections 4 and 5 of this act are effective
+18 immediately upon completion of all acts necessary for a
+19 bill to become law as provided by Article 4, Section 8 of
+20 the Wyoming Constitution.
+21
+22 (END)
+10 [Bill Number]

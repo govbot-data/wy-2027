@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0051
+SENATE FILE NO. SF0015
+Interference with peace officer-substance testing warrant.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; amending the
+2 offense of interference with a peace officer to include the
+3 knowing and intentional refusal to submit to a search
+4 warrant for a blood draw to detect controlled substances
+5 and alcohol; and providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 6-5-204 by creating a new subsection
+10 (e) is amended to read:
+11
+12 6-5-204. Interference with peace officer; disarming
+13 peace officer; penalties.
+14
+15 (e) _A person who intentionally and knowingly refuses
+16 to submit to a peace officer who is attempting to execute a
+1 SF0015
+
+2027 STATE OF WYOMING 27LSO-0051
+1 search warrant for a blood draw to test for or to detect
+2 alcohol or a controlled substance as defined by W.S.
+3 31-5-233(a)(ii) is guilty of a felony punishable by
+4 imprisonment for not more than five (5) years.
+5
+6 Section 2. This act is effective July 1, 2027.
+7
+8 (END)
+2 SF0015

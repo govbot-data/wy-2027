@@ -1,0 +1,104 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0154
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Clarifying life imprisonment reference for murder.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; modifying the
+2 reference to the sentence of life imprisonment for first-
+3 degree murder; and providing for an effective date.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 6-2-101(b) is amended to read:
+8
+9 6-2-101. Murder in the first degree; penalty.
+10
+11 (b) A person convicted of murder in the first degree
+12 shall be punished by death, life imprisonment without
+13 parole or life imprisonment according to law pursuant to
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0154
+Working Draft
+0.4
+1 W.S. 6-10-301(c), except that a person convicted of murder
+2 in the first degree who was under the age of eighteen (18)
+3 years at the time of the offense shall be punished by life
+4 imprisonment.
+5
+6 ***********************************************************
+7 STAFF COMMENT
+8
+9 W.S. 6-10-301(c) specifies the application of a life
+10 sentence according to law. A person subject to that
+11 sentence would serve for life and only becomes parole
+12 eligible if the governor first commutes the sentence to a
+13 term of years. For a juvenile sentenced to life
+14 imprisonment, the juvenile becomes parole eligible after a
+15 commutation to a term of years or after 25 years (in
+16 accordance with Miller v. Alabama).
+17
+18
+19 The text of W.S. 6-10-301(c), is as follows:
+20
+21 6-10-301. Life imprisonment without parole; life
+22 imprisonment.
+23
+24 (c) Any sentence other than a sentence specifically
+25 designated as a sentence of life imprisonment without
+26 parole is subject to commutation by the governor. A
+27 person sentenced to life imprisonment for an offense
+28 committed after the person reached the age of eighteen
+29 (18) years is not eligible for parole unless the
+30 governor has commuted the person's sentence to a term
+31 of years. A person sentenced to life imprisonment for
+32 an offense committed before the person reached the age
+33 of eighteen (18) years shall be eligible for parole
+34 after commutation of his sentence to a term of years
+35 or after having served twenty-five (25) years of
+36 incarceration, except that if the person committed any
+37 of the acts specified in W.S. 7-13-402(b) after having
+38 reached the age of eighteen (18) years the person
+39 shall not be eligible for parole.
+40
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0154
+Working Draft
+0.4
+1 The Committee may wish to consider this alternate amendment
+2 to W.S. 6-2-101(b), to clarify the application of all life
+3 sentences for first degree murder, including those imposed
+4 on juveniles.
+5
+6 (b) A person convicted of murder in the first degree
+7 shall be punished by death, life imprisonment without
+8 parole or life imprisonment according to law, except
+9 that a pursuant to W.S. 6-10-301(c). A person
+10 convicted of murder in the first degree who was under
+11 the age of eighteen (18) years at the time of the
+12 offense shall be punished by life imprisonment
+13 pursuant to W.S. 6-10-301(c).
+14
+15 ***********************************************************
+16
+17 Section 2. This act is effective July 1, 2027.
+18
+19 (END)
+3 [Bill Number]

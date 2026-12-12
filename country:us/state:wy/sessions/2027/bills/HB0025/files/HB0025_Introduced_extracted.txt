@@ -1,0 +1,32 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0367
+HOUSE BILL NO. HB0025
+Designating a state rifle.
+Sponsored by: Representative(s) Hill, Wetzel and Wylie
+A BILL
+for
+1 AN ACT relating to state symbols; designating the official
+2 state rifle of Wyoming; and providing for an effective
+3 date.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 8-3-127 is created to read:
+8
+9 8-3-127. State rifle.
+10
+11 The Sharps Model 1874 rifle, commonly known as "Old
+12 Reliable," is the official state rifle of Wyoming.
+13
+14 Section 2. This act is effective July 1, 2027.
+15
+16 (END)
+1 HB0025

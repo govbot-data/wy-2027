@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0239
+HOUSE BILL NO. HB0012
+Vehicle registration fees-amendments.
+Sponsored by: Representative(s) Riggins
+A BILL
+for
+1 AN ACT relating to motor vehicles; amending the formula to
+2 calculate county vehicle registration fees for specified
+3 vehicles; and providing for an effective date.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 31-3-101(a)(i)(F) and by creating new
+8 subparagraphs (G) through (K) is amended to read:
+9
+10 31-3-101. Registration fees; exemptions.
+11
+12 (a) Except as otherwise provided, the following fees
+13 shall accompany each application for the registration of a
+14 vehicle:
+15
+1 HB0012
+
+2027 STATE OF WYOMING 27LSO-0239
+1 (i) A county registration fee computed as
+2 follows, or five dollars ($5.00), whichever is greater:
+3
+4 (F) 3% of 15% of the factory price plus
+5 special equipment value for a vehicle in its sixth year of
+6 service; and thereafter.
+7
+8 (G) 3% of 12% of the factory price plus
+9 special equipment value for a vehicle in its seventh year
+10 of service;
+11
+12 (H) 3% of 10% of the factory price plus
+13 special equipment value for a vehicle in its eighth year of
+14 service;
+15
+16 (J) 3% of 7.5% of the factory price plus
+17 special equipment value for a vehicle in its ninth year of
+18 service;
+19
+20 (K) 3% of 5% of the factory price plus
+21 special equipment value for a vehicle in its tenth year of
+22 service and thereafter.
+23
+2 HB0012
+
+2027 STATE OF WYOMING 27LSO-0239
+1 Section 2. This act is effective July 1, 2027.
+2
+3 (END)
+3 HB0012

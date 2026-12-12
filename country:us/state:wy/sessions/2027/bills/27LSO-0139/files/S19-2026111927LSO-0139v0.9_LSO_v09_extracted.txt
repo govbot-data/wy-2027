@@ -1,0 +1,1312 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.9
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Automatic license plate readers-regulation.
+Sponsored by: Select Committee on Blockchain, Financial
+Technology and Digital Innovation Technology
+A BILL
+for
+1 AN ACT relating to motor vehicles; prohibiting the use of
+2 automatic license plate reader systems; providing
+3 exceptions for specified governmental and private uses;
+4 establishing requirements for license plate number lists
+5 used by automatic license plate reader systems; specifying
+6 retention and deletion requirements for captured license
+7 plate data; providing vendor obligations; providing a civil
+8 cause of action and attorney general enforcement authority;
+9 providing definitions; making conforming amendments;
+10 specifying applicability; and providing for an effective
+11 date.
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 Be It Enacted by the Legislature of the State of Wyoming:
+2
+3 Section 1. W.S. 31-21-101 through 31-21-502 are
+4 created to read:
+5
+6 CHAPTER 21
+7 AUTOMATIC LICENSE PLATE READER SYSTEMS
+8
+9 ARTICLE 1
+10 GENERAL PROVISIONS
+11
+12 31-21-101. Definitions.
+13
+14 (a) As used in this chapter:
+15
+16 (i) "Automatic license plate reader system" means
+17 any camera, sensor, device, equipment, hardware, software,
+18 service or computer algorithm that is configured or used to
+19 automatically identify, reidentify, locate or track motor
+20 vehicles. "Automatic license plate reader system" shall:
+21
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (A) Include a system that identifies,
+2 reidentifies, locates or tracks motor vehicles by any of
+3 the following means:
+4
+5 (I) Capturing, reading, recognizing or
+6 analyzing a license plate or partial license plate;
+7
+8 (II) Recognizing or analyzing the make,
+9 model, color, shape, damage, dents, markings, decals,
+10 bumper stickers, accessories or other visually
+11 distinguishable characteristics of a motor vehicle,
+12 individually or in combination thereof, as a means of
+13 identifying, reidentifying, locating or tracking a motor
+14 vehicle;
+15
+16 (III) Detecting, collecting, receiving
+17 or analyzing a bluetooth, wi-fi, cellular, radio frequency
+18 or other wireless signal or device or network identifier as
+19 a means of identifying, reidentifying, locating or tracking
+20 a motor vehicle;
+21
+22 (IV) Performing processing on a camera,
+23 sensor, device or other edge computing component to convert
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 an image, signal or other input into text, numbers,
+2 identifiers, characteristics, classifications, matches,
+3 alerts or other computer readable data, whether or not an
+4 image or recording is transmitted, stored or retained.
+5
+6 (B) Not include:
+7
+8 (I) A video system equipped on a school
+9 bus under W.S. 21-3-131(b)(x);
+10
+11 (II) A camera or recording device used
+12 by a natural person primarily for personal, household or
+13 residential purposes and not for any commercial purpose or
+14 used by or on behalf of a nongovernmental owner or operator
+15 of residential rental property solely for security purposes
+16 at that property, provided that neither the natural person
+17 using the camera or recording device, the owner or operator
+18 on whose behalf the camera or recording device is used or
+19 any person providing storage, processing or other services
+20 for the camera or recording device sells, licenses or
+21 otherwise transfers data captured by the camera or
+22 recording device for consideration or indexes, compiles or
+23 aggregates the data into a searchable record of motor
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 vehicle identifications or movements. A camera or recording
+2 device that ceases to satisfy the requirements of this
+3 subdivision shall no longer be excluded under this
+4 subdivision and shall be subject to this chapter if it
+5 otherwise meets the definition of an automatic license
+6 plate reader system.
+7
+8 (ii) "Captured plate data" means any data,
+9 metadata, analysis, inference or derived product collected,
+10 captured, created, produced, inferred or derived by or from
+11 an automatic license plate reader system that identifies,
+12 describes or is capable of being associated with a
+13 particular motor vehicle or the travel or parking of a
+14 particular motor vehicle, whether or not an image or
+15 recording is created, transmitted, stored or retained;
+16
+17 ***********************************************************
+18 *******************
+19 STAFF COMMENT
+20 The Select Committee may wish to consider whether to rename
+21 "captured plate data" to "captured vehicle identification
+22 data." The current definition would include data collected,
+23 generated or derived from vehicle characteristics, wireless
+24 signals or other means of identifying a motor vehicle,
+25 whether or not a license plate is read or an image is
+26 retained.
+27 ***********************************************************
+28 *******************
+29
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (iii) "Commercial motor vehicle" means as defined
+2 by W.S. 31-18-101(a)(iii);
+3
+4 (iv) "Commercial motor vehicle inspection system"
+5 means an automatic license plate reader system that is
+6 configured and used by or on behalf of a governmental
+7 entity primarily to identify, inspect, screen, weigh or
+8 verify a commercial motor vehicle or the operator,
+9 equipment, cargo, load, registration, credentials, permits,
+10 taxes, insurance or operating authority of a commercial
+11 motor vehicle or to administer or enforce any law
+12 applicable to a commercial motor vehicle. "Commercial motor
+13 vehicle inspection system" shall include any commercial
+14 motor vehicle inspection system that is manually initiated
+15 or inspector assisted or that operates as part of a larger
+16 inspection or screening system;
+17
+18 (v) "Governmental entity" means:
+19
+20 (A) The state and all political
+21 subdivisions, agencies, instrumentalities and institutions
+22 of the state;
+23
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (B) Any local governmental entity and all
+2 agencies, instrumentalities and institutions of the local
+3 governmental entity;
+4
+5 (C) Any law enforcement agency.
+6
+7 (vi) "Hit" means a match, alert, notification or
+8 other indication generated by an automatic license plate
+9 reader system when captured plate data matches a license
+10 plate number included in a hotlist;
+11
+12 (vii) "Hotlist" means a set, list or other
+13 compilation of license plate numbers, including partial
+14 license plate numbers and any associated information that
+15 is established for a law enforcement agency from records
+16 contained in the vehicle file, license plate file, wanted
+17 person file or missing person file of the national crime
+18 information center and is used by or on behalf of the law
+19 enforcement agency for comparison against captured plate
+20 data by an automatic license plate reader system;
+21
+22 (viii) "Law enforcement agency" means a county,
+23 municipal, college or university police force, Wyoming
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 highway patrol, the division of criminal investigation, the
+2 department of corrections or any state or local agency or
+3 political subdivision or part of an agency or political
+4 subdivision to the extent that the primary purpose of the
+5 agency or political subdivision, or part thereof, is the
+6 prevention or investigation of crime or the enforcement of
+7 penal, traffic or criminal laws;
+8
+9 (ix) "Motor vehicle" means as defined by W.S. 31-
+10 1-101(a)(xv);
+11
+12 (x) "Parking facility" means a structure or area
+13 used for parking motor vehicles that has controlled ingress
+14 and egress, including through a gate, barrier, ticketing
+15 system, access-control system or similar means. "Parking
+16 facility" shall not include an open lot, open parking area
+17 or other area used for parking motor vehicles that does not
+18 have controlled ingress and egress;
+19
+20 (xi) "Real time" means the automated comparison
+21 of captured plate data against a hotlist immediately upon
+22 capture and before any captured plate data is stored,
+23 indexed, uploaded, retained or otherwise preserved, except
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 for the minimum processing necessary to complete the
+2 comparison and delete non-hit captured plate data as
+3 required by W.S. 31-21-203;
+4
+5 (xii) "Unrecoverable" means permanently destroyed
+6 or deleted so that data required to be deleted under this
+7 chapter cannot be restored, reconstructed, accessed or
+8 retrieved by the governmental entity, vendor or other
+9 person required to delete the captured plate data;
+10
+11 (xiii) "Vendor" means a person that contracts or
+12 enters into an agreement with a governmental entity, or a
+13 subcontractor, affiliate or agent of that person, to
+14 provide, operate, maintain, host, store, process, delete,
+15 audit or otherwise support an automatic license plate
+16 reader system or captured plate data.
+17
+18 31-21-102. Prohibition on automatic license plate
+19 reader systems.
+20
+21 Except as provided by W.S. 31-21-105 and 31-21-201, no
+22 person, including a governmental entity, shall use an
+23 automatic license plate reader system.
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1
+2 31-21-103. Custody, control and transfer of captured
+3 plate data.
+4
+5 (a) Captured plate data collected by or on behalf of a
+6 governmental entity shall remain under the legal custody
+7 and control of the governmental entity, regardless of where
+8 or by whom the captured plate data is hosted, stored,
+9 processed or otherwise maintained and shall be used,
+10 retained, accessed, disclosed, transferred or destroyed
+11 only as authorized by this chapter.
+12
+13 (b) The requirements of this section shall apply by
+14 operation of law regardless of whether the requirements are
+15 expressly included in a contract, agreement or other
+16 instrument involving captured plate data.
+17
+18 (c) No vendor shall acquire any ownership interest in
+19 or independent right to use captured plate data. No vendor
+20 shall use, retain, access, disclose, sell, transfer,
+21 analyze or derive products from captured plate data except
+22 as authorized by this chapter and as necessary to provide
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 services to the governmental entity under a contract or
+2 agreement that complies with this chapter.
+3
+4 (d) Except as authorized by this chapter, no person
+5 shall sell, license, lease, rent, trade, exchange or
+6 transfer any captured plate data or any other data
+7 captured, collected, created, produced, inferred or derived
+8 by or from an automatic license plate reader system or
+9 associated with the operation of an automatic license plate
+10 reader system, including any image or recording, motor
+11 vehicle characteristic, occupancy information, signal or
+12 device identifier and any analysis, inference or derived
+13 product.
+14
+15 ***********************************************************
+16 *******************
+17 STAFF COMMENT
+18 The Select Committee may wish to consider whether the bill
+19 should regulate captured plate data through a custody and
+20 control framework or a property rights framework. As
+21 currently drafted, the bill draft uses a custody and
+22 control framework by providing that captured plate data
+23 collected by or on behalf of a governmental entity is held
+24 in the custody and control of that governmental entity.
+25 This approach may accomplish the bill draft's vendor
+26 control and data use objectives without declaring that the
+27 governmental entity owns the underlying data, which could
+28 create ambiguity if 27LSO-0140 Wyoming Personal Data
+29 Ownership Act recognizes personal data as intangible
+30 personal property owned by the individual data owner.
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 ***********************************************************
+2 *******************
+3
+4 31-21-104. Personal jurisdiction.
+5
+6 A court of this state may exercise personal jurisdiction
+7 under W.S. 5-1-107 over a person who operates an automatic
+8 license plate reader system in this state or possesses or
+9 controls captured plate data collected in this state for a
+10 claim arising under this chapter that arises out of or
+11 relates to that operation, possession or control.
+12
+13 ***********************************************************
+14 *******************
+15 STAFF COMMENT
+16 The Select Committee may wish to consider whether this
+17 section is necessary in light of W.S. 5-1-107(a) which
+18 authorizes personal jurisdiction to the extent
+19 constitutionally permitted. An out-of-state person's
+20 possession or control of data collected in Wyoming may not,
+21 standing alone, establish sufficient contacts with this
+22 state.
+23 ***********************************************************
+24 *******************
+25
+26 31-21-105. Commercial motor vehicle inspection
+27 systems; applicability; restrictions.
+28
+29 (a) Except as provided in this section, this chapter
+30 shall not apply to a commercial motor vehicle inspection
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 system or to captured plate data concerning a commercial
+2 motor vehicle collected by a commercial motor vehicle
+3 inspection system. The definitions in W.S. 31-21-101 shall
+4 apply to this section.
+5
+6 (b) Captured plate data and any other data collected
+7 by a commercial motor vehicle inspection system concerning
+8 a motor vehicle that is not a commercial motor vehicle or
+9 concerning an occupant of a motor vehicle that is not a
+10 commercial motor vehicle shall:
+11
+12 (i) Be deleted and rendered unrecoverable not
+13 later than three (3) minutes after capture;
+14
+15 (ii) Not be recorded, retained, stored, indexed,
+16 copied, uploaded, transmitted, disclosed, shared,
+17 aggregated, made searchable, analyzed or otherwise
+18 preserved or used, except for the minimum processing
+19 necessary to determine whether the motor vehicle is a
+20 commercial motor vehicle.
+21
+22 (c) W.S. 31-21-202 and 31-21-401 shall apply to any
+23 comparison of captured plate data against a hotlist
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 performed by a commercial motor vehicle inspection system
+2 and to any hit generated by that comparison.
+3
+4 (d) No person shall sell, license, lease, rent, trade,
+5 exchange or otherwise transfer captured plate data
+6 collected by a commercial motor vehicle inspection system
+7 for consideration or for any commercial purpose. Nothing in
+8 this subsection shall prohibit any exchange or reporting of
+9 information required or authorized under a law or
+10 interstate agreement governing commercial motor vehicles.
+11 Compensation paid to a vendor for providing services
+12 permitted under subsection (e) of this section shall not,
+13 by itself, constitute consideration for a transfer of
+14 captured plate data or a commercial purpose prohibited by
+15 this subsection.
+16
+17 (e) No vendor shall use captured plate data collected
+18 by a commercial motor vehicle inspection system for any
+19 purpose other than providing services to the governmental
+20 entity for which the vendor provides services in connection
+21 with the operation of the commercial motor vehicle
+22 inspection system or for administering a commercial motor
+23 vehicle program authorized by that governmental entity.
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1
+2 (f) Each vendor shall provide the governmental entity
+3 a complete written description of all information that the
+4 commercial motor vehicle inspection system records or is
+5 capable of recording and shall provide an updated
+6 description before implementing any material change to the
+7 system's recording capabilities.
+8
+9 (g) W.S. 31-21-402, 31-21-501 and 31-21-502 shall
+10 apply to any violation of this section.
+11
+12 ARTICLE 2
+13 AUTHORIZED USES OF AUTOMATIC LICENSE PLATE READER SYSTEMS
+14
+15 31-21-201. Authorized uses of automatic license plate
+16 reader systems.
+17
+18 (a) Each law enforcement agency may use an automatic
+19 license plate reader system only for the purpose of
+20 comparing captured plate data in real time against a
+21 hotlist established under W.S. 31-21-202.
+22
+15 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (b) A person may use an automatic license plate reader
+2 system only as necessary to initiate, administer, complete
+3 or resolve a transaction involving:
+4
+5 (i) The enforcement of parking restrictions,
+6 payment requirements, time limits, permit requirements or
+7 other parking rules;
+8
+9 (ii) The operation of a parking facility;
+10
+11 (iii) Airport parking, terminal curb management
+12 or ground transportation management;
+13
+14 (iv) The assessment, collection, processing or
+15 enforcement of a toll or other roadway use charge; or
+16
+17 (v) Controlling ingress to or egress from a
+18 secured area.
+19
+20 (c) No captured plate data collected under subsection
+21 (b) of this section shall be used for any purpose other
+22 than initiating, administering, completing or resolving the
+23 transaction for which the captured plate data was
+16 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 collected. Captured plate data collected under subsection
+2 (b) of this section shall be deleted and rendered
+3 unrecoverable upon conclusion of the transaction. For
+4 purposes of this subsection, a transaction shall conclude
+5 when the motor vehicle has departed, all payments have been
+6 finally settled and any period for disputing, appealing or
+7 otherwise challenging a payment, citation, access
+8 determination or other matter arising from the transaction
+9 has expired or any dispute, appeal or other matter has been
+10 finally resolved, whichever occurs last. Captured plate
+11 data collected under subsection (b) of this section may be
+12 disclosed only to the extent necessary to initiate,
+13 administer, complete or resolve the transaction for which
+14 the captured plate data was collected.
+15
+16 (d) Each automatic license plate reader system used by
+17 a governmental entity under subsection (a) of this section
+18 may capture and display the make, model, color, markings,
+19 decals, damage or other visually distinguishable
+20 characteristics of a motor vehicle only to the extent
+21 necessary for a law enforcement officer to confirm that the
+22 motor vehicle associated with a hit matches the motor
+23 vehicle described in the underlying hotlist in accordance
+17 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 with W.S. 31-21-401. No motor vehicle characteristics
+2 captured or displayed under this subsection shall be
+3 retained after the hit is confirmed or rejected and shall
+4 not be indexed, cataloged, aggregated or made searchable by
+5 description or characteristic.
+6
+7 (e) No automatic license plate reader system used by
+8 or on behalf of a governmental entity under subsection (a)
+9 of this section shall be configured or used to identify,
+10 reidentify, locate, track, index or search for a motor
+11 vehicle based on the motor vehicle's visually
+12 distinguishable characteristics, except for the capture and
+13 display authorized under subsection (d) of this section. No
+14 automatic license plate reader system used by or on behalf
+15 of a governmental entity shall be configured or used to
+16 photograph, record video of or produce images of an
+17 occupant of a motor vehicle.
+18
+19 31-21-202. Establishment of hotlist.
+20
+21 (a) Each law enforcement agency may establish or
+22 authorize a vendor acting on behalf of the law enforcement
+23 agency to establish a hotlist for use by automatic license
+18 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 plate reader systems. Each hotlist used by or on behalf of
+2 a law enforcement agency shall consist only of license
+3 plate numbers, including partial license plate numbers and
+4 associated information derived from records contained in
+5 the vehicle file, license plate file, wanted person file or
+6 missing person file of the national crime information
+7 center. A law enforcement agency may act on a hit only if
+8 the underlying national crime information center record is
+9 contained in one (1) or more of the files specified in this
+10 subsection. No license plate number derived from any other
+11 database, source or national crime information center file
+12 shall be included in a hotlist used by or on behalf of a
+13 law enforcement agency or used to generate or act on a hit.
+14
+15 (b) Each automatic license plate reader system used by
+16 or on behalf of a law enforcement agency shall use the most
+17 recent hotlist available and shall check for and
+18 incorporate any available update to the hotlist not less
+19 than once every twenty-four (24) hours.
+20
+21 31-21-203. Deletion of captured plate data for non-
+22 hits.
+23
+19 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (a) Except as otherwise provided in this chapter, no
+2 governmental entity, or vendor acting on behalf of a
+3 governmental entity, shall record, retain, store, index,
+4 upload, transmit, disclose or otherwise preserve captured
+5 plate data that does not result in a hit, except for the
+6 minimum processing necessary to compare the captured plate
+7 data against a hotlist in real time. The exception under
+8 this subsection shall not authorize the captured plate data
+9 to be copied, indexed, uploaded, stored in a database,
+10 server, cloud-storage environment, searchable index, backup
+11 system or other storage location or otherwise preserved
+12 after the real-time comparison is complete. Each
+13 governmental entity and any vendor acting on behalf of a
+14 governmental entity shall delete captured plate data that
+15 does not result in a hit from the automatic license plate
+16 reader system not later than three (3) minutes after
+17 capture in a manner that destroys the captured plate data
+18 and renders the captured plate data unrecoverable.
+19 Notwithstanding W.S. 9-2-405 through 9-2-413, captured
+20 plate data required to be deleted under this section shall
+21 not be retained as a public record.
+22
+20 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (b) This section shall not apply to captured plate
+2 data:
+3
+4 (i) Associated with a hit that is authorized to
+5 be retained under W.S. 31-21-204;
+6
+7 (ii) Collected under W.S. 31-21-201(b), which
+8 shall be retained and deleted as provided in W.S. 31-21-
+9 201(c).
+10
+11 31-21-204. Retention of captured plate data associated
+12 with hits.
+13
+14 ***********************************************************
+15 *******************
+16 STAFF COMMENT
+17 The Select Committee may wish to consider the circumstances
+18 under which captured plate data associated with a hit may
+19 be retained. As drafted, the bill distinguishes between
+20 captured plate data that does not result in a hit, which
+21 generally must be deleted and captured plate data
+22 associated with a hit, which may be retained in specific
+23 circumstances.
+24
+25 The Select Committee may wish to consider whether retention
+26 should be authorized only when a hit results in an arrest,
+27 citation, protective custody or recovery of a missing or
+28 endangered person or whether retention should also be
+29 authorized when a hit advances an ongoing investigation
+30 even if no immediate enforcement action occurs.
+31 ***********************************************************
+32 *******************
+21 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1
+2 (a) A governmental entity and any vendor acting on
+3 behalf of a governmental entity may retain captured plate
+4 data associated with a hit only if the hit:
+5
+6 (i) Results in an arrest, issuance of a citation
+7 or protective custody; or
+8
+9 (ii) Assists in locating a missing or endangered
+10 person.
+11
+12 (b) Captured plate data retained under subsection (a)
+13 of this section shall be retained only for the matter for
+14 which the data was retained and only until final
+15 disposition of that matter. For purposes of this
+16 subsection, "final disposition" means the final disposition
+17 of any criminal charge, citation, protective custody
+18 matter, missing person matter or endangered person matter,
+19 including any appeal, dismissal, cancellation, expiration
+20 or other final resolution of the matter.
+21
+22 (c) Upon final disposition of the matter under
+23 subsection (b) of this section, the governmental entity,
+22 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 and any vendor acting on behalf of the governmental entity,
+2 shall delete the captured plate data in a manner that
+3 destroys the captured plate data and renders the captured
+4 plate data unrecoverable.
+5
+6 (d) Captured plate data retained under this section
+7 shall not be accessed, used, disclosed, transferred, shared
+8 or analyzed for any purpose other than the matter for which
+9 the data was retained. Any disclosure of captured plate
+10 data to an agency of another state, a federal agency or a
+11 nongovernmental entity shall comply with W.S. 31-21-205.
+12
+13 31-21-205. Disclosure of captured plate data to other
+14 jurisdictions and nongovernmental entities.
+15
+16 (a) Except for access by a vendor as authorized by
+17 W.S. 31-21-103(c) and except for a disclosure authorized
+18 under W.S. 31-21-201(c), captured plate data collected in
+19 this state shall not be shared, disclosed or made
+20 accessible to any agency of another state, any federal
+21 agency or any nongovernmental entity, except as authorized
+22 under subsections (e) and (f) of this section, as required
+23 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 by federal statute or pursuant to a warrant or order issued
+2 by a federal court.
+3
+4 (b) The prohibition under subsection (a) of this
+5 section shall apply to any governmental entity, vendor or
+6 other person that possesses, maintains, stores, processes
+7 or controls captured plate data collected in this state,
+8 regardless of the physical location where the captured
+9 plate data is maintained, stored or processed. For purposes
+10 of this section, captured plate data is collected in this
+11 state if the image or information from which the captured
+12 plate data is created or derived is captured by an
+13 automatic license plate reader system located in this
+14 state.
+15
+16 (c) For purposes of this section, sharing, disclosing
+17 or making captured plate data accessible shall include
+18 transmitting or providing an alert, notification, hit
+19 result, analysis, inference or other information created,
+20 produced or derived from captured plate data.
+21
+22 (d) Entry of a record into, removal of a record from
+23 or receipt of a record through the national crime
+24 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 information center shall not constitute sharing, disclosing
+2 or making captured plate data accessible for purposes of
+3 this section. Nothing in this section shall be construed to
+4 restrict or otherwise affect participation by a law
+5 enforcement agency in the national crime information
+6 center.
+7
+8 (e) Upon the request of an agency of another state, a
+9 federal agency or a nongovernmental entity, a law
+10 enforcement agency or district attorney may apply on behalf
+11 of the requesting agency or entity to a court of competent
+12 jurisdiction in this state for an order authorizing
+13 disclosure of captured plate data. The applicant shall
+14 provide written notice of the application to the
+15 governmental entity that controls the captured plate data,
+16 unless the court finds that notice is prohibited by law or
+17 exigent circumstances make providing notice before
+18 disclosure impracticable. The court may issue an order
+19 authorizing disclosure of captured plate data only upon
+20 finding that:
+21
+22 (i) There is probable cause to believe that the
+23 motor vehicle is connected to a criminal offense, including
+25 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 a criminal offense arising from or involving a traffic
+2 violation, but not including a traffic offense or violation
+3 that is punishable only by a fine, and that the captured
+4 plate data sought is relevant to the investigation or
+5 offense; or
+6
+7 (ii) There are reasonable grounds to believe that
+8 the captured plate data sought is necessary to locate a
+9 missing or endangered person.
+10
+11 (f) An order issued under subsection (e) of this
+12 section shall:
+13
+14 (i) Identify the captured plate data authorized
+15 to be disclosed;
+16
+17 (ii) Identify each recipient to whom disclosure
+18 is authorized;
+19
+20 (iii) State the purpose for which the captured
+21 plate data may be used;
+22
+26 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (iv) Specify the period during which the captured
+2 plate data may be retained;
+3
+4 (v) Prohibit use or further disclosure of the
+5 captured plate data, except as expressly authorized by the
+6 order.
+7
+8 (g) The governmental entity that controls captured
+9 plate data disclosed under this section shall individually
+10 record each disclosure of captured plate data authorized
+11 under this section. The record under this subsection shall
+12 identify the captured plate data disclosed, the recipient
+13 of the disclosure, the date and time of the disclosure, the
+14 court order authorizing the disclosure and the person who
+15 made or authorized the disclosure.
+16
+17 (h) A recipient of captured plate data disclosed under
+18 this section shall use, retain and disclose the captured
+19 plate data only as authorized by the court order and shall
+20 delete the captured plate data upon expiration of the
+21 retention period specified in the order in a manner that
+22 destroys the captured plate data and renders the captured
+23 plate data unrecoverable.
+27 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1
+2 31-21-206. Government acquisition of captured plate
+3 data from nongovernmental entities.
+4
+5 (a) No governmental entity shall obtain, receive,
+6 purchase, access, use or request captured plate data held
+7 by a nongovernmental entity, except pursuant to a warrant
+8 issued by a court of competent jurisdiction under state or
+9 federal law.
+10
+11 (b) Subsection (a) of this section shall not be
+12 construed to prohibit a governmental entity from receiving
+13 or using captured plate data provided directly by a federal
+14 agency if the captured plate data was disclosed to the
+15 federal agency in accordance with W.S. 31-21-205 or was
+16 obtained by the federal agency pursuant to a federal
+17 warrant or court order.
+18
+19 ARTICLE 3
+20 VENDOR USE OF AUTOMATIC LICENSE PLATE READER SYSTEMS
+21
+22 31-21-301. Vendor obligations.
+23
+28 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (a) Each vendor that provides, operates, maintains,
+2 hosts, stores, processes, deletes, audits or otherwise
+3 supports an automatic license plate reader system or
+4 captured plate data for a governmental entity shall comply
+5 with this section. The requirements of this section apply
+6 by operation of law regardless of whether the requirements
+7 are expressly included in a contract or agreement entered
+8 into by a vendor and a governmental entity.
+9
+10 (b) No vendor shall access an automatic license plate
+11 reader system or captured plate data except to the extent
+12 necessary to fulfill a specific maintenance, operational-
+13 support, security, deletion, audit or quality-assurance
+14 purpose authorized by the governmental entity for which the
+15 vendor provides services.
+16
+17 (c) No vendor shall sell, lease, rent, disclose,
+18 share, transfer or otherwise provide or allow access to
+19 captured plate data to any person or entity except as
+20 expressly authorized by this chapter and by the
+21 governmental entity for which the vendor provides services.
+22
+29 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (d) Each vendor shall provide and maintain technical
+2 controls that prevent unauthorized access to, disclosure
+3 of, sharing of or secondary transfer of captured plate
+4 data, including access by any unauthorized person.
+5
+6 (e) Each vendor shall configure all settings relating
+7 to disclosure, sharing, access or transfer of captured
+8 plate data to prevent disclosure, sharing, access or
+9 transfer except as expressly authorized by this chapter and
+10 by the governmental entity for which the vendor provides
+11 services.
+12
+13 (f) No vendor shall make any change to an automatic
+14 license plate reader system, including any software update,
+15 configuration change or permission change, that alters or
+16 would permit alteration of access, disclosure, sharing,
+17 transfer, retention or deletion settings without the
+18 knowledge and express consent of the governmental entity
+19 for which the vendor provides services.
+20
+21 (g) Each vendor shall certify that the automatic
+22 license plate reader system is technically capable of
+23 deleting captured plate data within the time periods
+30 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 required by this chapter and in a manner that destroys the
+2 captured plate data and renders the captured plate data
+3 unrecoverable by both the vendor and the governmental
+4 entity.
+5
+6 ***********************************************************
+7 *******************
+8 STAFF COMMENT
+9 The Select Committee may wish to consider whether the
+10 deletion certification requirement in this subsection is
+11 technically achievable for all automatic license plate
+12 reader systems. The Select Committee may also wish to
+13 consider whether the standard should require deletion in a
+14 manner that renders captured plate data unrecoverable or
+15 whether a different technical standard should apply.
+16 ***********************************************************
+17 *******************
+18
+19 (h) Each vendor shall immediately notify the
+20 governmental entity for which the vendor provides services
+21 upon receipt of any subpoena, search warrant, court order
+22 or other legal process or request seeking captured plate
+23 data, unless notification to the governmental entity is
+24 prohibited by law.
+25
+26 (j) Each vendor shall provide the governmental entity
+27 with a complete written description of all information that
+28 the automatic license plate reader system records or is
+29 capable of recording and shall provide an updated
+31 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 description before implementing any material change to the
+2 system's recording capabilities. Each governmental entity
+3 shall make the description required by this subsection and
+4 the location of each automatic license plate reader system
+5 operated by or on behalf of the governmental entity
+6 publicly available and shall update the publicly available
+7 information upon any material change to the system's
+8 recording capabilities or location.
+9
+10 (k) Each contract or agreement entered into between a
+11 governmental entity and a vendor for the provision,
+12 operation, maintenance, hosting, storage, processing,
+13 deletion, auditing or support of an automatic license plate
+14 reader system or captured plate data shall include the
+15 requirements of this section.
+16
+17 (m) Nothing in this section shall authorize a vendor
+18 to use, retain, access, disclose, sell, transfer, analyze
+19 or derive products from captured plate data except as
+20 authorized by this chapter and as necessary to provide
+21 services to the governmental entity in compliance with this
+22 section.
+23
+32 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 ARTICLE 4
+2 EVIDENTIARY AND INVESTIGATORY LIMITATIONS
+3
+4 31-21-401. Positive match not reasonable suspicion.
+5
+6 (a) A hit generated by an automatic license plate
+7 reader system shall not, by itself, constitute reasonable
+8 suspicion or probable cause to stop, detain or search a
+9 person or motor vehicle.
+10
+11 (b) Before stopping, detaining or searching a person
+12 or motor vehicle based, in whole or in part, on a hit
+13 generated by an automatic license plate reader system, a
+14 law enforcement officer shall:
+15
+16 (i) Visually confirm that the license plate
+17 number displayed in the hit matches the license plate
+18 number on the motor vehicle; and
+19
+20 (ii) Confirm through the database, agency record
+21 or other source supporting the hotlist entry that the
+22 license plate number remains subject to a valid hotlist
+23 entry.
+33 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1
+2 31-21-402. Inadmissibility.
+3
+4 Captured plate data obtained, retained, accessed, used,
+5 disclosed, transferred, shared or analyzed in violation of
+6 this chapter, and any evidence derived from that captured
+7 plate data, shall be inadmissible as evidence in any civil
+8 or criminal proceeding, except that the evidence may be
+9 offered to prove a violation of this chapter or offered by
+10 a defendant in a criminal proceeding.
+11
+12 ARTICLE 5
+13 ENFORCEMENT AND REMEDIES
+14
+15 31-21-501. Private right of action.
+16
+17 (a) A person whose captured plate data is collected,
+18 retained, accessed, used, disclosed, transferred, shared or
+19 analyzed in violation of this chapter may bring a cause of
+20 action against a person, other than a governmental entity,
+21 who violates this chapter for damages, injunctive relief or
+22 both in a court of competent jurisdiction.
+23
+34 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (b) A violation of this chapter constitutes an injury
+2 to the person whose captured plate data is collected,
+3 retained, accessed, used, disclosed, transferred, shared or
+4 analyzed in violation of this chapter. No person bringing
+5 an action under this section shall be required to plead or
+6 prove actual damages to recover statutory damages under
+7 subsection (c) of this section.
+8
+9 ***********************************************************
+10 *******************
+11 STAFF COMMENT
+12 The Select Committee may wish to consider whether this
+13 statutory-injury approach is appropriate for all violations
+14 of the chapter or only for specified violations involving
+15 collection, acquisition, access, disclosure or use of
+16 captured plate data.
+17
+18 In addition, as currently drafted, a person whose captured
+19 plate data is subject to a violation may bring a cause of
+20 action and recover statutory damages without proving actual
+21 damages. The Select Committee may wish to consider whether
+22 this provision sufficiently identifies the injury necessary
+23 to support a private cause of action and whether additional
+24 limitations are needed for technical or procedural
+25 violations that do not involve misuse of a person's
+26 captured plate data.
+27 ***********************************************************
+28 *******************
+29
+30 (c) A plaintiff prevailing in a cause of action filed
+31 under this section may recover:
+32
+35 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (i) Statutory damages of one thousand dollars
+2 ($1,000.00) for each negligent violation of this chapter
+3 affecting the plaintiff;
+4
+5 (ii) Statutory damages of five thousand dollars
+6 ($5,000.00) for each reckless or intentional violation of
+7 this chapter affecting the plaintiff;
+8
+9 (iii) In lieu of statutory damages under
+10 paragraph (i) or (ii) of this subsection, actual damages if
+11 the actual damages are greater than the statutory damages
+12 available under this subsection;
+13
+14 (iv) In lieu of statutory damages under
+15 paragraphs (i) or (ii) of this subsection, disgorgement of
+16 the plaintiff's pro rata portion of the gross commercial
+17 value derived during the period of the violation from each
+18 dataset containing the plaintiff's captured plate data, if
+19 the plaintiff elects disgorgement and proves the gross
+20 commercial value of the dataset with reasonable certainty.
+21 The plaintiff's pro rata portion shall be calculated by
+22 dividing the gross commercial value derived from the
+36 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 dataset by the number of persons whose captured plate data
+2 was included in the dataset;
+3
+4 (v) Injunctive relief, including an order
+5 requiring captured plate data retained in violation of this
+6 chapter to be deleted and rendered unrecoverable;
+7
+8 (vi) Reasonable attorney fees and costs.
+9
+10 (d) Upon written request by a plaintiff or order of
+11 the court in an action under this section, a vendor or
+12 person, other than a governmental entity, that derived
+13 commercial value from captured plate data shall disclose
+14 the period of the alleged violation, the gross commercial
+15 value derived from the captured plate data, the number of
+16 persons whose captured plate data was included in the
+17 dataset and any information reasonably necessary to
+18 calculate the plaintiff's pro rata portion under paragraph
+19 (c)(iv) of this section, subject to any protective order
+20 entered by the court.
+21
+22 (e) Statutory damages under paragraphs (c)(i) and (ii)
+23 of this section shall be assessed per person and per type
+37 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 of violation and shall not be assessed per read, per image,
+2 per query, per access, per processing event or per data
+3 point. Liability for a single type of violation affecting a
+4 single person shall not exceed the applicable per-person
+5 amount specified under paragraph (c)(i) or (ii) of this
+6 section, regardless of the number of individual acts,
+7 omissions, reads, images, queries, accesses, processing
+8 events or data points constituting that type of violation.
+9 For purposes of this subsection, "type of violation" shall
+10 mean each distinct duty imposed by this chapter that is
+11 violated with respect to the person's captured plate data.
+12 Multiple acts or omissions that violate the same duty with
+13 respect to the same person's captured plate data shall
+14 constitute one (1) type of violation of this chapter.
+15
+16 (f) An action under this section shall be brought not
+17 later than four (4) years after the date the person knew or
+18 reasonably should have known of the violation.
+19
+20 31-21-502. Attorney general enforcement.
+21
+22 (a) The attorney general may bring a civil cause of
+23 action in a court of competent jurisdiction to enforce this
+38 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 chapter. The availability of a private action under W.S.
+2 31-21-501 shall not limit the authority of the attorney
+3 general under this section, and an action by the attorney
+4 general shall not bar or otherwise limit a private action
+5 under W.S. 31-21-501, subject only to the disgorgement
+6 offset provided in subsection (g) of this section.
+7
+8 (b) In investigating a violation of this chapter, the
+9 attorney general may issue a civil investigative demand,
+10 subpoena records, require written responses under oath and
+11 examine or audit any automatic license plate reader system,
+12 device, server, database, software, record or technical
+13 control relating to the collection, retention, access, use,
+14 disclosure, transfer, sharing, analysis or deletion of
+15 captured plate data by a governmental entity, vendor or
+16 other person.
+17
+18 (c) In an action brought under this section, the court
+19 may award:
+20
+21 (i) Injunctive relief, including an order
+22 requiring the deletion of captured plate data retained in
+39 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 violation of this chapter to be deleted and rendered
+2 unrecoverable;
+3
+4 (ii) Civil penalties of ten thousand dollars
+5 ($10,000.00) for each negligent violation of this chapter
+6 affecting a Wyoming resident;
+7
+8 (iii) Civil penalties of twenty-five thousand
+9 dollars ($25,000.00) for each reckless or intentional
+10 violation of this chapter affecting a Wyoming resident;
+11
+12 (iv) Civil penalties of fifty thousand dollars
+13 ($50,000.00) for each day that a pattern or practice of
+14 violations of this chapter continues, beginning upon the
+15 person's receipt of written notice from the attorney
+16 general identifying the pattern or practice and the
+17 specific alleged violations and continuing until the
+18 pattern or practice ceases. Civil penalties under this
+19 paragraph may be awarded in addition to penalties under
+20 paragraph (ii) or (iii) of this subsection, regardless of
+21 whether the pattern or practice affects an identified
+22 Wyoming resident;
+23
+40 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 (v) Disgorgement of the gross commercial value
+2 derived from captured plate data obtained, retained,
+3 accessed, used, disclosed, transferred, shared or analyzed
+4 in violation of this chapter;
+5
+6 (vi) Reasonable attorney fees, costs and
+7 investigative expenses.
+8
+9 (d) For each type of violation affecting each Wyoming
+10 resident, the court may assess a civil penalty under either
+11 paragraph (c)(ii) or (iii) of this section, but not both,
+12 according to the mental state found with respect to that
+13 type of violation affecting that resident. Civil penalties
+14 under paragraphs (c)(ii) and (iii) of this section shall be
+15 assessed per affected Wyoming resident and per type of
+16 violation and shall not be assessed per read, per image,
+17 per query, per access, per processing event or per data
+18 point. Liability for a single type of violation affecting a
+19 single Wyoming resident shall not exceed the applicable
+20 per-resident amount specified under paragraph (c)(ii) or
+21 (iii) of this section, regardless of the number of
+22 individual acts, omissions, reads, images, queries,
+23 accesses, processing events or data points constituting
+41 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 that type of violation. For purposes of this subsection,
+2 "type of violation" shall mean each distinct duty imposed
+3 by this chapter that is violated with respect to the
+4 affected Wyoming resident's captured plate data. Multiple
+5 acts or omissions that violate the same duty with respect
+6 to the same affected Wyoming resident's captured plate data
+7 shall constitute one (1) type of violation. The limitations
+8 imposed under this subsection shall not limit any penalties
+9 under paragraph (c)(iv) of this section.
+10
+11 (e) The attorney general may bring a civil cause of
+12 action under this section based on a pattern or practice of
+13 violations affecting Wyoming residents collectively without
+14 identifying each affected resident. In an action under this
+15 subsection, the court may estimate the number of affected
+16 Wyoming residents for purposes of calculating civil
+17 penalties under paragraphs (c)(ii) and (iii) of this
+18 section based on the evidence available.
+19
+20 (f) In addition to the remedies available under
+21 subsection (c) of this section, if the court finds a
+22 pattern or practice of reckless or intentional violations
+23 of this chapter by a vendor, the court may prohibit the
+42 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 vendor from contracting or entering into an agreement with
+2 any governmental entity in this state for a period
+3 determined by the court but not to exceed five (5) years.
+4 The court may consider the following factors in determining
+5 whether to issue a prohibition on a vendor under this
+6 subsection:
+7
+8 (i) The severity of the violations of this
+9 chapter;
+10
+11 (ii) The number of Wyoming residents affected;
+12
+13 (iii) The vendor's efforts to remediate the
+14 violations, including how promptly the vendor began and
+15 completed remediation after the vendor knew or reasonably
+16 should have known of the violations;
+17
+18 (iv) The likelihood of future violations of this
+19 chapter.
+20
+21 (g) Disgorgement paid under this section or W.S. 31-
+22 21-501(c)(iv) shall offset disgorgement under the other
+23 section to the extent the disgorgement is derived from the
+43 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 same commercial value. Statutory damages under W.S. 31-21-
+2 501 and civil penalties under this section shall not offset
+3 one another.
+4
+5 (h) Except as provided in subsections (d) and (g) of
+6 this section, remedies under this section are cumulative
+7 and shall not limit any other remedy available under this
+8 chapter or other law.
+9
+10 Section 2. W.S. 16-4-203(d) by creating a new
+11 paragraph (xxi) is amended to read:
+12
+13 16-4-203. Right of inspection; grounds for denial;
+14 access of news media; order permitting or restricting
+15 disclosure; exceptions.
+16
+17 (d) The custodian shall deny the right of inspection
+18 of the following records, unless otherwise provided by law:
+19
+20 (xxi) Captured plate data as defined by W.S. 31-
+21 21-101(a)(ii).
+22
+23 Section 3.
+44 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1
+2 (a) The collection and deletion requirements of this
+3 act shall apply to captured plate data collected on or
+4 after July 1, 2027.
+5
+6 (b) The access, use, analysis, disclosure, sale,
+7 sharing and transfer restrictions of this act shall apply
+8 on July 1, 2027 to all captured plate data in a person's
+9 possession or control, regardless of when the captured
+10 plate data was collected.
+11
+12 (c) Except as provided in subsection (b) of this
+13 section, this act shall apply to the use of automatic
+14 license plate reader systems and conduct occurring on or
+15 after July 1, 2027 and shall not apply retroactively to
+16 conduct occurring before July 1, 2027.
+17
+18 (d) Each contract or agreement in effect on July 1,
+19 2027 that governs an automatic license plate reader system
+20 or captured plate data shall be brought into conformity
+21 with this act not later than July 1, 2028. Nothing in this
+22 subsection shall delay the application of this act to the
+23 use of an automatic license plate reader system or to
+45 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0139
+Working Draft
+0.9
+1 captured plate data under subsections (a) through (c) of
+2 this section.
+3
+4 Section 4. This act is effective July 1, 2027.
+5
+6 (END)
+46 [Bill Number]

@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0116
+HOUSE BILL NO. HB0014
+Guardianships-applicability of laws.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to guardianships; clarifying the
+2 applicability of specified guardianship statutes to minors
+3 and adults; and providing for an effective date.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 3-1-112 through 3-1-114 are created
+8 to read:
+9
+10 3-1-112. Guardianships of minors.
+11
+12 For purposes of guardianships established under this title,
+13 W.S. 3-1-102, 3-2-110, 3-2-301 through 3-2-303 and 3-6-106
+14 shall apply only to guardianships for minors except as
+15 otherwise expressly provided in any of these sections.
+16
+1 HB0014
+
+2027 STATE OF WYOMING 27LSO-0116
+1 3-1-113. Guardianships of adults.
+2
+3 For purposes of guardianships established under this title,
+4 W.S. 3-6-107 and chapter 8 of this title shall apply only
+5 to guardianships for adults except as otherwise expressly
+6 provided in any of these sections.
+7
+8 3-1-114. Applicability.
+9
+10 Unless otherwise provided in W.S. 3-1-112 and 3-1-113, the
+11 guardianship statutes in this title shall apply to both
+12 adults and minors.
+13
+14 Section 2. This act is effective July 1, 2027.
+15
+16 (END)
+2 HB0014

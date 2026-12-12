@@ -1,0 +1,83 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0211
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Vehicle sales tax collection-2.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to sales and use tax; clarifying the
+2 collection of sales and use tax by vendors for specified
+3 motor vehicles; specifying the applicable rate of the tax;
+4 and providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 39-15-107(b)(viii) is amended to
+9 read:
+10
+11 39-15-107. Compliance; collection procedures.
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0211
+Working Draft
+0.4
+1 (b) Payment. Except as otherwise provided in this
+2 chapter, there is levied and shall be paid by the purchaser
+3 an excise tax at the rate applied under W.S. 39-15-104 upon
+4 sales and purchases in Wyoming. The vendor shall collect
+5 the tax and give the purchaser a receipt therefor
+6 displaying the tax paid separately. The following shall
+7 apply:
+8
+9 (viii) Notwithstanding W.S. 39-15-107(b)(i), the
+10 tax imposed under this article upon the sale of mopeds, and
+11 motorcycles, as defined in W.S. 31-5-102(a) and off-road
+12 recreational vehicles and multipurpose vehicles as those
+13 terms are defined by W.S. 31-1-101(a)(xv) and motorboats as
+14 defined W.S. 41-13-101(a)(iii) shall be collected by the
+15 vendor in the manner prescribed by this section, provided
+16 that the tax rate applicable to the sale shall be the tax
+17 in effect in the county of the owner's principal residence
+18 as indicated on the owner's driver's license or other
+19 government issued identification;
+20
+21 ***********************************************************
+22 *******************
+23 STAFF COMMENT
+24 This bill does not include any changes to the taxation of
+25 snowmobiles. Addressing snowmobiles in the same manner as
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0211
+Working Draft
+0.4
+1 other motor vehicles in the draft may cause Wyoming to be
+2 out of compliance with the streamlined sales tax agreement.
+3
+4 The bill also does not include any changes to the taxation
+5 of mobile homes. Mobile homes were not included in the
+6 discussions by the Committee or by the working group, but
+7 were listed in the chart presented by the Department of
+8 Transportation at the previous meeting of the Committee.
+9 ***********************************************************
+10 *******************
+11
+12 Section 2. This act is effective July 1, 2027.
+13
+14 (END)
+3 [Bill Number]

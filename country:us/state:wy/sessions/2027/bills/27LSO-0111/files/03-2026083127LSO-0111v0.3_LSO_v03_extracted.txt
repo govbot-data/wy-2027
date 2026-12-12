@@ -1,0 +1,97 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0111
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Data centers industrial property.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to taxation and revenue; clarifying that
+2 data processing centers are property used for industrial
+3 purposes as specified; specifying applicability; and
+4 providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 39-11-101(a)(xiv) by creating a new
+9 subparagraph (D) is amended to read:
+10
+11 39-11-101. Definitions.
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0111
+Working Draft
+0.3
+1 (a) As used in this act unless otherwise specifically
+2 provided:
+3
+4 (xiv) "Property used for industrial purposes"
+5 means those properties valued under W.S. 39-13-102(m)(ii)
+6 through (x), excluding W.S. 39-13-102(m)(vi) and (ix), and
+7 those properties used or held for use for:
+8
+9 (D) The operation of a data processing
+10 services center. As used in this subparagraph, "data
+11 processing services center" means a business or business
+12 unit which is primarily engaged in providing infrastructure
+13 to house a group of network server computers and associated
+14 network storage devices in one (1) physical location in
+15 order to centralize one (1) or more of the following:
+16 storage, management, processing or dissemination of data
+17 and information pertaining to a particular business,
+18 taxonomy or body of knowledge. The business may provide
+19 specialized hosting activities such as web hosting,
+20 streaming services or application hosting; application
+21 service provisioning; or general time-share mainframe
+22 facilities to itself or to its clients. The client of a
+23 data processing services center may be a person or company
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0111
+Working Draft
+0.3
+1 not affiliated with the data processing services center or
+2 other business unit within the business entity which owns
+3 the data processing services center.
+4
+5 ***********************************************************
+6 *******************
+7 STAFF COMMENT
+8 This definition of "data processing services center" is
+9 copied from the definition in the sales and use tax
+10 chapter. See. W.S. 39-15-101(a)(xliv).
+11
+12 The definition is broad and could include small scale
+13 operations or even a server room in an existing commercial
+14 business if it is operated as a separate business unit.
+15
+16 The Committee could consider adding additional
+17 qualifications to target large scale facilities such as the
+18 number of computer servers, the square footage of the
+19 facility, the electricity usage of the facility, the amount
+20 of capital investment or a combination of those or other
+21 factors.
+22 ***********************************************************
+23 *******************
+24
+25 Section 2. This act shall first apply to the tax year
+26 beginning January 1, 2028.
+27
+28 Section 3. This act is effective July 1, 2027.
+29
+30 (END)
+3 [Bill Number]

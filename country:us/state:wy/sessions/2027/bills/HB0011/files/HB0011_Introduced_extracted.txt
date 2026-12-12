@@ -1,0 +1,62 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0056
+HOUSE BILL NO. HB0011
+Game and fish-free and reduced license funding.
+Sponsored by: Joint Travel, Recreation, Wildlife & Cultural
+Resources Interim Committee
+A BILL
+for
+1 AN ACT relating to game and fish; requiring the state
+2 auditor to transfer funds to reimburse the game and fish
+3 department for free and reduced license fees; creating a
+4 continuing appropriation; specifying applicability;
+5 requiring reporting; and providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 23-1-504(c) and (d) is amended to
+10 read:
+11
+12 23-1-504. Free and reduced price license revenue
+13 recoupment program.
+14
+1 HB0011
+
+2027 STATE OF WYOMING 27LSO-0056
+1 (c) Upon receipt of the report and payment request,
+2 the state auditor shall transfer to the game and fish fund
+3 the amount claimed on the payment request from funds
+4 appropriated for this program to the extent available the
+5 legislative stabilization reserve account as soon as
+6 practicable after July 31 of the applicable year.
+7
+8 (d) The game and fish commission shall prepare a
+9 biennial budget request prior to each and submit an annual
+10 report to the state budget session of the legislature for
+11 the purpose of funding the department in accordance with
+12 W.S. 9-2-1014 on the funding received for the free and
+13 reduced price license revenue recoupment program and shall
+14 submit the request to the governor pursuant to W.S.
+15 9-2-1010 through 9-2-1013 under this section for the
+16 previous calendar year.
+17
+18 Section 2. This act shall apply to licenses specified
+19 in W.S. 23-1-504(a) that are sold or issued in calendar
+20 year 2026 and thereafter.
+21
+2 HB0011
+
+2027 STATE OF WYOMING 27LSO-0056
+1 Section 3. This act is effective July 1, 2027.
+2
+3 (END)
+3 HB0011

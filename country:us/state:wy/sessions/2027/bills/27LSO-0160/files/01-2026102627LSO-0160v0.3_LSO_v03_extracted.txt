@@ -1,0 +1,102 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0160
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Miscellaneous offenses-penalty amendments and repeal.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; amending the fine
+2 for the offense of trespass on a closed or unsafe ski area;
+3 removing the maximum imprisonment penalty for the offense
+4 of unsafe or impaired skiing; removing the minimum
+5 imprisonment penalty for second offenses of defrauding a
+6 drug or alcohol screening test; repealing the penalty for a
+7 second or subsequent offense of trespassing unlawfully to
+8 collect resource data; and providing for an effective date.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 Section 1. W.S. 6-3-614(c)(ii), 6-9-201(a)(intro) and
+13 6-9-301(d) are amended to read:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0160
+Working Draft
+0.3
+1
+2 6-3-614. Defrauding drug and alcohol screening tests;
+3 penalties.
+4
+5 (c) A person who violates any provision of subsection
+6 (a) of this section is guilty of:
+7
+8 (ii) A misdemeanor for a second or subsequent
+9 offense and, upon conviction, shall be subject to
+10 imprisonment for not less than seven (7) days nor more than
+11 six (6) months, a fine of not more than seven hundred fifty
+12 dollars ($750.00), or both.
+13
+14 6-9-201. Trespass on closed or unsafe areas within
+15 ski areas; penalty; exceptions.
+16
+17 (a) A person is guilty of a misdemeanor punishable by
+18 a fine of not more than one hundred dollars ($100.00) seven
+19 hundred fifty dollars ($750.00) if he:
+20
+21 6-9-301. Skier safety; skiing while impaired; unsafe
+22 skiing; collisions; penalties.
+23
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0160
+Working Draft
+0.3
+1 (d) Any person violating this section is guilty of a
+2 misdemeanor punishable by imprisonment for not more than
+3 twenty (20) days, a fine of not more than two hundred
+4 dollars ($200.00)., or both.
+5
+6 Section 2. W.S. 6-3-414(d)(ii) is repealed.
+7
+8 ***********************************************************
+9 *******************
+10 STAFF COMMENT
+11
+12 W.S. 6-3-414(d)(ii) specifies the penalty for a second or
+13 subsequent offense of trespassing to unlawfully collect
+14 resource data. The text of the repealed provision is below.
+15
+16 6-3-414. Trespassing to unlawfully collect resource
+17 data; unlawful collection of resource data.
+18
+19 (d) Crimes committed under subsection (a) or (b) of
+20 this section are punishable as follows:
+21
+22 (ii) By imprisonment for not less than ten (10)
+23 days nor more than one (1) year, a fine of not more than
+24 five thousand dollars ($5,000.00), or both, if the person
+25 has previously been convicted of trespassing to unlawfully
+26 collect resource data or unlawfully collecting resource
+27 data.
+28
+29 ***********************************************************
+30 *******************
+31
+32 Section 3. This act is effective July 1, 2027.
+33
+34 (END)
+3 [Bill Number]

@@ -1,0 +1,68 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0160
+HOUSE BILL NO. HB0016
+Miscellaneous offenses-penalty amendments and repeal.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; amending the fine
+2 for the offense of trespass on a closed or unsafe ski area;
+3 amending the penalty for the offense of unsafe or impaired
+4 skiing; removing the minimum imprisonment penalty for
+5 second offenses of defrauding a drug or alcohol screening
+6 test; repealing the penalty for a second or subsequent
+7 offense of trespassing unlawfully to collect resource data;
+8 and providing for an effective date.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 Section 1. W.S. 6-3-614(c)(ii), 6-9-201(a)(intro) and
+13 6-9-301(d) are amended to read:
+14
+15 6-3-614. Defrauding drug and alcohol screening tests;
+16 penalties.
+1 HB0016
+
+2027 STATE OF WYOMING 27LSO-0160
+1
+2 (c) A person who violates any provision of subsection
+3 (a) of this section is guilty of:
+4
+5 (ii) A misdemeanor for a second or subsequent
+6 offense and, upon conviction, shall be subject to
+7 imprisonment for not less than seven (7) days nor more than
+8 six (6) months, a fine of not more than seven hundred fifty
+9 dollars ($750.00), or both.
+10
+11 6-9-201. Trespass on closed or unsafe areas within
+12 ski areas; penalty; exceptions.
+13
+14 (a) A person is guilty of a misdemeanor punishable by
+15 a fine of not more than one hundred dollars ($100.00) one
+16 thousand dollars ($1,000.00) if he:
+17
+18 6-9-301. Skier safety; skiing while impaired; unsafe
+19 skiing; collisions; penalties.
+20
+21 (d) Any person violating this section is guilty of a
+22 misdemeanor punishable by imprisonment for not more than
+23 twenty (20) days one (1) year, a fine of not more than two
+2 HB0016
+
+2027 STATE OF WYOMING 27LSO-0160
+1 hundred dollars ($200.00) one thousand dollars ($1,000.00),
+2 or both.
+3
+4 Section 2. This act is effective July 1, 2027.
+5
+6 (END)
+3 HB0016

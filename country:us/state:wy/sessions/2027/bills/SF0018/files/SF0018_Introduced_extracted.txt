@@ -1,0 +1,312 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0161
+SENATE FILE NO. SF0018
+Felony offenses-penalty consistency amendments.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; amending the
+2 maximum penalty and fine for felony offenses that currently
+3 provide a maximum imprisonment penalty of two (2) years;
+4 amending the maximum fine amounts for felony offenses that
+5 currently specify a maximum imprisonment penalty of three
+6 (3) years; specifying a maximum fine amount for the offense
+7 of interference with a peace officer; amending the fine
+8 amounts for the offenses of perjury, bribery, compensation
+9 for past official behavior, soliciting unlawful
+10 compensation and bribery of an inspector; and providing for
+11 an effective date.
+12
+13 Be It Enacted by the Legislature of the State of Wyoming:
+14
+15 Section 1. W.S. 6-3-304(b), 6-3-502(b)(i),
+16 6-3-503(b), 6-3-504(b)(i), 6-3-1005(b)(ii), 6-5-102(b),
+1 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 6-5-103(b), 6-5-104(b), 6-5-112(a)(intro), 6-5-202(b)(i),
+2 6-5-203(c)(ii), 6-5-204(c), 6-5-206(a)(ii)(intro), 6-5-208,
+3 6-5-209(b), 6-5-301(b), 6-5-303, 6-5-304,
+4 6-5-308(a)(intro), 6-5-309(b), 6-5-407(b) and 6-7-102(b)
+5 are amended to read:
+6
+7 6-3-304. Possession of burglar's tools; penalties.
+8
+9 (b) Possession of burglar's tools is a felony
+10 punishable by imprisonment for not more than three (3)
+11 years, a fine of not more than three thousand dollars
+12 ($3,000.00) five thousand dollars ($5,000.00), or both.
+13
+14 6-3-502. Crimes against intellectual property;
+15 penalties.
+16
+17 (b) A crime against intellectual property is:
+18
+19 (i) A felony punishable by imprisonment for not
+20 more than three (3) years, a fine of not more than three
+21 thousand dollars ($3,000.00) five thousand dollars
+22 ($5,000.00), or both, except as provided in paragraph (ii)
+23 of this subsection;
+2 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1
+2 6-3-503. Crimes against computer equipment or
+3 supplies; interruption or impairment of governmental
+4 operations or public services; penalties.
+5
+6 (b) A person who knowingly and without authorization
+7 destroys, injures or damages a computer, computer system or
+8 computer network and thereby interrupts or impairs
+9 governmental operations or public communication,
+10 transportation or supplies of water, gas or other public
+11 service, is guilty of a felony punishable by imprisonment
+12 for not more than three (3) years, a fine of not more than
+13 three thousand dollars ($3,000.00) five thousand dollars
+14 ($5,000.00), or both.
+15
+16 6-3-504. Crimes against computer users; penalties.
+17
+18 (b) A crime against computer users is:
+19
+20 (i) A felony punishable by imprisonment for not
+21 more than three (3) years, a fine of not more than three
+22 thousand dollars ($3,000.00) five thousand dollars
+3 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 ($5,000.00), or both except as provided in paragraph (ii)
+2 of this subsection;
+3
+4 6-3-1005. Felony cruelty to animals; penalty.
+5
+6 (b) Felony cruelty to animals is a felony punishable
+7 by:
+8
+9 (ii) Imprisonment for not more than two (2)
+10 three (3) years, a fine of not more than five thousand
+11 dollars ($5,000.00), or both.
+12
+13 6-5-102. Bribery; penalties.
+14
+15 (b) Bribery is a felony punishable by imprisonment
+16 for not more than ten (10) years, a fine of not more than
+17 five thousand dollars ($5,000.00) ten thousand dollars
+18 ($10,000.00), or both.
+19
+20 6-5-103. Compensation for past official behavior;
+21 penalties.
+22
+4 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 (b) Compensation for past official behavior is a
+2 felony punishable by imprisonment for not more than ten
+3 (10) years, a fine of not more than five thousand dollars
+4 ($5,000.00) ten thousand dollars ($10,000.00), or both.
+5
+6 6-5-104. Soliciting unlawful compensation; penalties.
+7
+8 (b) Soliciting unlawful compensation is a felony
+9 punishable by imprisonment for not more than ten (10)
+10 years, a fine of not more than five thousand dollars
+11 ($5,000.00) ten thousand dollars ($10,000.00), or both.
+12
+13 6-5-112. Mistreating persons in institutions or
+14 mental hospital; penalties; no bar to other criminal
+15 action.
+16
+17 (a) A person commits a felony punishable by
+18 imprisonment for not more than three (3) years, a fine of
+19 not more than three thousand dollars ($3,000.00) five
+20 thousand dollars ($5,000.00), or both, if he:
+21
+22 6-5-202. Accessory after the fact; penalties.
+23
+5 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 (b) An accessory after the fact commits:
+2
+3 (i) A felony punishable by imprisonment for not
+4 more than three (3) years, a fine of not more than three
+5 thousand dollars ($3,000.00) five thousand dollars
+6 ($5,000.00), or both, if the crime is a felony and the
+7 person acting as an accessory is not a relative of the
+8 person committing the crime;
+9
+10 6-5-203. Compounding; penalties.
+11
+12 (c) Compounding is:
+13
+14 (ii) A felony punishable by imprisonment for not
+15 more than three (3) years, a fine of not more than three
+16 thousand dollars ($3,000.00) five thousand dollars
+17 ($5,000.00), or both if a felony punishable by imprisonment
+18 is compounded;
+19
+20 6-5-204. Interference with peace officer; disarming
+21 peace officer; penalties.
+22
+6 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 (c) A person who intentionally and knowingly disarms
+2 a peace officer of his firearm while that peace officer is
+3 engaged in the lawful performance of his official duties is
+4 guilty of a felony punishable by imprisonment for not more
+5 than five (5) years, a fine of not more than ten thousand
+6 dollars ($10,000.00), or both.
+7
+8 6-5-206. Escape from official detention; penalties.
+9
+10 (a) A person commits a crime if he escapes from
+11 official detention. Escape is:
+12
+13 (ii) A felony punishable by imprisonment for not
+14 more than three (3) years, a fine of not more than three
+15 thousand dollars ($3,000.00) five thousand dollars
+16 ($5,000.00), or both, if the detention is the result of:
+17
+18 6-5-208. Taking controlled substances or liquor into
+19 jails, penal institutions or mental hospitals; penalties.
+20
+21 Except as authorized by a person in charge, a person
+22 commits a felony punishable by imprisonment for not more
+23 than three (3) years, a fine of not more than three
+7 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 thousand dollars ($3,000.00) five thousand dollars
+2 ($5,000.00), or both, if that person takes or passes any
+3 controlled substance or intoxicating liquor into a jail, a
+4 state penal institution, the Wyoming boys' school, Wyoming
+5 girls' school, a correctional facility operated by a
+6 private entity pursuant to W.S. 7-22-102 or the state
+7 hospital.
+8
+9 6-5-209. Taking deadly weapons into jails, penal
+10 institutions, mental hospitals or courtrooms; penalties.
+11
+12 (b) Except as authorized by a presiding judge, a
+13 person commits a misdemeanor punishable by imprisonment for
+14 not more than one (1) year, a fine of not more than five
+15 thousand dollars ($5,000.00), or both, if that person takes
+16 into a courtroom a deadly weapon. Any person convicted of
+17 a second or subsequent offense under this subsection within
+18 five (5) years of the first conviction shall be guilty of a
+19 felony punishable by a fine of not more than five thousand
+20 dollars ($5,000.00), imprisonment for not more than two (2)
+21 three (3) years, or both.
+22
+8 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 6-5-301. Perjury in judicial, legislative or
+2 administrative proceedings; penalties.
+3
+4 (b) Perjury is a felony punishable by imprisonment
+5 for not more than five (5) years, a fine of not more than
+6 five thousand dollars ($5,000.00) ten thousand dollars
+7 ($10,000.00), or both.
+8
+9 6-5-303. False swearing in nonjudicial or
+10 nonadministrative proceeding; false claims or vouchers;
+11 penalties.
+12
+13 (a) A person commits a felony punishable by
+14 imprisonment for not more than two (2) three (3) years, a
+15 fine of not more than two thousand dollars ($2,000.00) five
+16 thousand dollars ($5,000.00), or both, if, while under a
+17 lawfully administered oath or affirmation in a matter where
+18 an oath is authorized by law, he knowingly makes a false
+19 certificate, affidavit, acknowledgment, declaration or
+20 statement other than in a judicial or administrative
+21 proceeding.
+22
+9 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 (b) A person is guilty of a felony punishable by
+2 imprisonment for not more than two (2) three (3) years, a
+3 fine of not more than two thousand dollars ($2,000.00) five
+4 thousand dollars ($5,000.00), or both, if he knowingly
+5 submits a false claim or voucher with intent to defraud.
+6
+7 (c) A person who knowingly makes a false
+8 certification under W.S. 1-2-104 is guilty of a felony
+9 punishable by imprisonment for not more than two (2) three
+10 (3) years, a fine of not more than two thousand dollars
+11 ($2,000.00) five thousand dollars ($5,000.00), or both.
+12
+13 6-5-304. Offering mining claims for filing without
+14 meeting legal prerequisites; penalties.
+15
+16 A person commits a felony punishable by imprisonment for
+17 not more than two (2) three (3) years, a fine of not more
+18 than two thousand dollars ($2,000.00) five thousand dollars
+19 ($5,000.00), or both, if he offers a location certificate
+20 for a placer mining claim or a lode claim or an affidavit
+21 of assessment work to be filed with a county clerk's office
+22 knowing the claim, certificate or affidavit was not
+23 preceded by a proper location of the claim physically upon
+10 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 the ground by establishing a proper notice of claim and
+2 designating the surface boundaries as required by law.
+3
+4 6-5-308. Penalty for filing false document.
+5
+6 (a) A person commits a felony punishable by
+7 imprisonment for not more than two (2) three (3) years, a
+8 fine of not more than two thousand dollars ($2,000.00) five
+9 thousand dollars ($5,000.00), or both, if he files with the
+10 secretary of state and willfully or knowingly:
+11
+12 6-5-309. Unlawful advertising or providing false
+13 documents for fraudulently conveying or leasing real
+14 property; penalties.
+15
+16 (b) Any person who lists or advertises residential
+17 real property for sale knowing that the purported seller
+18 has no legal title or authority to sell the property, or
+19 who rents or leases the property to another person knowing
+20 that he has no lawful ownership or leasehold interest in
+21 the property, shall be guilty of a felony punishable by
+22 imprisonment for not more than two (2) three (3) years, a
+11 SF0018
+
+2027 STATE OF WYOMING 27LSO-0161
+1 fine not to exceed five thousand dollars ($5,000.00), or
+2 both.
+3
+4 6-5-407. Bribery of an inspector employed by a
+5 contractor.
+6
+7 (b) Bribery of an inspector is a felony punishable by
+8 imprisonment for not more than ten (10) years, a fine of
+9 not more than five thousand dollars ($5,000.00) ten
+10 thousand dollars ($10,000.00), or both.
+11
+12 6-7-102. Gambling; professional gambling; penalties.
+13
+14 (b) A person who engages in professional gambling
+15 commits a felony punishable by imprisonment for not more
+16 than three (3) years, a fine of not more than three
+17 thousand dollars ($3,000.00) five thousand dollars
+18 ($5,000.00), or both.
+19
+20 Section 2. This act is effective July 1, 2027.
+21
+22 (END)
+12 SF0018

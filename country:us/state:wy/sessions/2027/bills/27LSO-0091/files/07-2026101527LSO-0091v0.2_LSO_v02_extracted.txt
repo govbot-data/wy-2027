@@ -1,0 +1,69 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.2
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0091
+Working Draft
+0.2
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Political parties-county central committees.
+Sponsored by: Joint Corporations, Elections & Political
+Subdivisions Interim Committee
+A BILL
+for
+1 AN ACT relating to elections; specifying that duly elected
+2 party officials are members of the county central
+3 committees of political parties; and providing for an
+4 effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 22-4-101(b) is amended to read:
+9
+10 22-4-101. Application; composition, election and
+11 qualifications of county central committees; certificate of
+12 election.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0091
+Working Draft
+0.2
+1
+2 (b) The county central committee of each political
+3 party consists of precinct committeemen and committeewomen
+4 elected in the county at the regular biennial primary
+5 election and of any other party officials provided by the
+6 bylaws of the party who have been certified to and recorded
+7 by the secretary of state under W.S. 22-4-120. Except as
+8 provided in subsection (c) of this section, each political
+9 party in each precinct shall elect one (1) committeeman and
+10 one (1) committeewoman for each two hundred fifty (250)
+11 votes or major fraction thereof cast for the party's
+12 candidate for representative in congress in the last
+13 general election, but provided that no precinct shall be
+14 entitled to less than one (1) precinct committeeman and
+15 precinct committeewoman. Precinct committeemen and
+16 committeewomen shall be electors registered in the party
+17 and resident in the precinct. If a precinct boundary line
+18 is changed for any reason, the county commissioners shall
+19 determine the number of precinct committeemen and
+20 committeewomen to which the affected precinct is entitled.
+21
+22 Section 2. This act is effective July 1, 2027.
+23
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0091
+Working Draft
+0.2
+1 (END)
+3 [Bill Number]

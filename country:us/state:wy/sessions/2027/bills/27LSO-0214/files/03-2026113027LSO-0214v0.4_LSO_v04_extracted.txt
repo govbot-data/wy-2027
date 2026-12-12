@@ -1,0 +1,186 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0214
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Penny rounding requirements-2.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to cash payments; requiring rounding for
+2 specified government transactions; authorizing rounding for
+3 specified private transactions; specifying rounding
+4 calculations; providing exclusions; specifying immunity
+5 from liability; specifying duties of the director of the
+6 department of agriculture; and providing for an effective
+7 date.
+8
+9 Be It Enacted by the Legislature of the State of Wyoming:
+10
+11 Section 1. W.S. 9-4-109 and 40-10-137 are created to
+12 read:
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0214
+Working Draft
+0.4
+1 9-4-109. Penny rounding requirements for cash
+2 transactions; exclusions.
+3
+4 (a) If the state or any county, school district,
+5 town, city or other government entity or any agency, board,
+6 commission, department, instrumentality or institution of
+7 those entities accepts a cash payment for the payment of
+8 fees, taxes or any amount due, the final amount due shall
+9 be rounded in accordance with the provisions of W.S. 40-10-
+10 137(a) if the entity is unable to provide exact change for
+11 the transaction because pennies are unavailable.
+12
+13 (b) Nothing in this section shall be construed to
+14 permit any rounding for transactions using credit, debit,
+15 check, cash paid in exact change or any other transaction
+16 that is not by cash payment or that does not require change
+17 to be paid in cash. If a transaction is paid by split
+18 payments where only a portion of the transaction is paid
+19 using cash, only the cash portion of the transaction shall
+20 be subject to rounding under this section.
+21
+22 (c) This section shall not apply to the extent the
+23 application of this section conflicts with or is preempted
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0214
+Working Draft
+0.4
+1 by any rounding requirements that are enacted by federal
+2 law.
+3
+4 40-10-137. Penny rounding authorized; rounding
+5 requirements for cash transactions; exclusions; immunity
+6 from liability.
+7
+8 (a) Notwithstanding any other provision of this
+9 chapter, if a person makes a sale in commerce and the
+10 purchaser offers to pay in cash, the final amount of the
+11 sale may be rounded in accordance with this section if the
+12 seller cannot make exact change for the transaction due to
+13 the unavailability of pennies. Any rounding conducted under
+14 this subsection shall be as follows:
+15
+16 (i) Except as provided in paragraph (iii) of
+17 this subsection, if the final amount of the sale ends in
+18 one cent ($0.01), two cents ($0.02), six cents ($0.06) or
+19 seven cents ($0.07), the amount of the sale shall be
+20 rounded down to the nearest five cents ($0.05);
+21
+22 (ii) If the final amount of the sale ends in
+23 three cents ($0.03), four cents ($0.04), eight cents
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0214
+Working Draft
+0.4
+1 ($0.08) or nine cents ($0.09), the final amount of the sale
+2 shall be rounded up to the nearest five cents ($0.05);
+3
+4 (iii) If the final total amount of the sale is
+5 exactly one cent ($0.01) or two cents ($0.02), the final
+6 amount of the sale shall be rounded up to five cents
+7 ($0.05);
+8
+9 (iv) If the final amount of the sale ends in
+10 zero cents ($0.00) or five cents ($0.05), the final amount
+11 of the sale shall not be rounded.
+12
+13 (b) The amount of any sales tax, use tax or any other
+14 tax applicable to the transaction shall be added to the
+15 amount of the sale before any rounding under this section
+16 to determine the final amount of the sale. No rounding of
+17 the final amount of the sale under this section shall
+18 affect the amount of tax due on the transaction.
+19
+20 (c) If a seller operating out of a commercial
+21 premises that is open to the public is rounding
+22 transactions as provided in this section, the seller shall
+23 display a sign in the commercial premises indicating that
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0214
+Working Draft
+0.4
+1 cash payments that are not in exact change will be subject
+2 to rounding.
+3
+4 (d) Except as otherwise provided in this subsection,
+5 nothing in this section shall be construed to permit any
+6 rounding for purchases by credit, debit, check, cash paid
+7 in exact change or any other payment that is not a cash
+8 payment or that does not require change to be paid in cash.
+9 If a purchase is paid using split payments where only a
+10 portion of the transaction is made using cash, only the
+11 cash portion of the transaction shall be subject to
+12 rounding under this section. Supplemental nutrition
+13 assistance program purchases shall only be rounded to the
+14 extent necessary to comply with federal law.
+15
+16 (e) This section shall not apply to the extent the
+17 application of this section conflicts with or is preempted
+18 by any rounding requirements that are enacted by federal
+19 law.
+20
+21 (f) A seller rounding a transaction in accordance
+22 with the requirements of this section shall not be liable
+23 to any purchaser for any reduction in the amount that would
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0214
+Working Draft
+0.4
+1 otherwise be due to the purchaser if the seller did not
+2 round the transaction.
+3
+4 Section 2. W.S. 40-10-117(b)(xxxi) and
+5 40-10-122(a)(xviii)(A) are amended to read:
+6
+7 40-10-117. Definitions.
+8
+9 (b) As used in this chapter:
+10
+11 (xxxi) "This act" or "this chapter" means W.S.
+12 40-10-117 through 40-10-136 40-10-137.
+13
+14 40-10-122. Powers and duties of the director.
+15
+16 (a) The director shall:
+17
+18 (xviii) Verify advertised prices, price
+19 representations and point-of-sale systems, as necessary to
+20 determine:
+21
+22 (A) The accuracy of prices and
+23 computations, including computations for rounding of cash
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0214
+Working Draft
+0.4
+1 transactions as provided by W.S. 40-10-137, and proper use
+2 of the equipment; and
+3
+4 Section 3. This act is effective July 1, 2027.
+5
+6 (END)
+7 [Bill Number]

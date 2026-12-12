@@ -1,0 +1,145 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0023
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Utilities-regulation exception for electricity generators.
+Sponsored by: Joint Minerals, Business & Economic
+Development Interim Committee
+A BILL
+for
+1 AN ACT relating to public utilities; excluding specified
+2 electricity generators from regulation as a public utility;
+3 requiring rulemaking; and providing for effective dates.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 37-1-101(a)(vi)(H) by creating a new
+8 subdivision (XI) is amended to read:
+9
+10 37-1-101. Definitions.
+11
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0023
+Working Draft
+0.5
+1 (a) As used in chapters 1, 2, 3, 12, 17 and 18 of
+2 this title:
+3
+4 (vi) "Public utility" means and includes every
+5 person that owns, operates, leases, controls or has power
+6 to operate, lease or control:
+7
+8 (H) None of the provisions of this chapter
+9 shall apply to:
+10
+11 (XI) Any electricity producer that
+12 exclusively serves:
+13
+14 (1) One (1) customer with electric
+15 demand of not less than twenty-five (25)_megawatts; or
+16
+17 (2) Not more than four (4)
+18 customers with an aggregate electric demand of not less
+19 than one hundred (100) megawatts.
+20
+21 ***********************************************************
+22 *******************
+23 STAFF COMMENT
+24
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0023
+Working Draft
+0.5
+1 Below is an alternate version of this bill draft that
+2 includes provisions discussed at the meeting (primarily,
+3 limiting this exception to electric generators providing
+4 service to customers for new or expanded demand). The
+5 Committee may wish to consider whether other limits or
+6 requirements should be placed on this exception (for
+7 example, clarifying that an electric generator that is
+8 already regulated as a public utility is or is not eligible
+9 for the exemption under this subdivision).
+10
+11
+12 37-1-101. Definitions.
+13
+14 (a) As used in chapters 1, 2, 3, 12, 17 and 18 of
+15 this title:
+16
+17 (vi) "Public utility" means and includes every
+18 person that owns, operates, leases, controls or has power
+19 to operate, lease or control:
+20
+21 (H) None of the provisions of this chapter
+22 shall apply to:
+23
+24 (XI) Any electricity producer
+25 satisfying the requirements of this subdivision, subject to
+26 all of the following:
+27
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0023
+Working Draft
+0.5
+1 (1) This chapter shall not apply
+2 to any electricity producer that exclusively serves:
+3
+4 a. One (1) customer with
+5 electric demand of not less than twenty-five
+6 (25)_megawatts; or
+7
+8 b. Not more than four (4)
+9 customers with an aggregate electric demand of not less
+10 than one hundred (100) megawatts.
+11
+12 (2) The electricity generation by
+13 a generator specified in subdivision (1) of this
+14 subdivision shall be for electric demand for a customer
+15 that is new demand or has expanded demand on or after July
+16 1, 2027;
+17
+18 (3) The commission may request
+19 information from any person seeking to utilize the
+20 exemption under this subdivision for the limited purpose of
+21 determining whether a person satisfies the requirements of
+22 this subdivision.
+23
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0023
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3
+4
+5 Section 2. The public service commission shall
+6 promulgate all rules necessary to implement this act.
+7
+8 Section 3.
+9
+10 (a) Except as provided in subsection (b) of this
+11 section, this act is effective immediately upon completion
+12 of all acts necessary for a bill to become law as provided
+13 by Article 4, Section 8 of the Wyoming Constitution.
+14
+15 (b) Section 1 of this act is effective July 1, 2027.
+16
+17 (END)
+5 [Bill Number]

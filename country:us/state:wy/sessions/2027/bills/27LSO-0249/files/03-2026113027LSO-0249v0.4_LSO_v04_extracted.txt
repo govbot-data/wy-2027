@@ -1,0 +1,303 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Tax administration revisions.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to taxation and revenue; removing an
+2 archaic reference; preserving and clarifying the historic
+3 distribution of severance taxes; making conforming
+4 amendments; repealing a duplicative provision; and
+5 providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 39-11-102(c)(xi), 39-14-111(g)(ii),
+10 39-14-211(a), 39-14-311(c)(ii), 39-14-411(b)(ii),
+11 39-14-511(c)(ii), 39-14-611(b)(ii), 39-14-711(b)(ii) and
+12 39-14-801 by creating a new subsection (n) are amended to
+13 read:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1
+2 39-11-102. Administration; confidentiality;
+3 department of revenue.
+4
+5 (c) In addition to the other powers and duties
+6 imposed by law, the department shall:
+7
+8 (xi) Require the attorney general or district
+9 attorneys in their respective districts to assist in the
+10 commencement and prosecution of actions and proceedings for
+11 penalties, forfeitures, removals and punishments for
+12 violations of the laws of the state respecting the
+13 assessment and taxation of property, and to represent the
+14 department or board in any litigation in which they may
+15 become involved in the discharge of their duties;
+16
+17 39-14-111. Distribution.
+18
+19 (g) All payments received pursuant to W.S.
+20 39-14-107(b)(iii) shall be transferred to an account. The
+21 monies in this account shall be invested or deposited in
+22 accordance with W.S. 9-4-714 through 9-4-831, and any
+23 interest earned shall be credited to the general fund. The
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1 revenue under W.S. 39-14-107(b)(iii) shall be distributed
+2 in accordance with this section subject to the following:
+3
+4 (ii) Revenues which are earned and received
+5 during the first three (3) calendar quarters of the fiscal
+6 year shall be distributed within the first fifteen (15)
+7 days of October, January and April. For the last quarter of
+8 each fiscal year, revenues earned or received shall be
+9 distributed not later than June 30. In computing
+10 distributions for the last quarter, the state treasurer
+11 shall use the most recent consensus revenue estimating
+12 group estimates to the extent that earnings cannot be
+13 determined by June 30. Not later than September 15, the
+14 state treasurer department of revenue shall compute the
+15 actual earnings for the last quarter of the preceding
+16 fiscal year and make adjustments to the October
+17 distributions in an amount equal to the difference between
+18 revenues earned and actual distributions for the preceding
+19 fiscal year.
+20
+21 39-14-211. Distribution.
+22
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1 (a) The state treasurer department of revenue shall
+2 transfer the revenue collected from the severance tax
+3 imposed by W.S. 39-14-204(a)(i) to the state treasurer for
+4 deposit into the permanent Wyoming mineral trust fund. The
+5 state treasurer department of revenue shall transfer the
+6 revenue collected from the severance tax imposed by W.S.
+7 39-14-204(a)(ii), (iii) and (iv) into the severance tax
+8 distribution account.
+9
+10 39-14-311. Distribution.
+11
+12 (c) All payments received pursuant to W.S.
+13 39-14-307(b)(iii) shall be transferred to an account. The
+14 monies in this account shall be invested or deposited in
+15 accordance with W.S. 9-4-714 through 9-4-831, and any
+16 interest earned shall be credited to the general fund. The
+17 revenue under W.S. 39-14-307(b)(iii) shall be distributed
+18 in accordance with this section, subject to the following:
+19
+20 (ii) Revenues which are earned and received
+21 during the first three (3) calendar quarters of the fiscal
+22 year shall be distributed within the first fifteen (15)
+23 days of October, January and April. For the last quarter of
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1 each fiscal year, revenues earned or received shall be
+2 distributed not later than June 30. In computing
+3 distributions for the last quarter, the state treasurer
+4 shall use the most recent consensus revenue estimating
+5 group estimates to the extent that earnings cannot be
+6 determined by June 30. Not later than September 15, the
+7 state treasurer department of revenue shall compute the
+8 actual earnings for the last quarter of the preceding
+9 fiscal year and make adjustments to the October
+10 distributions in an amount equal to the difference between
+11 revenues earned and actual distributions for the preceding
+12 fiscal year.
+13
+14 39-14-411. Distribution.
+15
+16 (b) All payments received pursuant to W.S.
+17 39-14-407(b)(iii) shall be transferred to an account. The
+18 monies in this account shall be invested or deposited in
+19 accordance with W.S. 9-4-714 through 9-4-831, and any
+20 interest earned shall be credited to the general fund. The
+21 revenue under W.S. 39-14-407(b)(iii) shall be distributed
+22 in accordance with subsection (a) of this section, subject
+23 to the following:
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1
+2 (ii) Revenues which are earned and received
+3 during the first three (3) calendar quarters of the fiscal
+4 year shall be distributed within the first fifteen (15)
+5 days of October, January and April. For the last quarter of
+6 each fiscal year, revenues earned or received shall be
+7 distributed not later than June 30. In computing
+8 distributions for the last quarter, the state treasurer
+9 shall use the most recent consensus revenue estimating
+10 group estimates to the extent that earnings cannot be
+11 determined by June 30. Not later than September 15, the
+12 state treasurer department of revenue shall compute the
+13 actual earnings for the last quarter of the preceding
+14 fiscal year and make adjustments to the October
+15 distributions in an amount equal to the difference between
+16 revenues earned and actual distributions for the preceding
+17 fiscal year.
+18
+19 39-14-511. Distribution.
+20
+21 (c) All payments received pursuant to W.S.
+22 39-14-507(b)(iii) shall be transferred to an account. The
+23 monies in this account shall be invested or deposited in
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1 accordance with W.S. 9-4-714 through 9-4-831, and any
+2 interest earned shall be credited to the general fund. The
+3 revenue under W.S. 39-14-507(b)(iii) shall be distributed
+4 in accordance with subsections (a) and (b) of this section,
+5 subject to the following:
+6
+7 (ii) Revenues which are earned and received
+8 during the first three (3) calendar quarters of the fiscal
+9 year shall be distributed within the first fifteen (15)
+10 days of October, January and April. For the last quarter of
+11 each fiscal year, revenues earned or received shall be
+12 distributed not later than June 30. In computing
+13 distributions for the last quarter, the state treasurer
+14 shall use the most recent consensus revenue estimating
+15 group estimates to the extent that earnings cannot be
+16 determined by June 30. Not later than September 15, the
+17 state treasurer department of revenue shall compute the
+18 actual earnings for the last quarter of the preceding
+19 fiscal year and make adjustments to the October
+20 distributions in an amount equal to the difference between
+21 revenues earned and actual distributions for the preceding
+22 fiscal year.
+23
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1 39-14-611. Distribution.
+2
+3 (b) All payments received pursuant to W.S.
+4 39-14-607(b)(iii) shall be transferred to an account. The
+5 monies in this account shall be invested or deposited in
+6 accordance with W.S. 9-4-714 through 9-4-831, and any
+7 interest earned shall be credited to the general fund. The
+8 revenue under W.S. 39-14-607(b)(iii) shall be distributed
+9 in accordance with subsection (a) of this section, subject
+10 to the following:
+11
+12 (ii) Revenues which are earned and received
+13 during the first three (3) calendar quarters of the fiscal
+14 year shall be distributed within the first fifteen (15)
+15 days of October, January and April. For the last quarter of
+16 each fiscal year, revenues earned or received shall be
+17 distributed not later than June 30. In computing
+18 distributions for the last quarter, the state treasurer
+19 shall use the most recent consensus revenue estimating
+20 group estimates to the extent that earnings cannot be
+21 determined by June 30. Not later than September 15, the
+22 state treasurer department of revenue shall compute the
+23 actual earnings for the last quarter of the preceding
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1 fiscal year and make adjustments to the October
+2 distributions in an amount equal to the difference between
+3 revenues earned and actual distributions for the preceding
+4 fiscal year.
+5
+6 39-14-711. Distribution.
+7
+8 (b) All payments received pursuant to W.S.
+9 39-14-707(b)(iii) shall be transferred to an account. The
+10 monies in this account shall be invested or deposited in
+11 accordance with W.S. 9-4-714 through 9-4-831, and any
+12 interest earned shall be credited to the general fund. The
+13 revenue under W.S. 39-14-707(b)(iii) shall be distributed
+14 in accordance with this section, subject to the following:
+15
+16 (ii) Revenues which are earned and received
+17 during the first three (3) calendar quarters of the fiscal
+18 year shall be distributed within the first fifteen (15)
+19 days of October, January and April. For the last quarter of
+20 each fiscal year, revenues earned or received shall be
+21 distributed not later than June 30. In computing
+22 distributions for the last quarter, the state treasurer
+23 shall use the most recent consensus revenue estimating
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1 group estimates to the extent that earnings cannot be
+2 determined by June 30. Not later than September 15, the
+3 state treasurer department of revenue shall compute the
+4 actual earnings for the last quarter of the preceding
+5 fiscal year and make adjustments to the October
+6 distributions in an amount equal to the difference between
+7 revenues earned and actual distributions for the preceding
+8 fiscal year.
+9
+10 39-14-801. Severance tax distributions; distribution
+11 account created; formula.
+12
+13 (n) The state treasurer shall distribute revenues to
+14 local governments under paragraphs (e)(vi) and (viii) of
+15 this section quarterly in an amount equal to one-fourth
+16 (1/4) of the amount estimated to be collected in the
+17 current fiscal year based upon the most recent consensus
+18 revenue estimating group estimates. Not later than
+19 September 15 of each year, the state treasurer shall
+20 compute actual severance tax collections for the months of
+21 the preceding fiscal year for which estimates were used in
+22 computing distributions. The state treasurer shall make
+23 adjustments to distributions during the current fiscal year
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0249
+Working Draft
+0.4
+1 in an amount equal to the difference between revenues
+2 earned and actual distributions for the current fiscal
+3 year.
+4
+5 Section 2. W.S. 39-14-211(e) is repealed.
+6
+7 Section 3. This act is effective immediately upon
+8 completion of all acts necessary for a bill to become law
+9 as provided by Article 4, Section 8 of the Wyoming
+10 Constitution.
+11
+12 (END)
+11 [Bill Number]

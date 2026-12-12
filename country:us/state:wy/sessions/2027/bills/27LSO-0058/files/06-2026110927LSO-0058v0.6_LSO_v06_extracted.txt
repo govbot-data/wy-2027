@@ -1,0 +1,506 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.6
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Game and fish trust fund.
+Sponsored by: Joint Travel, Recreation, Wildlife & Cultural
+Resources Interim Committee
+A BILL
+for
+1 AN ACT relating to the administration of the government;
+2 creating the game and fish statutory trust fund; specifying
+3 expenditure requirements for the fund; providing for the
+4 investment of the fund; providing an annual spending policy
+5 for the fund; providing definitions; making conforming
+6 amendments; amending the distribution of specified
+7 severance taxes; creating accounts; providing an
+8 appropriation; requiring reports; specifying applicability;
+9 and providing for an effective date.
+10
+11 Be It Enacted by the Legislature of the State of Wyoming:
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4
+5 This bill draft (as currently drafted) authorizes the State
+6 Treasurer to invest this trust fund in stocks and equities.
+7 Under Article 16, Section 6(a)(ii)(B) of the Wyoming
+8 Constitution, this bill would require a 2/3 vote of each
+9 house for enactment.
+10
+11 During the Committee's May meeting, there were several
+12 ideas and suggestions for the structure and funding
+13 mechanism for this bill draft (which creates a trust fund
+14 for the Game and Fish Department). The Committee will need
+15 to consider, among other things, the following:
+16
+17 • The method for creating the inviolate trust fund
+18 (i.e., a brand new account/fund; repurposing a current
+19 account as the trust fund; etc.). Based on the motion
+20 that was made in May, this draft would repurpose the
+21 statutory trust fund in W.S. 23-1-501(f) as the trust
+22 fund.
+23 • The general parameters for the trust fund (i.e.,
+24 should the fund use a "total return" investment
+25 model). Based on the motion, this draft currently
+26 would provide an account that utilizes the total-
+27 return model.
+28 • The mechanisms for funding the account (further
+29 discussed and outlined later in the bill draft).
+30
+31 ***********************************************************
+32 *******************
+33
+34 Section 1. W.S. 23-1-505 is created to read:
+35
+36 23-1-505. Game and fish trust fund; investments;
+37 earnings; expenditures.
+38
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 (a) As used in this section, "trust fund" means the
+2 Wyoming game and fish trust fund continued and specified in
+3 subsection (b) of this section.
+4
+5 (b) The trust account created in W.S. 23-1-501(f) is
+6 hereby continued and redesignated as the Wyoming game and
+7 fish trust fund. The trust fund shall consist of those
+8 funds designated to the trust fund by law and all monies
+9 received from all contributions, grants, gifts, transfers,
+10 bequests and donations to the trust fund. The commission
+11 and department are authorized to accept grants, gifts,
+12 transfers, bequests and donations for the trust fund,
+13 including those that are limited in their purposes by the
+14 grantor. The state treasurer, or the treasurer's designee,
+15 who shall be registered under the Investment Advisor's Act
+16 of 1940, as amended, if required to be registered by the
+17 terms of that act, may invest the unobligated, unencumbered
+18 balance of the trust fund in equities, including stocks of
+19 corporations. Investments under this subsection shall be in
+20 accordance with W.S. 9-4-715(a) and (c) through (e) and 9-
+21 4-716. In adopting investment policy statements for the
+22 trust fund, the state loan and investment board, in
+23 consultation with the investment funds committee, shall
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 seek to preserve the balance of the trust fund in a manner
+2 that strives for the highest possible risk-adjusted total
+3 net return consistent with an appropriate level of safety
+4 and liquidity. Earnings from the investment of the trust
+5 fund shall be credited to the trust fund.
+6
+7 (c) The amount of monies available for transfer from
+8 the trust fund to the Wyoming game and fish fund in any one
+9 (1) fiscal year shall constitute the spending policy,
+10 subject to all of the following:
+11
+12 (i) For purposes of calculating the spending
+13 policy under this paragraph, the amount available for
+14 transfer shall equal six percent (6%) of a rolling multi-
+15 year average market value of the trust account, which shall
+16 be calculated as follows:
+17
+18 (A) For fiscal year 2028, the rolling
+19 average market value shall be equal to the market value of
+20 the trust account, as calculated on the first day of the
+21 fiscal year;
+22
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 (B) For fiscal year 2029, the rolling
+2 average market value shall be equal to the previous two (2)
+3 year average market value of the trust account, as
+4 calculated on the first day of the fiscal year;
+5
+6 (C) For fiscal year 2030, the rolling
+7 average market value shall be equal to the previous three
+8 (3) year average market value of the trust account, as
+9 calculated on the first day of the fiscal year;
+10
+11 (D) For fiscal year 2031, the rolling
+12 average market value shall be equal to the previous four
+13 (4) year average market value of the trust account, as
+14 calculated on the first day of the fiscal year;
+15
+16 (E) For fiscal year 2032 and each fiscal
+17 year thereafter, the rolling average market value shall be
+18 equal to the previous five (5) year average market value of
+19 the trust account, as calculated on the first day of the
+20 fiscal year.
+21
+22 (ii) Nothing in this subsection shall be
+23 construed to limit the commission and the department from
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 expending funds that are specially appropriated or credited
+2 to the trust fund when the appropriation, contribution,
+3 grant, gift, transfer, bequest or donation so provides.
+4 Funds specified in this paragraph shall not be counted or
+5 included in the rolling multi-year average market value for
+6 purposes of calculating the spending policy as specified in
+7 paragraph (i) of this subsection.
+8
+9 (d) As soon as possible on and after July 1, 2028 and
+10 July 1 of each subsequent fiscal year, the state treasurer
+11 shall transfer from the trust fund to the Wyoming game and
+12 fish fund specified in W.S. 23-1-501(a) the amount
+13 specified as the spending policy amount under subsection
+14 (c) of this section.
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19
+20 During the Committee's meeting in May, the Committee
+21 discussed various options for funding the new Game and Fish
+22 Trust Fund. One mechanism that is included in this bill
+23 draft is the transfer of the funds in the trust account in
+24 W.S. 23-1-501(f). This staff comment provides additional
+25 options for funding the new trust fund based on that
+26 discussion. The Committee will need to decide which option
+27 (or options) should be used to fund the trust fund, in
+28 addition to the transfer of funds from the existing account
+29 in W.S. 23-1-501(f) (approximately $37,600,000).
+30
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 Option 1: Appropriation
+2
+3 Section 3. On the effective date of this act, the
+4 state auditor shall transfer XXX dollars from the
+5 [fund/account] to the Wyoming game and fish trust fund, as
+6 created by section 1 of this act.
+7
+8 Option 2: Over-The-Cap Severance Tax Distribution
+9
+10 Section 2. W.S. 39-14-801(d)(intro) and by creating a
+11 new subsection (n) is amended to read:
+12
+13 39-14-801. Severance tax distributions; distribution
+14 account created; formula.
+15
+16 (d) After making distributions pursuant to
+17 subsections (b), (c), (f) and (j) of this section,
+18 distributions under subsection (e) of this section shall be
+19 made from the severance tax distribution account. The
+20 amount of distributions under subsection (e) of this
+21 section shall not exceed one hundred fifty-five million
+22 dollars ($155,000,000.00) in any fiscal year. To the extent
+23 that distributions under subsection (e) of this section
+24 would exceed that amount in any fiscal year, the excess
+25 shall be credited to the general fund, subject to
+26 subsection (n) of this section.
+27
+28 (n) For fiscal year 2028 [fiscal years 2028
+29 and/through XXX], from funds to be transferred to the
+30 general fund under subsection (d) of this section, XXX
+31 dollars, or as much thereof as is available, shall be
+32 transferred to the Wyoming game and fish trust fund created
+33 in W.S. 23-1-505, prior to any transfer to the general
+34 fund.
+35
+36 Option 3: Investment Earnings
+37
+38 Section 3. Notwithstanding W.S. 9-4-719(c), the state
+39 auditor shall calculate the amount by which realized
+40 earnings from the permanent Wyoming mineral trust fund
+41 attributable to fiscal year 2027 are in excess of the
+42 spending policy amount for fiscal year 2027 that is
+43 determined under W.S. 9-4-719(d). The transfer under this
+44 section shall not exceed the amount calculated by the state
+45 auditor. As soon as practicable on or after July 1, 2027,
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 the state auditor shall transfer from the general fund to
+2 which the earnings are deposited the amount calculated
+3 under this section to the Wyoming game and fish trust fund
+4 created in section 1 of this act.
+5
+6 ***********************************************************
+7 *******************
+8
+9 Section 2. W.S. 9-4-715(p)(v), 23-1-503, 23-2-
+10 306(a)(ii)(A) and (b)(i) and 39-14-801 by creating a new
+11 subsection (n) are amended to read:
+12
+13 9-4-715. Permissible investments.
+14
+15 (p) There is created the pool A investment account.
+16 The state treasurer, or his designee, which shall be
+17 registered under the Investment Advisor's Act of 1940 as
+18 amended if required to be registered by the terms of that
+19 act as amended, pursuant to subsections (c) and (d) of this
+20 section and after consultation with the state agency or
+21 agencies receiving or administering investment earnings
+22 from the monies invested in the pool A investment account,
+23 may invest monies comprising the pool A investment account
+24 in equities including stocks of corporations in accordance
+25 with subsections (a) and (c) through (e) of this section
+26 and W.S. 9-4-716. The state loan and investment board, in
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 consultation with the state agency or agencies receiving or
+2 administering investment earnings from the monies invested
+3 in the pool A investment account, shall annually review the
+4 state investment policy statements for the investment pool
+5 created by this subsection as required under W.S. 9-4-716.
+6 On and after July 1, 2024, any new fund or account that is
+7 added to the pool A investment account shall have and
+8 maintain a cash balance, as determined consistent with W.S.
+9 9-4-108, of not less than five million dollars
+10 ($5,000,000.00). Monies in the following funds shall be
+11 invested in the pool A investment account:
+12
+13 (v) The trust account within the Wyoming game
+14 and fish fund created by W.S. 23-1-501(f) and Any other
+15 monies designated by the Wyoming game and fish commission
+16 for investment in the Pool A investment account from within
+17 the Wyoming game and fish fund created by W.S. 23-1-501;
+18
+19 ***********************************************************
+20 *******************
+21 STAFF COMMENT
+22
+23 This bill draft uses the trust account created in W.S. 23-
+24 1-501(f) as the account/vehicle to create the Game and Fish
+25 Trust Fund.
+26
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 The structure of this bill draft (particularly the language
+2 in Section 5, below) could be used to transfer other funds
+3 and accounts of the Game and Fish Department into the new
+4 Game and Fish Trust Fund.
+5
+6 Depending on what accounts are transferred, the language in
+7 the new section for the trust fund, W.S. 23-1-505, may need
+8 to be amended to account for the various uses and purposes
+9 of those particular accounts.
+10
+11 ***********************************************************
+12 *******************
+13
+14 23-1-503. Annual reports.
+15
+16 The commission shall submit an annual report of its
+17 official transactions and audit reports, and the conditions
+18 of Wyoming wildlife in accordance with W.S. 9-2-1014. As
+19 part of the annual report required under this section, the
+20 commission shall report on the amount of funds transferred
+21 to the game and fish fund from the Wyoming game and fish
+22 trust fund under W.S. 23-1-505(d).
+23
+24 ***********************************************************
+25 *******************
+26 STAFF COMMENT
+27
+28 Part of the proceeds from the sales of conservation stamps
+29 and lifetime conservation stamps are transferred to the
+30 trust account created in W.S. 23-1-501(f), which is used to
+31 create the Game and Fish Trust Fund in this bill draft. The
+32 amendments to W.S. 23-2-306 below would have the same ratio
+33 of proceeds go to the new trust fund. For the Committee's
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 reference, the entire text of W.S. 23-2-306(a) and (b) is
+2 included below.
+3
+4 ***********************************************************
+5 *******************
+6
+7 23-2-306. Conservation stamp; exemptions.
+8
+9 (a) Subject to subsections (b), (c) and (d) of this
+10 section and the applicable fee under W.S. 23-1-701, each
+11 sportsman licensed under W.S. 23-2-101, 23-2-107 or 23-2-
+12 201 shall purchase a single conservation stamp for twenty-
+13 one dollars ($21.00) which shall be valid for the time
+14 period specified in commission rules not to exceed twelve
+15 (12) months. The stamp or an authorization signifying
+16 purchase of the stamp shall be in the possession of any
+17 person exercising rights under any fishing or hunting
+18 license issued pursuant to W.S. 23-2-101, 23-2-107 or 23-2-
+19 201. Holders of special limited fishing permits issued
+20 under W.S. 23-2-207 and holders of licenses only under W.S.
+21 23-1-302(q), 23-2-101(j)(v) and (vi), 23-2-201(d)(vi),
+22 (vii) and (ix), 23-2-201(f) and 23-2-201(g) are exempt from
+23 the provisions of this section when exercising hunting or
+24 fishing privileges provided under those specific licenses.
+25 Except as provided in subsection (e) of this section,
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 revenues collected from the sale of each stamp under this
+2 subsection shall be deposited as follows:
+3
+4 (i) Twenty-five percent (25%) of the revenues
+5 collected under this subsection into the account created
+6 under W.S. 23-1-501(e);
+7
+8 (ii) Of the amount remaining:
+9
+10 (A) Fifty percent (50%) into the trust
+11 account created under W.S. 23-1-501(f) Wyoming game and
+12 fish trust fund created in W.S. 23-1-505; and
+13
+14 (B) Fifty percent (50%) into the game and
+15 fish fund.
+16
+17 (b) A lifetime conservation stamp may be purchased
+18 for one hundred eighty-five dollars ($185.00) plus the
+19 applicable fee under W.S. 23-1-701. Revenues collected
+20 from the sale of each stamp under this subsection shall be
+21 deposited as follows:
+22
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 (i) Fifty percent (50%) into the trust account
+2 created under W.S. 23-1-501(f) Wyoming game and fish trust
+3 fund created in W.S. 23-1-505; and
+4
+5 (ii) Fifty percent (50%) into the account
+6 created under W.S. 23-1-501(e).
+7
+8 39-14-801. Severance tax distributions; distribution
+9 account created; formula.
+10
+11 (n) For fiscal year 2028 and each fiscal year
+12 thereafter, when distributions under subsection (d) of this
+13 section equal the amount that is forecasted in the
+14 consensus revenue estimating group's most recent January
+15 forecast, additional funds that would otherwise be
+16 distributed under subsection (d) of this section shall be
+17 credited as follows:
+18
+19 (i) Twenty percent (20%) to the general fund;
+20
+21 (ii) Eighty percent (80%) to the Wyoming game and
+22 fish trust fund created in W.S. 23-1-505, until the balance
+23 of the game and fish trust fund reaches XXX dollars (XX).
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 After reaching this balance, one hundred percent (100%)
+2 shall be credited to the general fund.
+3
+4 Section 3. W.S. 23-1-501(f) is repealed.
+5
+6 ***********************************************************
+7 *******************
+8 STAFF COMMENT
+9
+10 W.S. 23-1-501(f) created the separate trust account for the
+11 Game and Fish Fund; this trust account is transferred to
+12 the new trust fund created in this act (see Section 5,
+13 below).
+14
+15 23-1-501. Game and fish fund.
+16
+17 (f) A trust account separate and apart from the trust
+18 account established under subsection (d) of this section is
+19 created within the Wyoming game and fish fund. The account
+20 shall consist of those funds appropriated or designated to
+21 the account by law or by gift from whatever source. Funds
+22 deposited within the account are intended to be inviolate
+23 and constitute a permanent or perpetual trust account which
+24 shall be invested by the state treasurer as authorized by
+25 law and in a manner to obtain the highest net return
+26 possible consistent with preservation of the account
+27 corpus. Earnings from investment of the account corpus
+28 shall be credited by the state treasurer into the Wyoming
+29 game and fish fund to be expended by the commission for
+30 purposes specified under subsection (b) of this section.
+31
+32 ***********************************************************
+33 *******************
+34
+35 Section 4. Nothing in this act shall be construed to
+36 impair any expenditure, transfer or investment of funds
+37 from the trust account created in W.S. 23-1-501(f), as
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0058
+Working Draft
+0.6
+1 repealed by this act, that is made before the effective
+2 date of this act.
+3
+4 Section 5. On July 1, 2027, the state auditor shall
+5 transfer the balance of the trust account created in W.S.
+6 23-1-501(f), as repealed by this act, including all
+7 realized and unrealized investment earnings, from the trust
+8 account into the Wyoming game and fish trust fund created
+9 by W.S. 23-1-505, as created by section 1 of this act.
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14
+15 In light of the Committee's discussion in September, the
+16 Committee may wish to consider the following for Section 5:
+17
+18 Section 5. On July 1, 2027, the state auditor shall
+19 transfer the trust account created in W.S. 23-1-501(f) into
+20 the Wyoming game and fish trust fund created by W.S. 23-1-
+21 505, as created by section 1 of this act.
+22
+23 ***********************************************************
+24 *******************
+25
+26 Section 6. This act is effective July 1, 2027.
+27
+28 (END)
+15 [Bill Number]

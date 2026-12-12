@@ -1,0 +1,101 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.6
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0049
+Working Draft
+0.6
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Pari-mutuel wagering breakage.
+Sponsored by: HDraft Committee
+A BILL
+for
+1 AN ACT relating to pari-mutuel wagering; requiring
+2 distribution of pari-mutuel event breakage amounts as
+3 specified; creating a definition; specifying applicability,
+4 and providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 11-25-102(a) by creating a new
+9 paragraph (xxv), 11-25-201(b)(ii) and (c) are amended to
+10 read:
+11
+12 11-25-102. Definitions.
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0049
+Working Draft
+0.6
+1 (a) As used in this act:
+2
+3 (xxv) "Breakage" means the odd cents from the
+4 amount payable remaining due to rounding on each dollar
+5 wagered which is otherwise distributable in a pari-mutuel
+6 pool.
+7
+8 11-25-201. Pari-mutuel permits; fees and reports;
+9 disposition of funds; enforcement of provisions.
+10
+11 (b) Every Wednesday following any pari-mutuel event,
+12 the permittee shall:
+13
+14 (ii) Pay an amount equal to one-quarter percent
+15 (1/4%) of the total amount wagered attributable to historic
+16 pari-mutuel events and one and one-half percent (1 1/2%) of
+17 the total amount wagered attributable to live pari-mutuel
+18 events, shown by the report to the commission, and an
+19 amount equal to the breakage on historic and live
+20 pari-mutuel events collected under subsection (c) of this
+21 section, to be credited by the state treasurer to a
+22 separate account, in the manner indicated in subsection (d)
+23 of this section;
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0049
+Working Draft
+0.6
+1
+2 (c) The permittee may retain an amount equal to
+3 nineteen and four-tenths percent (19.40%) of the total
+4 amount wagered shown by the report and may retain up to an
+5 additional five percent (5%) of the amount wagered on
+6 multiple or exotic wagers. The permittee shall retain may
+7 collect the breakage on not more than ten cents ($.10) and
+8 one cent ($.01), which the permittee shall pay to the
+9 commission as specified under paragraph (b)(ii) of this
+10 section. The permittee shall retain unclaimed tickets not
+11 claimed within one (1) year following the event for the
+12 expenses of the race meet and purses and for the promotion
+13 of the racing industry.
+14
+15 Section 2.
+16
+17 (a) The amendments to W.S. 11-25-201(b)(ii) and W.S.
+18 11-25-201(c) made by section 1 of this act shall not apply
+19 to a pari-mutuel permit issued before the effective date of
+20 this act during the remaining term of the permit. Upon
+21 renewal of a pari-mutuel permit, the requirements specified
+22 by W.S. 11-25-201(b)(ii) and W.S. 11-25-201(c), as amended
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0049
+Working Draft
+0.6
+1 by section 1 of this act, shall apply to the holder of a
+2 permit.
+3
+4 Section 3. This act is effective July 1, 2027.
+5
+6 (END)
+4 [Bill Number]

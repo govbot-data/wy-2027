@@ -1,0 +1,187 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0113
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Administrative rules-legislative review.
+Sponsored by: Management Audit Committee
+A BILL
+for
+1 AN ACT relating to administrative procedure; requiring
+2 agencies to provide notice of major rules as specified;
+3 clarifying the definition of major rule; requiring
+4 rulemaking; and providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 16-3-103(a)(i) by creating a new
+9 subparagraph (M) and (f) and 28-9-109(h)(intro) and (i) are
+10 amended to read:
+11
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0113
+Working Draft
+0.3
+1 16-3-103. Adoption, amendment and repeal of rules;
+2 notice; hearing; emergency rules; proceedings to contest;
+3 review and approval by governor.
+4
+5 (a) Prior to an agency's adoption, amendment or
+6 repeal of all rules other than interpretative rules or
+7 statements of general policy, the agency shall:
+8
+9 (i) Give at least forty-five (45) days notice of
+10 its intended action. Notice shall be mailed to all persons
+11 making timely requests of the agency for advanced notice of
+12 its rulemaking proceedings and to the attorney general, the
+13 secretary of state's office as registrar of rules, and the
+14 legislative service office if a state agency. The agency
+15 shall submit a copy of the proposed rules, in a format
+16 conforming to any requirements prescribed pursuant to
+17 subsection (f) of this section, with the notice given to
+18 the legislative service office. The notice shall include:
+19
+20 (M) If the rules are major rules as defined
+21 in W.S. 28-9-109(h), a statement that the rules are major
+22 rules, a statement of the need for the major rule and any
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0113
+Working Draft
+0.3
+1 additional information necessary for the regulatory
+2 analysis required by W.S. 28-9-109.
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7
+8 The Committee may wish to consider whether the additional
+9 notice and rulemaking requirements in W.S.
+10 16-3-103(a)(i)(M) and (f)(ii) are necessary. During
+11 development of the Regulatory Impact Analysis process,
+12 questions have arisen regarding the practicability of
+13 requiring an agency to identify a proposed rule as a major
+14 rule and provide a separate statement of need at the Notice
+15 of Intent stage. The requirements may create additional
+16 administrative responsibilities for agencies and may
+17 necessitate additional review, tracking, or processing by
+18 the Secretary of State's Office. The language may also
+19 create uncertainty where a rule has not yet been formally
+20 qualified or designated as a major rule. This issue may
+21 warrant further consideration if Management Council
+22 designation is, or is not, removed from the major rule
+23 review process as discussed below.
+24
+25 ***********************************************************
+26 *******************
+27
+28 (f) The state registrar of rules shall:
+29
+30 (i) Prescribe a format for state agencies to
+31 follow in preparing proposed amendments to existing rules
+32 which shall ensure that additions to and deletions from
+33 existing language are clearly indicated;.
+34
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0113
+Working Draft
+0.3
+1 (ii) Adopt rules necessary to ensure that state
+2 agencies provide information necessary for the regulatory
+3 analysis required by W.S. 28-9-109 and as required in
+4 subparagraph (a)(i)(M) of this section.
+5
+6 28-9-109. Agency rules; analysis and review.
+7
+8 (h) "Major rule" means a rule, including other than
+9 an emergency rule, or a rule that is required to be
+10 promulgated to comply with federal statute or federal
+11 regulation, unless that rule is designated as a major rule
+12 by management council, under W.S. 28-9-109 that will result
+13 in or is likely to result in one (1) or more of the
+14 following:
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19
+20 As LSO has developed the RIA process, questions have arisen
+21 about whether Management Council should retain authority to
+22 designate major rules. The Committee may wish to preserve
+23 that authority as a practical screening and prioritization
+24 mechanism before a rule proceeds through the full
+25 Regulatory Impact Analysis process, consistent with LSO’s
+26 implementation and comparable to the Administrative Rules
+27 Review process. Emergency rules and federally required
+28 rules could remain outside routine Management Council
+29 review without being categorically excluded from possible
+30 major-rule designation. Retaining this discretionary
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0113
+Working Draft
+0.3
+1 authority may preserve flexibility for unusual or
+2 significant rules while keeping the review process
+3 administrable. Below is alternative language that would
+4 retain the requirement for Management Council to designate
+5 major rules:
+6
+7 (h) "Major rule" shall not include an emergency rule
+8 or a rule that is required to be promulgated to comply with
+9 federal statute or federal regulation unless the rule is
+10 specifically designated by management council as a major
+11 rule. "Major rule" means a rule, including an emergency
+12 rule, designated by management council under W.S. 28-9-109
+13 this section that will result in or is likely to result in
+14 one (1) or more of the following:
+15
+16 ***********************************************************
+17 *******************
+18
+19 (i) An annual impact on the economy of Wyoming
+20 that will result in direct or indirect costs of not less
+21 than one million dollars ($1,000,000.00) five hundred
+22 thousand dollars ($500,000.00);
+23
+24 (ii) Significant adverse effects on competition,
+25 employment, investment, productivity or innovation in the
+26 state, including significant adverse effects on individual
+27 industries or regions within Wyoming.
+28
+29 ***********************************************************
+30 *******************
+31 STAFF COMMENT
+32 As previously discussed, paragraph (ii) above is not being
+33 amended but is included in the draft for Committee
+34 discussion. Paragraph (ii) does not include any measurable
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0113
+Working Draft
+0.3
+1 benchmarks which may make it difficult for agencies to
+2 apply in determining whether or not a rule is a major rule
+3 for purposes of this act.
+4 ***********************************************************
+5 *******************
+6
+7 Section 2. This act is effective July 1, 2027.
+8
+9 (END)
+6 [Bill Number]

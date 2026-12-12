@@ -1,0 +1,133 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0127
+SENATE FILE NO. SF0009
+Modification of charter school resources.
+Sponsored by: Joint Education Interim Committee
+A BILL
+for
+1 AN ACT relating to charter school funding; modifying the
+2 computation of charter school average daily membership;
+3 modifying funding of charter schools; making conforming
+4 amendments; providing for an appropriation; and providing
+5 for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 21-3-314(a)(i)(intro), (iv) and (v)
+10 and 21-13-309(m)(iv)(A) and by creating a new subparagraph
+11 (D) are amended to read:
+12
+13 21-3-314. Separate charter school ADM; determination
+14 of charter school funding.
+15
+1 SF0009
+
+2027 STATE OF WYOMING 27LSO-0127
+1 (a) Each student attending a charter school shall be
+2 counted among the average daily membership of the school
+3 district in which the school is located and the school
+4 shall be included in the district's configuration of
+5 schools reported to the state superintendent under W.S.
+6 21-13-309(m)(iv). Average daily membership of the charter
+7 school shall be calculated as follows:
+8
+9 (i) Notwithstanding W.S. 21-13-309(m)(iv)(A)
+10 21-13-309(m)(iv), in the first year of operation, the
+11 average daily membership for the charter school shall be
+12 based on the following:
+13
+14 (iv) Notwithstanding W.S. 21-13-309(m)(iv)(A)
+15 21-13-309(m)(iv), in the second and third year of charter
+16 school operation, the average daily membership of a charter
+17 school shall be based upon the prior school year average
+18 daily membership adjusted by the enrollment count taken on
+19 October 1 of the applicable school year;
+20
+21 (v) Notwithstanding W.S. 21-13-309(m)(iv)(A)
+22 21-13-309(m)(iv), for any charter school in its fourth or
+23 subsequent year of charter school operation and the charter
+2 SF0009
+
+2027 STATE OF WYOMING 27LSO-0127
+1 school expands its enrollment to include one (1) or more
+2 consecutive grade levels above its current school
+3 configuration of grades, the average daily membership for
+4 the charter school shall be adjusted by the enrollment
+5 count taken on October 1 of the first year of operation
+6 under the expanded grade level or levels.
+7
+8 21-13-309. Determination of amount to be included in
+9 foundation program for each district.
+10
+11 (m) In determining the amount to be included in the
+12 foundation program for each district, the state
+13 superintendent shall:
+14
+15 (iv) Based upon reports from each district on
+16 schools operating within that district for the current
+17 school year and on grade configurations contained within
+18 each reported school during that school year, compute the
+19 average daily membership (ADM) for each reported school and
+20 each grade within each reported school in accordance with
+21 identified grade configurations subject to the following:
+22
+3 SF0009
+
+2027 STATE OF WYOMING 27LSO-0127
+1 (A) Except as provided under subparagraph
+2 (D) of this paragraph, if the district's average ADM for
+3 the two (2) immediately preceding school years is greater
+4 than the district's ADM from the previous school year, each
+5 reported school shall be computed based upon the average of
+6 the school's ADM counts completed at the end of the two (2)
+7 immediately preceding school years, otherwise each reported
+8 school within the district shall be computed based on the
+9 school's ADM for the previous school year;
+10
+11 (D) The ADM computed in subparagraph (A) of
+12 this paragraph shall exclude any ADM reported for charter
+13 schools authorized under W.S. 21-3-301 et seq. For each
+14 charter school authorized under W.S. 21-3-301 et seq.,
+15 except as provided under W.S. 21-3-314(a), if a charter
+16 school's average ADM for the two (2) immediately preceding
+17 school years is greater than the charter school's ADM from
+18 the previous school year, each reported school shall be
+19 computed based upon the average of the school's ADM counts
+20 completed at the end of the two (2) immediately preceding
+21 school years, otherwise each reported school shall be
+22 computed based on the school's ADM for the previous school
+23 year.
+4 SF0009
+
+2027 STATE OF WYOMING 27LSO-0127
+1
+2 Section 2. There is appropriated one million one
+3 hundred fifty thousand dollars ($1,150,000.00) from the
+4 public school foundation program account to the department
+5 of education-school finance for the purpose of making
+6 payments to school districts for increased school
+7 foundation program amounts attributable to the charter
+8 school average daily membership calculation required by
+9 this act for the period beginning with the effective date
+10 of this act and ending June 30, 2028. This appropriation
+11 shall not be transferred or expended for any other purpose
+12 and any unexpended, unobligated funds remaining from this
+13 appropriation shall revert as provided by law on June 30,
+14 2028.
+15
+16 Section 3. This act is effective immediately upon
+17 completion of all acts necessary for a bill to become law
+18 as provided by Article 4, Section 8 of the Wyoming
+19 Constitution.
+20
+21 (END)
+5 SF0009

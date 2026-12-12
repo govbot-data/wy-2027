@@ -1,0 +1,158 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0242
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+WICHE veterinary students amendments.
+Sponsored by: Joint Labor, Health & Social Services Interim
+Committee
+A BILL
+for
+1 AN ACT relating to higher education; requiring veterinary
+2 students who receive educational loan repayment through the
+3 western interstate commission for higher education to
+4 practice in Wyoming as specified; allowing students to
+5 complete additional training before being required to repay
+6 educational costs; specifying applicability; repealing
+7 provisions; and providing for an effective date.
+8
+9 Be It Enacted by the Legislature of the State of Wyoming:
+10
+11 Section 1. W.S. 21-16-202(b)(iv)(A)(II) and (C) is
+12 amended to read:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0242
+Working Draft
+0.4
+1
+2 21-16-202. When binding; notice of ratification;
+3 power of governor to appoint commissioners; powers of
+4 commissioners generally; appropriation of monies.
+5
+6 (b) In addition to those powers granted to the
+7 commissioners in the compact, the commissioners are
+8 directed and empowered:
+9
+10 (iv) In the interest of recruiting health care
+11 professionals to Wyoming, to impose a repayment program for
+12 participating students in dentistry, medicine, podiatry,
+13 occupational therapy, physical therapy, optometry,
+14 physician assistant programs, veterinary medicine and
+15 osteopathic medicine and obtain an agreement from each
+16 student first admitted as a WICHE program student to a
+17 participating institution of higher education for the 2013-
+18 2014 academic year and thereafter, subject to the
+19 following:
+20
+21 (A) The student agrees to:
+22
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0242
+Working Draft
+0.4
+1 (II) Repay all amounts expended by the
+2 state of Wyoming on the student's education through the
+3 WICHE program, together with interest which shall begin
+4 accruing after the student's graduation, or residency or
+5 completion of additional training in the student's field,
+6 whichever is later, but in no event later than eight (8)
+7 years after the student enters into an agreement, upon
+8 terms specified by the commission. However, interest shall
+9 begin to accrue when the student has withdrawn from the
+10 professional school or a residency program as determined by
+11 the commission or is otherwise not making satisfactory
+12 progress toward completion of the degree program as
+13 determined by the commission. Money expended under this
+14 paragraph shall accrue at an annual interest rate equal to
+15 that charged for federal Stafford loans at the time
+16 interest begins to accrue, which rate shall be adjusted
+17 annually to equal the federal Stafford loan rate. In no
+18 event shall the interest rate be greater than eight percent
+19 (8%).
+20
+21 ***********************************************************
+22 *******************
+23 STAFF COMMENT
+24
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0242
+Working Draft
+0.4
+1 The above amendment allowing students to complete
+2 additional training in their field seems to be outside the
+3 scope of the original intent of this bill, and might be
+4 seen as a separate topic in violation of the single subject
+5 rule for bills.
+6
+7 ***********************************************************
+8 *******************
+9
+10 (C) Any amounts paid by medical, podiatry,
+11 osteopathic, occupational therapy, physical therapy,
+12 optometry, physician assistant, veterinary medicine or
+13 dental students in accordance with the contractual
+14 arrangements authorized under this paragraph shall be
+15 credited to a WICHE program repayment account which shall
+16 be expended upon appropriation by the legislature;
+17
+18 Section 2. W.S. 21-16-202(b)(iv)(D) is repealed.
+19
+20 ***********************************************************
+21 *******************
+22 STAFF COMMENT
+23
+24 The repealed language is highlighted as follows:
+25
+26 21-16-202. When binding; notice of ratification;
+27 power of governor to appoint commissioners; powers of
+28 commissioners generally; appropriation of monies.
+29
+30 (b) In addition to those powers granted to the
+31 commissioners in the compact, the commissioners are
+32 directed and empowered:
+33
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0242
+Working Draft
+0.4
+1 (iv) In the interest of recruiting health care
+2 professionals to Wyoming, to impose a repayment program for
+3 participating students in dentistry, medicine, podiatry,
+4 occupational therapy, physical therapy, optometry,
+5 physician assistant programs and osteopathic medicine and
+6 obtain an agreement from each student first admitted as a
+7 WICHE program student to a participating institution of
+8 higher education for the 2013-2014 academic year and
+9 thereafter, subject to the following:
+10
+11 (D) The provisions of this paragraph shall
+12 not apply to the field of veterinary medicine.
+13
+14 ***********************************************************
+15 *******************
+16
+17 Section 3. This act shall apply to veterinary
+18 students who are accepted into the western interstate
+19 commission for higher education program on and after July
+20 1, 2027.
+21
+22 Section 4. This act is effective July 1, 2027.
+23
+24 (END)
+5 [Bill Number]

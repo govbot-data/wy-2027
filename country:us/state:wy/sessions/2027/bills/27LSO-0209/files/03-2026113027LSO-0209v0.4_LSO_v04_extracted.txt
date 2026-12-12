@@ -1,0 +1,288 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0209
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Governmental property-2.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to property taxation; providing a
+2 definition of "used primarily for a governmental purpose"
+3 for purposes of determining property taxes; providing
+4 related definitions; making conforming amendments;
+5 repealing conflicting provisions; and providing for an
+6 effective date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 39-11-101(a) by creating new
+11 paragraphs (xviii) through (xxiii) and by renumbering
+12 (xviii) as (xxiv), 39-11-105(a)(i)(intro), (ii)(intro),
+13 (iv) and (v)(intro) are amended to read:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0209
+Working Draft
+0.4
+1
+2 39-11-101. Definitions.
+3
+4 (a) As used in this act unless otherwise specifically
+5 provided:
+6
+7 (xviii) "Used primarily for a governmental
+8 purpose" means that the property is used for one (1) or
+9 more of the limited purposes by a governmental entity as
+10 specified in this paragraph. The limited purposes of a
+11 governmental entity are health, safety and welfare use,
+12 educational use, transportation use, public infrastructure
+13 use and administrative use. "Used primarily for a
+14 governmental purpose" shall not include any of the
+15 following:
+16
+17 (A) Property owned by a governmental entity
+18 acting in its proprietary capacity that is used to conduct
+19 activities that are primarily carried on through private
+20 enterprises;
+21
+22 (B) Property used for recreation of any
+23 kind including, without limitation, cabin rentals,
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0209
+Working Draft
+0.4
+1 campgrounds, bowling alleys, movie theatres, shooting
+2 ranges, sports complexes, golf courses, fairgrounds,
+3 community event centers, recreation centers, auditoriums,
+4 parks used primarily for leisure or entertainment and any
+5 similar recreation facilities;
+6
+7 (C) Property that is leased, licensed,
+8 permitted or otherwise used by a non-governmental entity
+9 including airplane hangars leased for private use, property
+10 used for commercial operations, housing for employees
+11 regardless of whether a fee is charged, land leased for
+12 agricultural or other use, land under privately owned
+13 structures, medical clinics operated by a private entity,
+14 school buildings that are no longer used for governmental
+15 purposes and any other property occupied or used by a
+16 private entity;
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21 Subparagraph (C) above makes a different policy choice than
+22 2025 SF 81 which created an exemption for state land
+23 agricultural leases and also creates a temporary exemption
+24 for all state land including leases under privately owned
+25 structures.
+26 ***********************************************************
+27 *******************
+28
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0209
+Working Draft
+0.4
+1 (D) Idle government property including
+2 vacant land and vacant structures, unless the governmental
+3 entity is required by statute to hold the property for a
+4 specific future governmental use;
+5
+6 (E) Government property that is held for
+7 sale, lease or economic development, including business
+8 parks and other economic development properties.
+9
+10 (xix) "Administrative use" means the use of
+11 property solely for the essential administration of the
+12 government, limited to the state capitol, courthouses, city
+13 or town hall buildings and government office buildings that
+14 are necessary for the performance of governmental duties
+15 required by statute;
+16
+17 ***********************************************************
+18 *******************
+19 STAFF COMMENT
+20 Note that there may be governmental duties that are
+21 required by law other than statute, such as constitutional
+22 requirements and duties specified by regulation or
+23 ordinance. It may be advisable to instead specify
+24 "governmental duties required by law" which would be
+25 somewhat broader than statutory duties.
+26 ***********************************************************
+27 *******************
+28
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0209
+Working Draft
+0.4
+1 (xx) "Educational use" means the use of property
+2 for public schools, community colleges and the University
+3 of Wyoming, limited to school buildings, classrooms,
+4 administrative buildings necessary for educational
+5 instruction, bus barns and libraries. "Educational use"
+6 does not include arts facilities, athletic facilities or
+7 other amenities that are not necessary for educational
+8 instruction;
+9
+10 ***********************************************************
+11 *******************
+12 STAFF COMMENT
+13 It is unclear whether administrative buildings would be
+14 necessary for "instruction". It may be advisable to instead
+15 use "necessary to administer the state educational system"
+16 or similar language to indicate that they may not be
+17 directly involved in the instruction of students.
+18
+19 Schools and colleges may have a requirement in law to
+20 provide for art instruction or to provide for athletics as
+21 part of physical education. As an alternative, it may be
+22 advisable to delete the specific references to art and
+23 athletic facilities and instead provide for a general
+24 exclusion of those facilities that are not necessary for
+25 the operation of the educational system as required by law.
+26 ***********************************************************
+27 *******************
+28
+29 (xxi) "Health, safety and welfare use" means the
+30 use of property solely for one (1) or more of the following
+31 essential public purposes:
+32
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0209
+Working Draft
+0.4
+1 (A) Public health departments;
+2
+3 (B) Military and military base facilities;
+4
+5 (C) Civil or criminal justice, including
+6 courts and related facilities;
+7
+8 (D) Law enforcement;
+9
+10 (E) Fire protection;
+11
+12 (F) Hospitals and other health care
+13 facilities operated directly by a governmental entity;
+14
+15 (G) Animal control to the extent required
+16 by statute;
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21 As noted above, it may be advisable to specify duties as
+22 required by law here and in subparagraph (J) below.
+23 ***********************************************************
+24 *******************
+25
+26 (H) Sewer or water systems;
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0209
+Working Draft
+0.4
+1
+2 (J) Garbage collection or disposal required
+3 by statute;
+4
+5 (K) Correctional facilities;
+6
+7 (M) Veterans care facilities operated
+8 directly by a governmental entity.
+9
+10 (xxii) "Public infrastructure use" means the use
+11 of property solely for alleys, sidewalks, cemeteries
+12 maintained by a governmental entity as required by law and
+13 parking lots that are necessary for the operation of other
+14 facilities that are used primarily for a governmental
+15 purpose;
+16
+17 (xxiii) "Transportation use" means the use of
+18 property solely for roads, streets, interstates, facilities
+19 necessary for the construction, maintenance, operation or
+20 repair of roads, streets and interstates, aviation
+21 facilities used for public transportation, public buses and
+22 rights-of-way that are dedicated to the public;
+23
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0209
+Working Draft
+0.4
+1 (xviii)(xxiv) "This act" means W.S. 39-11-101
+2 through 39-23-111.
+3
+4 39-11-105. Exemptions.
+5
+6 (a) The following property is exempt from property
+7 taxation:
+8
+9 (i) Property owned by the United States the
+10 majority of which is used primarily for a governmental
+11 purpose. The following property is not owned and used
+12 primarily for a governmental purpose:
+13
+14 (ii) Subject to paragraph (xlvii) of this
+15 subsection, Property of the state of Wyoming that is owned
+16 and used primarily for a governmental purpose is exempt
+17 from property taxation. For purposes of this paragraph
+18 "governmental purpose" includes the lease of state school
+19 lands and state land leased for agricultural purposes. The
+20 following property is not owned and used primarily for a
+21 governmental purpose:
+22
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0209
+Working Draft
+0.4
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 As noted above, the language: ""governmental purpose"
+5 includes the lease of state school lands and state land
+6 leased for agricultural purposes" is contrary to W.S. 39-
+7 11-101(a)(xviii)(B) above which provides that agricultural
+8 leases are not a governmental purpose. The Committee may
+9 wish to consider whether that language should be removed
+10 from subparagraph (B) and added to the definition of
+11 "governmental purpose" so that it would be permissible for
+12 all types of government property, whether to remove the
+13 exemption from this paragraph or whether to leave it as-is
+14 which would create a distinction between state land leased
+15 for agricultural purposes and other governmental property
+16 that is leased for agricultural purposes.
+17 ***********************************************************
+18 *******************
+19
+20 (iv) Property of a Wyoming school district owned
+21 and used primarily for a governmental purpose; excluding
+22 teacherages;
+23
+24 (v) Property of Wyoming cities and towns owned
+25 and used primarily for a governmental purpose; including:
+26
+27 Section 2. W.S. 39-11-105(a)(i)(A) through (E),
+28 (ii)(A) through (D) and (v)(A) through (F) is repealed.
+29
+30 Section 3. This act is effective January 1, 2028.
+31 (END)
+9 [Bill Number]

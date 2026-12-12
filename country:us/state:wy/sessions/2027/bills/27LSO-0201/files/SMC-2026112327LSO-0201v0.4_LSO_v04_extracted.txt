@@ -1,0 +1,109 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0201
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Gaming-background checks.
+Sponsored by: HDraft Committee
+A BILL
+for
+1 AN ACT relating to gaming; amending fingerprinting
+2 requirements for background checks for specified persons
+3 regulated by the Wyoming gaming commission; requiring
+4 initial fingerprint submissions and authorizing subsequent
+5 submissions as specified; and providing for an effective
+6 date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 7-19-201(a)(vi), 11-25-104(f)(intro)
+11 and (k) are amended to read:
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0201
+Working Draft
+0.4
+1 7-19-201. State or national criminal history record
+2 information.
+3
+4 (a) The following persons shall be required to submit
+5 to fingerprinting in order to obtain state and national
+6 criminal history record information:
+7
+8 (vi) Persons applying for a an initial permit or
+9 license under W.S. 11-25-104(f), or if required by the
+10 Wyoming gaming commission, and persons required under W.S.
+11 11-25-104(k);
+12
+13 11-25-104. Gaming commission; officers; director;
+14 meetings; quorum; records; licenses generally; effect of
+15 financial interest in events.
+16
+17 (f) Each permittee, licensee, any current and
+18 prospective employee, volunteer and contract employee of a
+19 permittee or licensee and each person who has access to
+20 restricted areas or animals housed on permitted event
+21 grounds for horse racing or for pari-mutuel activities
+22 shall be licensed by the commission and shall comply with
+23 all rules and regulations and all orders issued by the
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0201
+Working Draft
+0.4
+1 commission. No person shall hold any event with pari-mutuel
+2 wagering without obtaining a permit. The commission may
+3 require that all permittees, licensees, current and
+4 prospective employees, volunteers and contract employees of
+5 a permittee or licensee and each person who has access to
+6 restricted areas or animals housed on permitted event
+7 grounds for horse racing or for pari-mutuel activities,
+8 upon initial application, to submit fingerprints to the
+9 Wyoming division of criminal investigation to perform a
+10 criminal history background check pursuant to W.S. 7-19-201
+11 in order to obtain state and national criminal history
+12 record information. The division may of criminal
+13 investigation is authorized to share the results of the
+14 criminal history background check with the commission
+15 pursuant to W.S. 7-19-106(a)(xxxv). For purposes of this
+16 subsection, permittees, licensees, current and prospective
+17 employees, volunteers and contract employees of a permittee
+18 or licensee, shall include the following as defined:
+19
+20 (k) The commission shall access criminal history
+21 record information for all operators and vendors under
+22 article 3 of this chapter and all licensees, permittees and
+23 employees of the commission under W.S. 9-1-627(d) for the
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0201
+Working Draft
+0.4
+1 purposes of this act. Every applicant for a permit or
+2 license under this act shall provide the commission
+3 fingerprints upon initial application and other information
+4 necessary for a criminal history record background check as
+5 provided under W.S. 7-19-201. For any person for whom the
+6 commission is authorized to access criminal history record
+7 information under this act, the commission may require
+8 subsequent fingerprint submissions following the person's
+9 initial fingerprint submission as the commission determines
+10 necessary.
+11
+12 Section 2. This act is effective July 1, 2027.
+13
+14 (END)
+4 [Bill Number]

@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0019
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Enhanced oil recovery severance tax exemption-reporting.
+Sponsored by: Joint Minerals, Business & Economic
+Development Interim Committee
+A BILL
+for
+1 AN ACT relating to taxation and revenue; amending reporting
+2 requirements for the severance tax exemption for tertiary
+3 oil production; and providing for an effective date.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 39-14-205(q) is amended to read:
+8
+9 39-14-205. Exemptions.
+10
+11 (q) Tertiary production resulting from projects
+12 certified by the Wyoming oil and gas conservation
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0019
+Working Draft
+0.4
+1 commission after July 1, 2026 and before July 1, 2031 is
+2 exempt from the severance taxes imposed by W.S.
+3 39-14-204(a)(iii) for a period of five (5) years from the
+4 date of first tertiary production. Not later than November
+5 1, 2026 and each November 1 thereafter until November 1,
+6 2036, the oil and gas conservation commission and the
+7 department shall report to the joint revenue interim
+8 committee and the joint minerals, business and economic
+9 development interim committee on the tertiary production
+10 qualifying for the exemption under this subsection. The
+11 report shall include the amount of production, the number
+12 of operators qualifying for the exemption, the number of
+13 wells, the amount of severance taxes paid on that
+14 production, the amount of severance taxes exempted under
+15 this subsection and the ad valorem and sales taxes paid in
+16 connection with that production.
+17
+18 Section 2. This act is effective immediately upon
+19 completion of all acts necessary for a bill to become law
+20 as provided by Article 4, Section 8 of the Wyoming
+21 Constitution.
+22
+23 (END)
+2 [Bill Number]

@@ -1,0 +1,412 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.7
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Wyoming stable tokens-state payments and receipts.
+Sponsored by: Select Committee on Blockchain, Financial
+Technology and Digital Innovation Technology
+A BILL
+for
+1 AN ACT relating to trade and commerce; authorizing the
+2 state and specified governmental entities to accept Wyoming
+3 stable tokens as payment; authorizing the state and
+4 specified governmental entities to make payments with
+5 Wyoming stable tokens; specifying the treatment of Wyoming
+6 stable tokens for accounting purposes; making conforming
+7 amendments; requiring rulemaking; specifying applicability;
+8 and providing for effective dates.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 Section 1. W.S. 40-31-111 is created to read:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1
+2 40-31-111. Wyoming stable tokens; state payments and
+3 receipts; accounting.
+4
+5 (a) As used in this section, "state" means the state
+6 of Wyoming, including the legislative branch, the judicial
+7 branch and each executive branch agency as defined by W.S.
+8 9-2-1002(a)(i). "State" shall not include cities, towns,
+9 counties, school districts, joint powers boards, airport
+10 boards, public corporations, special districts, the
+11 University of Wyoming, community college districts or any
+12 other political subdivision of the state.
+13
+14 (b) Notwithstanding any other provision of law
+15 governing the form or medium of payment, the state may:
+16
+17 (i) Make payments with Wyoming stable tokens.
+18 Payments made with Wyoming stable tokens to vendors or
+19 contractors shall be subject to subsection (c) of this
+20 section;
+21
+22 (ii) Accept Wyoming stable tokens as a method of
+23 payment.
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1
+2 (c) A vendor or contractor may elect, in writing, to
+3 receive payment with Wyoming stable tokens. No vendor or
+4 contractor shall be required to accept payment with Wyoming
+5 stable tokens. Before the state makes a payment to a vendor
+6 or contractor with Wyoming stable tokens, the state shall
+7 provide notice to the vendor or contractor outlining the
+8 redemption of Wyoming stable tokens under W.S. 40-31-107.
+9 If a vendor or contractor elects to receive payment in
+10 Wyoming stable tokens, the payment shall be enforceable as
+11 satisfaction of the payment obligation owed by the state.
+12 For purposes of this subsection, payment with Wyoming
+13 stable tokens shall be deemed made when the Wyoming stable
+14 tokens are transferred to the account, digital wallet or
+15 other payment destination designated in writing by the
+16 vendor or contractor. The state shall not be liable for an
+17 erroneous account, digital wallet or other payment
+18 destination designation provided by the vendor or
+19 contractor.
+20
+21 (d) The state shall not make or accept payments under
+22 this section in any virtual currency, as defined by W.S.
+23 34-29-101(a)(iv), other than Wyoming stable tokens.
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1
+2 (e) For purposes of determining the amount paid or
+3 received in Wyoming stable tokens under this section and
+4 for accounting purposes, each Wyoming stable token shall be
+5 valued at its notional value, which shall be one dollar
+6 ($1.00) per Wyoming stable token. For purposes of state
+7 accounting and financial administration, Wyoming stable
+8 tokens shall be recorded and reported in the same manner as
+9 short-term cash equivalents, to the extent consistent with
+10 generally accepted accounting principles and applicable
+11 governmental accounting standards.
+12
+13 (f) Wyoming stable tokens received by, held by or
+14 owned by the state under this section may be held and
+15 managed by the commission on behalf of the state or by one
+16 (1) or more financial institutions selected by the
+17 commission pursuant to W.S. 40-31-105(a)(iv). The
+18 commission may receive, hold and manage Wyoming stable
+19 tokens on behalf of the state in accordance with this
+20 section and rules promulgated pursuant to subsection (g) of
+21 this section.
+22
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1 (g) The state treasurer, in consultation with the
+2 state auditor and the commission, shall promulgate rules
+3 necessary to administer payments made or received by the
+4 state under this section, including rules governing the
+5 custody, receipt, disbursement, valuation, accounting and
+6 reconciliation of Wyoming stable tokens, the time at which
+7 payments are deemed made or received, payment confirmation,
+8 transaction fees and the conversion or redemption of
+9 Wyoming stable tokens.
+10
+11 (h) A county may accept or make payments with Wyoming
+12 stable tokens if authorized by resolution adopted by the
+13 board of county commissioners. A city or town may accept or
+14 make payments with Wyoming stable tokens if authorized by
+15 ordinance adopted by the governing body of the city or
+16 town. The University of Wyoming or a community college
+17 district may accept or make payments with Wyoming stable
+18 tokens if authorized by official action of the applicable
+19 board of trustees. A school district, joint powers board,
+20 airport board, public corporation, special district or any
+21 other political subdivision of the state may accept or make
+22 payments with Wyoming stable tokens if authorized by
+23 official action of the political subdivision's governing
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1 body and in accordance with this section. An entity that
+2 elects to accept or make payments with Wyoming stable
+3 tokens under this subsection shall adopt policies and
+4 procedures, consistent with rules promulgated pursuant to
+5 this section to the extent applicable, governing the
+6 custody, receipt, disbursement, valuation, accounting,
+7 reconciliation, the time at which payments are deemed made
+8 or received, payment confirmation, transaction fees and the
+9 conversion or redemption of Wyoming stable tokens for
+10 payments made or received by the entity. Wyoming stable
+11 tokens accepted, held or disbursed by an entity authorized
+12 to accept or make payments with Wyoming stable tokens under
+13 this subsection may be held and managed by the commission
+14 on behalf of the entity or by one (1) or more financial
+15 institutions selected by the entity from among the
+16 financial institutions selected or approved by the
+17 commission under W.S. 40-31-105(a)(iv).
+18
+19 (j) Wyoming stable tokens accepted, held, disbursed,
+20 converted or redeemed under this section shall be subject
+21 to applicable budgeting, appropriation, procurement,
+22 contracting, fund, accounting and auditing requirements.
+23
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1 (k) Nothing in this section shall be construed to:
+2
+3 (i) Require any person to make payment with
+4 Wyoming stable tokens to the state or to any entity
+5 authorized to accept payments with Wyoming stable tokens
+6 under subsection (h) of this section;
+7
+8 (ii) Require any vendor or contractor to accept
+9 payment with Wyoming stable tokens from the state or any
+10 entity authorized to make payments with Wyoming stable
+11 tokens under subsection (h) of this section;
+12
+13 (iii) Make a Wyoming stable token legal tender or
+14 alter the legal tender status of United States coin or
+15 currency;
+16
+17 (iv) Require any person to accept a Wyoming
+18 stable token in satisfaction of any debt or payment
+19 obligation except as expressly agreed by that person.
+20
+21 Section 2. W.S. 9-4-217(h)(intro), 15-1-103(a) by
+22 creating a new paragraph (li), 18-3-504(a) by creating a
+23 new paragraph (xi), 18-4-105, 21-3-111(a) by creating a new
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1 paragraph (xxiv), 21-17-204(a) by creating a new paragraph
+2 (vi), 21-18-303(a) by creating a new paragraph (xix) and
+3 40-31-102(a)(x) are amended to read:
+4
+5 9-4-217. Uniform state accounting system.
+6
+7 (h) The department of enterprise technology services
+8 shall contract with a payment processor for uniform
+9 statewide payment processing services that each agency
+10 shall utilize, except as specifically prohibited by law or
+11 as otherwise provided in this subsection, to allow any tax,
+12 assessment, license, permit, fee, fine, or other money
+13 owing to the state or collectible by the state on behalf of
+14 another unit of government to be paid by negotiable paper,
+15 or in payment of any bail deposit or other trust deposit.
+16 This subsection shall not apply to payments made or
+17 accepted with Wyoming stable tokens pursuant to W.S. 40-31-
+18 111. The statewide payment processor contract shall
+19 establish a uniform rate or uniform fee for the costs of
+20 processing payment transactions for all agencies. If the
+21 administrative head of a division within an agency
+22 determines that it is not feasible to utilize the statewide
+23 payment processor contract, the administrative head may
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1 request a waiver from the state chief information officer.
+2 If the waiver is granted, the agency may, except as
+3 otherwise prohibited by law, contract with a payment
+4 processor for the purposes specified in this subsection and
+5 as reasonably limited by the waiver. The University of
+6 Wyoming, Wyoming community colleges and the judicial and
+7 legislative departments of state government may, except as
+8 otherwise prohibited by law, contract with a payment
+9 processor or utilize the statewide payment processor
+10 contract for the purposes specified in this subsection.
+11 The acceptance of negotiable paper by the state or any of
+12 its agencies under this subsection shall be in accordance
+13 with and subject to the same terms and conditions provided
+14 by W.S. 18-3-505. Any fees assessed for processing a
+15 payment under this subsection shall be borne by the person
+16 tendering payment. Any fees borne by the person tendering
+17 payment pursuant to this subsection shall only be used by
+18 the collecting agency to pay the processing costs of
+19 rendering the payment transaction. The collecting agency
+20 shall clearly and conspicuously disclose any debit or
+21 credit card fees assessed for processing payment
+22 transactions under this subsection at the time the fees are
+23 collected, which shall include disclosure on any website
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1 used by the agency to accept payments. As used in this
+2 subsection:
+3
+4 15-1-103. General powers of governing bodies.
+5
+6 (a) The governing bodies of all cities and towns may:
+7
+8 (li) Notwithstanding any other provision of state
+9 law governing the form or medium of payment, accept or make
+10 payments with Wyoming stable tokens if authorized by an
+11 ordinance adopted by the governing body of the city or town
+12 in accordance with W.S. 40-31-111.
+13
+14 18-3-504. Powers and duties generally.
+15
+16 (a) Each board of county commissioners may:
+17
+18 (xi) Notwithstanding any other provision of state
+19 law governing the form or medium of payment, accept or make
+20 payments with Wyoming stable tokens if authorized by a
+21 resolution adopted by the board of county commissioners in
+22 accordance with W.S. 40-31-111.
+23
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1 18-4-105. Order of paying warrants; exception as to
+2 Laramie and Albany counties.
+3
+4 All taxes and licenses are payable in money, and all
+5 properly attested orders and warrants are entitled to
+6 preference for payment according to date of presentation
+7 and acceptance at the treasurer's office, the oldest date
+8 to have preference. The requirement that taxes and licenses
+9 are payable in money shall not prohibit the acceptance of
+10 Wyoming stable tokens pursuant to W.S. 40-31-111. The
+11 treasurer shall not refuse to pay any order or warrant
+12 because there are unpresented prior orders or warrants if
+13 there is sufficient money in the treasury to pay all prior
+14 orders or warrants, with interest due thereon, as well as
+15 the order then presented. When the total of payable,
+16 interest drawing unpresented orders, amounts to five
+17 hundred dollars ($500.00), the treasurer shall cause two
+18 (2) weekly notices to be inserted in the official county
+19 newspaper briefly describing them by numbers, date, amount
+20 and in whose favor drawn, notifying the holders that they
+21 will cease to draw interest ten (10) days after the second
+22 notice. This section shall not apply to Laramie and Albany
+23 counties.
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1
+2 21-3-111. Powers of boards of trustees.
+3
+4 (a) The board of trustees in each school district
+5 within the state may:
+6
+7 (xxiv) Notwithstanding any other provision of
+8 state law governing the form or medium of payment, accept
+9 or make payments with Wyoming stable tokens if authorized
+10 by official action of the board of trustees in accordance
+11 with W.S. 40-31-111.
+12
+13 21-17-204. Additional powers and duties; sectarian or
+14 partisan instruction or test prohibited; professional
+15 services procurement.
+16
+17 (a) The board of trustees shall prescribe rules for
+18 the government of the university and all its branches,
+19 elect the requisite officers, professors, instructors and
+20 employees, a director of finance and budget and a
+21 superintendent of buildings and grounds, any of whom may be
+22 removed for cause, and fix the salary and term of office of
+23 each. The board of trustees shall prescribe the studies to
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1 be pursued and the textbooks to be used, and determine the
+2 qualifications of applicants for admission to the various
+3 courses of study. No instruction either sectarian in
+4 religion or partisan in politics shall ever be allowed in
+5 any department of the university, and no sectarian or
+6 partisan test shall ever be exercised or allowed in the
+7 appointment of trustees or in the election or removal of
+8 professors, teachers or other officers of the university or
+9 in the admission of students thereto, or for any purpose
+10 whatsoever. The board of trustees may:
+11
+12 (vi) Notwithstanding any other provision of state
+13 law governing the form or medium of payment, accept or make
+14 payments with Wyoming stable tokens if authorized by
+15 official action of the board in accordance with W.S. 40-31-
+16 111.
+17
+18 21-18-303. District board generally; powers; board
+19 approved additional mill levy.
+20
+21 (a) The community college district board may:
+22
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1 (xix) Notwithstanding any other provision of
+2 state law governing the form or medium of payment, accept
+3 or make payments with Wyoming stable tokens if authorized
+4 by the community college district board in accordance with
+5 W.S. 40-31-111.
+6
+7 40-31-102. Definitions.
+8
+9 (a) As used in this act:
+10
+11 (x) "This act" means W.S. 40-31-101 through 40-
+12 31-110 40-31-111.
+13
+14 Section 3. Nothing in this act shall be construed to
+15 modify or impair existing contracts or obligations to make
+16 or accept payment executed, incurred or imposed before July
+17 1, 2027.
+18
+19 Section 4. The state treasurer, in consultation with
+20 the state auditor and the Wyoming stable token commission,
+21 shall promulgate all rules necessary to implement this act.
+22
+23 Section 5.
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0136
+Working Draft
+0.7
+1
+2 (a) Except as provided by subsection (b) of this
+3 section, this act is effective July 1, 2027.
+4
+5 (b) Sections 4 and 5 of this act are effective
+6 immediately upon completion of all acts necessary for a
+7 bill to become law as provided by Article 4, Section 8 of
+8 the Wyoming Constitution.
+9
+10 (END)
+15 [Bill Number]

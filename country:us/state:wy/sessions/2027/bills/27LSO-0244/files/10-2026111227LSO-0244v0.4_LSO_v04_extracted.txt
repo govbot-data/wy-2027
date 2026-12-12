@@ -1,0 +1,76 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0244
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Life resource center-seclusion and restraints.
+Sponsored by: Joint Labor, Health & Social Services Interim
+Committee
+A BILL
+for
+1 AN ACT relating to institutions of the state; authorizing
+2 personnel at the life resource center to seclude clients
+3 due to behavioral issues as specified; requiring the life
+4 resource center to develop protocols relating to seclusion
+5 and restraint of clients; and providing for an effective
+6 date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 25-5-133(a) is amended to read:
+11
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0244
+Working Draft
+0.4
+1 25-5-133. Seclusion and restraint; conditions for
+2 use; strict administration of medication; prohibited uses;
+3 policies and protocols.
+4
+5 (a) Restraint of a client and isolation or seclusion
+6 procedures in which a person is placed alone in a locked
+7 room or in an area from which the person is physically
+8 prevented from leaving are prohibited. Restraint of a
+9 client shall be used only when less restrictive measures
+10 are ineffective for the welfare of the client or others and
+11 only when necessary to ensure the immediate physical safety
+12 of the client or others. Restraint or seclusion shall be
+13 used in a manner which ensures that the dignity and safety
+14 of the person restrained or secluded are protected and
+15 shall be regularly monitored by trained staff. The reason
+16 for restrictive measures restraint or seclusion shall be
+17 reported in the client's records and shall be reviewed by
+18 the interdisciplinary team and program manager. In
+19 addition, the client's individual program plan shall
+20 address active treatment or less restrictive measures to
+21 manage or eliminate the behaviors for which restraint or
+22 seclusion was used. The center shall establish written
+23 operational policies and decision-support protocols
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0244
+Working Draft
+0.4
+1 governing the use of restraint and seclusion. Operational
+2 policies shall be guided by evidence-based best practices,
+3 prioritizing early de-escalation, objective risk
+4 assessment, environmental safety management and the best
+5 interest of the client and other residents of the center.
+6
+7 Section 2. This act is effective July 1, 2027.
+8
+9 (END)
+3 [Bill Number]

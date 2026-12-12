@@ -1,0 +1,227 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0106
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Residential property tax replacement.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to taxation and revenue; providing for the
+2 valuation of residential property; providing a sales and
+3 use tax to provide funding to local governments due to the
+4 decrease in revenue from the valuation of residential
+5 property; providing an exemption to the additional sales
+6 and use tax as specified; creating an account; providing
+7 for distribution of the sales and use tax; making
+8 conforming amendments; making the act contingent on passage
+9 of a constitutional amendment; and providing for effective
+10 dates.
+11
+12 Be It Enacted by the Legislature of the State of Wyoming:
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0106
+Working Draft
+0.3
+1 Section 1. W.S. 39-11-101(a)(xvii) by creating a new
+2 subparagraph (C), by renumbering (C) as (D) and by creating
+3 a new paragraph (xix), 39-13-103(b)(iii)(intro), by
+4 creating a new subparagraph (C) and by renumbering (C) as
+5 (D), 39-15-104 by creating a new subsection (j) and
+6 39-15-111(b)(intro) and by creating a new subsection (t)
+7 are amended to read:
+8
+9 39-11-101. Definitions.
+10
+11 (a) As used in this act unless otherwise specifically
+12 provided:
+13
+14 (xvii) "Taxable value" means a percent of the
+15 fair market value of property in a particular class as
+16 follows:
+17
+18 (C) Residential real property, zero percent
+19 (0%);
+20
+21 (C) (D) All other property, real and
+22 personal, including property valued and assessed under W.S.
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0106
+Working Draft
+0.3
+1 39-13-102(m)(vi) and (ix), nine and one-half percent
+2 (9.5%).
+3
+4 (xix) "Residential real property" means real
+5 property improved by a dwelling designed to house not more
+6 than three (3) families and includes associated residential
+7 land where the dwelling is located if the land is owned by
+8 the owner of the dwelling. The dwelling may be any type of
+9 residence including a single family home or an individual
+10 condominium unit if the dwelling is used as a residence.
+11
+12 39-13-103. Imposition.
+13
+14 (b) Basis of tax. The following shall apply:
+15
+16 (iii) Beginning January 1, 1989, "Taxable value"
+17 means a percent of the fair market value of property in a
+18 particular class as follows:
+19
+20 (C) Residential real property, zero percent
+21 (0%);
+22
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0106
+Working Draft
+0.3
+1 (C) (D) All other property, real and
+2 personal, nine and one-half percent (9.5%).
+3
+4 39-15-104. Taxation rate.
+5
+6 (j) In addition to the excise tax under subsections
+7 (a) and (b) of this section, beginning April 1, 2029 there
+8 is imposed an additional excise tax as provided in this
+9 subsection. The additional excise tax imposed under this
+10 subsection shall not apply to sales to industrial
+11 facilities as defined by W.S. 35-12-102(a)(vii) that are
+12 subject to permitting by the industrial siting council
+13 under W.S. 35-12-101 through 35-12-119 during the period of
+14 permitting and construction of the industrial facility. The
+15 revenue from the tax under this subsection shall be
+16 distributed as provided in W.S. 39-15-111(s). The rate of
+17 the excise tax under this subsection shall be two percent
+18 (2%), which shall be administered as if the excise tax rate
+19 under subsections (a) and (b) of this section was increased
+20 from four percent (4%) to six percent (6%).
+21
+22 39-15-111. Distribution.
+23
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0106
+Working Draft
+0.3
+1 (b) Revenues earned under W.S. 39-15-104 during each
+2 fiscal year shall be recognized as revenue during that
+3 fiscal year for accounting purposes. Except as otherwise
+4 provided in subsection (p) subsections (p) and (t) of this
+5 section, for all revenue collected by the department under
+6 W.S. 39-15-104 the department shall:
+7
+8 (t) An amount equal to the tax revenue collected that
+9 is attributable to the excise tax under W.S. 39-15-104(j)
+10 shall be transferred by the department of revenue to the
+11 property tax reduction and replacement account, which is
+12 hereby created. All funds within the account shall be
+13 invested by the state treasurer as provided by law and all
+14 investment earnings from the account shall be credited to
+15 the account. Funds available in the account shall be
+16 distributed as follows:
+17
+18 (i) Not later than September 1 of each year,
+19 each county assessor shall certify to the department the
+20 amount of tax reduction in the county due to the valuation
+21 of residential real property under W.S.
+22 39-11-101(a)(xvii)(C). The amount of tax reduction shall be
+23 calculated as follows:
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0106
+Working Draft
+0.3
+1
+2 (A) The county assessor shall assess all
+3 residential real property using a taxable value of nine and
+4 one-half percent (9.5%);
+5
+6 (B) The county assessor shall apply any
+7 exemptions applicable to the residential real property
+8 under W.S. 39-11-105(a)(xliii), (xliv), (xlv) and (xlvi) to
+9 determine the reduced taxable value of the residential real
+10 property;
+11
+12 (C) The number of mills applicable to the
+13 residential real property shall be applied to the reduced
+14 taxable values determined under subparagraph (B) of this
+15 paragraph to determine the total tax reductions in the
+16 county. The county assessor shall report the tax reduction
+17 determined under this subparagraph to the department.
+18 Beginning January 1, 2030, the amount calculated under this
+19 subparagraph shall not include any amount for mills that
+20 are assessed for the repayment of bonds.
+21
+22 (ii) The tax reductions reported under paragraph
+23 (i) of this subsection shall be used by the department of
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0106
+Working Draft
+0.3
+1 revenue to distribute from the property tax reduction and
+2 replacement account an amount determined under this
+3 paragraph to each county, to be distributed by county
+4 treasurers in the same manner property taxes are
+5 distributed as provided in W.S. 39-13-111(a)(i). If the
+6 amount available in the account to distribute under this
+7 subsection is insufficient to fully reimburse each county
+8 and governmental entity in the county for tax reductions
+9 reported under paragraph (i) of this subsection, the amount
+10 provided to each county shall be proportionally reduced
+11 based on the total tax reductions reported and the amount
+12 available in the account. The amount calculated for each
+13 county shall be determined and distributed not later than
+14 February 15 of each year based on the amount of revenue
+15 that the county and each governmental entity within the
+16 county lost in the immediately preceding year;
+17
+18 (iii) Any amount remaining in the property tax
+19 reduction and replacement account after the distributions
+20 in paragraph (ii) of this subsection shall remain in the
+21 account. The legislature shall annually review the amounts
+22 in the account and shall consider using any funds in the
+23 account for direct distributions to local governments.
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0106
+Working Draft
+0.3
+1
+2
+3 Section 2. This act shall be effective only upon
+4 certification by the secretary of state to the governor,
+5 the president of the senate and the speaker of the house
+6 that the electors have adopted the amendment to the Wyoming
+7 Constitution at the 2028 general election as provided in
+8 2027 Senate Joint Resolution 00XX.
+9
+10 Section 3.
+11
+12 (a) Except as otherwise provided in subsection (b) of
+13 this section, this act is effective immediately upon
+14 completion of all acts necessary for a bill to become law
+15 as provided by Article 4, Section 8 of the Wyoming
+16 Constitution.
+17
+18 (b) Subject to section 2 of this act, section 1 of
+19 this act is effective January 1, 2029.
+20
+21 (END)
+8 [Bill Number]

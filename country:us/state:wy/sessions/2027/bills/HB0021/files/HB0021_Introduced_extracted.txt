@@ -1,0 +1,300 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0009
+HOUSE BILL NO. HB0021
+Protected expression-limits on international judgments.
+Sponsored by: Select Committee on Blockchain, Financial
+Technology and Digital Innovation Technology
+A BILL
+for
+1 AN ACT relating to civil procedure; prohibiting the state
+2 of Wyoming from recognizing, enforcing or cooperating with
+3 certain international judgments; creating a cause of action
+4 against the state of Wyoming for the recognition of,
+5 enforcement of or cooperation with certain international
+6 judgments; providing immunity and defense provisions;
+7 authorizing requests for legal opinions as specified;
+8 providing definitions; specifying applicability; and
+9 providing for an effective date.
+10
+11 Be It Enacted by the Legislature of the State of Wyoming:
+12
+13 Section 1. W.S. 1-44-101 through 1-44-104 are created
+14 to read:
+15
+1 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 CHAPTER 44
+2 PROHIBITION ON INTERNATIONAL JUDGMENTS REGARDING PROTECTED
+3 EXPRESSION
+4
+5 1-44-101. Purposes.
+6
+7 (a) The purposes of this chapter are to:
+8
+9 (i) Protect the constitutional rights of Wyoming
+10 residents and business entities from the extraterritorial
+11 application of international censorship laws by prohibiting
+12 the recognition of, enforcement of and cooperation with
+13 international censorship laws and any resulting
+14 international judgments;
+15
+16 (ii) Promote Wyoming's economy by fostering a
+17 safe harbor for digital innovation and by ensuring that
+18 international threats do not deter investment in Wyoming.
+19
+20 1-44-102. Definitions.
+21
+22 (a) As used in this chapter:
+23
+2 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 (i) "Foreign state" means as defined in 28
+2 U.S.C. § 1603(a). "Foreign state" shall include an agency
+3 or instrumentality of a foreign state as defined in 28
+4 U.S.C. § 1603(b);
+5
+6 (ii) "International judgment" means any
+7 judgment, decree, order, conviction, sentence, subpoena,
+8 administrative action, fine, penalty or similar measure
+9 issued by a foreign state or international organization
+10 that is final, binding and enforceable under the laws of
+11 that foreign state or country where the international
+12 organization is headquartered;
+13
+14 (iii) "International organization" means:
+15
+16 (A) As defined in 22 U.S.C. § 288;
+17
+18 (B) Any supranational organization,
+19 intergovernmental organization or multilateral institution
+20 that exercises binding regulatory or adjudicative authority
+21 over conduct occurring outside the United States, including
+22 authority delegated by its member states;
+23
+3 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 (C) Any member state, organ, agency,
+2 commission, court or instrumentality of an organization in
+3 subparagraph (A) or (B) of this paragraph.
+4
+5 (iv) "Protected expression" means expression,
+6 expressive conduct or expressive association that would be
+7 protected by the first amendment to the United States
+8 constitution, Article 1, Section 20 of the Wyoming
+9 constitution or Article 1, Section 21 of the Wyoming
+10 constitution;
+11
+12 (v) "Substantial factor" means that protected
+13 expression materially contributes to the international
+14 judgment, liability, compelled action, offense or
+15 underlying conduct at issue and is more than incidental or
+16 tangential to that international judgment, liability,
+17 compelled action, offense or conduct.
+18
+19 1-44-103. Nonrecognition of international judgments;
+20 noncooperation with international judgments and extradition
+21 requests; cause of action.
+22
+4 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 (a) Except as provided by federal law and subsection
+2 (b) of this section, no Wyoming state court shall
+3 recognize, enforce or give effect to any international
+4 judgment that imposes liability or compels action arising
+5 from conduct where protected expression is a substantial
+6 factor in or a necessary element of the liability or
+7 compelled action.
+8
+9 (b) A Wyoming state court may sever any portion of an
+10 international judgment that is unenforceable under
+11 subsection (a) of this section and may recognize, enforce
+12 or give effect to the remaining portions of the
+13 international judgment that are not prohibited by
+14 subsection (a) of this section.
+15
+16 (c) Except as required by federal law, the state and
+17 its political subdivisions shall not:
+18
+19 (i) Provide assistance or cooperation in
+20 collecting, enforcing or giving effect to any international
+21 judgment that imposes liability or compels action arising
+22 from conduct where protected expression is a substantial
+5 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 factor in or a necessary element of the liability or
+2 compelled action;
+3
+4 (ii) Arrest, detain or surrender any person
+5 pursuant to an international extradition request,
+6 international arrest warrant or similar process when the
+7 underlying offense arises from conduct where protected
+8 expression is a substantial factor in or a necessary
+9 element of the underlying offense;
+10
+11 (iii) Provide assistance or cooperation to any
+12 foreign state or international organization in
+13 investigating, prosecuting, sanctioning or punishing any
+14 person where the conduct being investigated, prosecuted,
+15 sanctioned or punished arises from conduct where protected
+16 expression is a substantial factor in or a necessary
+17 element of that conduct;
+18
+19 (iv) Honor or execute a request under a mutual
+20 legal assistance treaty, letters rogatory or other
+21 international agreement or mechanism if the request seeks
+22 service of process, evidence, testimony or any other
+23 assistance in connection with a proceeding arising from
+6 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 conduct where protected expression is a substantial factor
+2 in or a necessary element of the liability or compelled
+3 action.
+4
+5 (d) For the purposes of subsection (c) of this
+6 section, "assistance or cooperation" shall not include
+7 routine, administrative or ministerial actions that do not
+8 materially aid in enforcing, investigating, prosecuting or
+9 giving effect to an international judgment, international
+10 proceeding or related request that involves protected
+11 expression under this chapter.
+12
+13 (e) Nothing in subsection (c) of this section shall
+14 be construed to prohibit the state and its political
+15 subdivisions from taking action or providing assistance or
+16 cooperation with respect to conduct where protected
+17 expression is not a substantial factor in or a necessary
+18 element of that conduct.
+19
+20 (f) A state agency may request an opinion from the
+21 Wyoming attorney general, and a political subdivision may
+22 request an opinion from the district attorney for the
+23 county in which the political subdivision is located,
+7 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 regarding whether protected expression is a substantial
+2 factor in or a necessary element of the conduct at issue
+3 for purposes of implementing this chapter.
+4
+5 (g) The state or any political subdivision shall not
+6 be subject to civil or criminal liability for any act or
+7 failure to act taken in good faith pursuant to or
+8 consistent with subsections (c) and (f) of this section,
+9 including good faith reliance on an opinion requested or
+10 provided under subsection (f) of this section. If liability
+11 is alleged against an employee of the state or a political
+12 subdivision for an act or failure to act taken in good
+13 faith pursuant to or consistent with subsections (c) and
+14 (f) of this section, if the state or political subdivision
+15 determines the employee was acting within the scope of the
+16 employee's duty, the state or political subdivision shall
+17 provide a defense at the state's or political subdivision's
+18 expense.
+19
+20 (h) This section shall apply regardless of the manner
+21 in which service of process was effectuated in an
+22 international proceeding.
+23
+8 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 (j) Any person that is subject or may be subject to
+2 an international judgment, international extradition
+3 request or international proceeding, to the extent the
+4 judgment, proceeding or request imposes liability or
+5 compels action arising from conduct in which protected
+6 expression is a substantial factor in or a necessary
+7 element of the liability or compelled action, may bring a
+8 cause of action against the state, its political
+9 subdivisions and its employees acting within the scope of
+10 their official duties in any court of competent
+11 jurisdiction in this state for one (1) or more of the
+12 following:
+13
+14 (i) A declaratory judgment that the
+15 international judgment, international extradition request
+16 or international proceeding is unenforceable in Wyoming
+17 under this section;
+18
+19 (ii) Injunctive relief prohibiting any person
+20 from seeking to enforce an international judgment,
+21 international extradition request or international
+22 proceeding in this state or prohibiting any person from
+9 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 taking action in Wyoming that is prohibited by this
+2 section.
+3
+4 (k) No cause of action authorized under subsection
+5 (j) of this section shall be construed to authorize the
+6 award of monetary damages, costs or attorney fees.
+7
+8 1-44-104. Construction.
+9
+10 (a) This chapter shall not be construed to:
+11
+12 (i) Regulate or control the conduct of a foreign
+13 state or international organization outside the
+14 jurisdiction of this state;
+15
+16 (ii) Waive, limit or otherwise alter sovereign
+17 immunity of any foreign state or international
+18 organization;
+19
+20 (iii) Conflict with, impede or control the
+21 foreign affairs powers of the United States;
+22
+10 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 (iv) Waive, limit or otherwise alter any
+2 provision of the Wyoming Governmental Claims Act.
+3
+4 Section 2.
+5
+6 (a) This act shall apply to:
+7
+8 (i) Any international judgment where
+9 recognition, enforcement or cooperation is sought in this
+10 state on or after the effective date of this act if the
+11 international judgment imposes liability or compels action
+12 arising from conduct where protected expression is a
+13 substantial factor in or a necessary element of the
+14 liability or compelled action;
+15
+16 (ii) Any international proceeding that is
+17 pending on or after the effective date of this act if the
+18 international proceeding arises from conduct where
+19 protected expression is a substantial factor in or a
+20 necessary element of the liability or compelled action at
+21 issue in the proceeding;
+22
+11 HB0021
+
+2027 STATE OF WYOMING 27LSO-0009
+1 (iii) Any international extradition request,
+2 international arrest warrant or similar process issued on
+3 or after the effective date of this act where the
+4 underlying offense arises from conduct where protected
+5 expression is a substantial factor in or a necessary
+6 element of the offense.
+7
+8 Section 3. This act is effective July 1, 2027.
+9
+10 (END)
+12 HB0021

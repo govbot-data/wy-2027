@@ -1,0 +1,890 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Energy infrastructure and industrial modernization.
+Sponsored by: Joint Corporations, Elections & Political
+Subdivisions Interim Committee
+A BILL
+for
+1 AN ACT relating to energy and economic development;
+2 providing for industrial infrastructure development zones;
+3 providing for planned grid infrastructure improvements and
+4 cost recovery; specifying cost allocation requirements for
+5 grid infrastructure; specifying powers and duties of the
+6 Wyoming energy authority related to grid infrastructure and
+7 legacy modernization projects; authorizing revenue bonds;
+8 authorizing the use of grants and loans from the Wyoming
+9 energy dominance fund for legacy modernization projects;
+10 requiring reporting; making conforming amendments;
+11 requiring rulemaking; and providing for an effective date.
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 Be It Enacted by the Legislature of the State of Wyoming:
+2
+3 ***********************************************************
+4 STAFF COMMENT
+5 At the committee's October meeting, the committee requested
+6 that LSO staff identify where this bill could be divided
+7 into separate bills.
+8
+9 The bill contains three primary components that could be
+10 drafted separately:
+11
+12 (1) Industrial infrastructure development zones and related
+13 cost allocation for grid infrastructure serving those zones
+14 under proposed W.S. 18-5-601 and 37-2-137;
+15 (2) Planned grid infrastructure improvements and related
+16 cost recovery under proposed W.S. 37-2-138;
+17 (3) Wyoming Energy Authority financing of grid
+18 infrastructure and legacy modernization projects under
+19 proposed W.S. 37-5-608, 37-5-602 and 37-5-603 and the
+20 Wyoming energy dominance fund amendments.
+21
+22 Because the bill contains three distinct components, a
+23 question could be raised whether the bill complies with the
+24 single-subject requirement of Article 3, Section 24 of the
+25 Wyoming Constitution. Although the components generally
+26 relate to energy infrastructure and industrial development,
+27 the committee may wish to consider separating the
+28 components into individual bills.
+29 ***********************************************************
+30
+31
+32 Section 1. W.S. 18-5-601, 37-2-137, 37-2-138, 37-2-
+33 139 and 37-5-608 are created to read:
+34
+35 ARTICLE 6
+36 INDUSTRIAL INFRASTRUCTURE DEVELOPMENT ZONES
+37
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 18-5-601. Industrial infrastructure development zones.
+2
+3 (a) As used in this section, "industrial
+4 infrastructure development zone" means a geographically
+5 defined area designated by a board of county commissioners
+6 under this section for the development, expansion or
+7 redevelopment of industrial facilities and infrastructure
+8 necessary to support industrial facilities.
+9
+10 (b) A board of county commissioners may by resolution
+11 designate one (1) or more industrial infrastructure
+12 development zones within the county. Before adopting a
+13 resolution under this subsection, the board shall hold at
+14 least one (1) public meeting to consider the industrial
+15 infrastructure development zone designation.
+16
+17 (c) Before submitting a proposed designation to the
+18 state loan and investment board, the board of county
+19 commissioners shall consult with each public utility
+20 providing electric service within the proposed zone
+21 concerning existing grid infrastructure and anticipated
+22 grid infrastructure needs and shall provide notice of the
+23 proposed designation to the public service commission.
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 Before designating an industrial infrastructure development
+2 zone under this section, the board of county commissioners
+3 shall submit the proposed designation to the state loan and
+4 investment board for review. The state loan and investment
+5 board shall review the proposed designation and provide
+6 written findings and recommendations to the board of county
+7 commissioners concerning:
+8
+9 (i) Whether the specific proposed development of
+10 industrial facilities reasonably supports designation of
+11 the proposed zone;
+12
+13 (ii) Whether the infrastructure needs identified
+14 by the board are reasonably related to the proposed
+15 development of industrial facilities within the proposed
+16 zone;
+17
+18 (iii) Whether designation of the proposed zone is
+19 reasonably anticipated to facilitate industrial development
+20 or redevelopment and economic development within this
+21 state.
+22
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (d) The state loan and investment board shall provide
+2 the findings and recommendations required by subsection (c)
+3 of this section not later than sixty (60) days after
+4 receiving the proposed designation. The board of county
+5 commissioners shall consider the findings and
+6 recommendations of the state loan and investment board
+7 before adopting a resolution designating the industrial
+8 infrastructure development zone. If the state loan and
+9 investment board does not provide the findings and
+10 recommendations required by subsection (c) of this section
+11 within sixty (60) days after receiving the proposed
+12 designation, the board of county commissioners may proceed
+13 with designation of the zone without the findings and
+14 recommendations.
+15
+16 ***********************************************************
+17 STAFF COMMENT
+18 The State Loan and Investment Board administers state
+19 investment functions and numerous grant and loan programs
+20 assigned to it by law. There does not appear to be an
+21 existing role for the State Loan and Investment Board in
+22 reviewing local land-use or industrial development
+23 designations. The committee may wish to consider whether
+24 review of an industrial infrastructure development zone is
+25 consistent with the board's functions.
+26 ***********************************************************
+27
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (e) A resolution designating an industrial
+2 infrastructure development zone shall:
+3
+4 (i) Describe the physical boundaries of the zone;
+5
+6 (ii) Identify anticipated development of
+7 industrial facilities within the zone;
+8
+9 (iii) Identify existing infrastructure and
+10 anticipated infrastructure needs within the zone;
+11
+12 (iv) Describe the purposes for which the zone is
+13 established and the industrial development or redevelopment
+14 anticipated to be facilitated by the designation.
+15
+16 (f) If the board of county commissioners designates a
+17 zone contrary to a recommendation of the state loan and
+18 investment board, the resolution designating the zone shall
+19 state the reasons of the board.
+20
+21 (g) The board of county commissioners may amend the
+22 physical boundaries or purposes of an industrial
+23 infrastructure development zone or terminate the
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 designation of a zone by resolution. A material amendment
+2 to the physical boundaries or purposes of an industrial
+3 infrastructure development zone shall be subject to
+4 subsections (c) and (d) of this section.
+5
+6 (h) A board of county commissioners may coordinate
+7 with political subdivisions, state agencies, public
+8 utilities, and other persons for the planning, development
+9 or expansion of infrastructure within an industrial
+10 infrastructure development zone.
+11
+12 (j) No board of county commissioners shall include any
+13 territory within the corporate limits of a municipality in
+14 an industrial infrastructure development zone under this
+15 section without the consent of the governing body of the
+16 municipality.
+17
+18 (k) An amendment or termination of an industrial
+19 infrastructure development zone shall not impair any
+20 financing agreement, bond obligation, contractual
+21 obligation or commission order entered into or issued
+22 before the amendment or termination.
+23
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (m) Nothing in this section shall be construed to
+2 establish or alter an electric service territory, alter a
+3 certificated service territory, authorize any person to
+4 provide retail electric service or exempt any person,
+5 facility or project from otherwise applicable law.
+6
+7
+8 37-2-137. Industrial infrastructure development zones;
+9 cost allocation.
+10
+11 (a) For grid infrastructure constructed, replaced,
+12 improved or expanded to serve an industrial infrastructure
+13 development zone designated pursuant to W.S. 18-5-601, the
+14 commission shall allocate the recoverable costs incurred by
+15 a public utility subject to rate regulation by the
+16 commission, other than a cooperative electric utility as
+17 defined in W.S. 37-17-101(a)(i), only to customers causing
+18 the need for or benefiting from the grid infrastructure.
+19
+20 (b) The commission shall allocate costs based upon
+21 shared benefits only upon findings supported by substantial
+22 evidence and an express allocation order identifying the
+23 shared benefits and the basis for the allocation.
+24
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 37-2-138. Planned grid infrastructure improvements;
+2 cost recovery.
+3
+4 (a) As used in this section, "planned grid
+5 infrastructure improvement" means the replacement,
+6 improvement or expansion of grid infrastructure by a public
+7 utility subject to rate regulation by the commission, other
+8 than a cooperative electric utility as defined in W.S. 37-
+9 17-101(a)(i), that provides capacity or capability in
+10 excess of current requirements and that is supported by
+11 reasonable forecasts of future demand or demonstrated long-
+12 term reliability benefits.
+13
+14 (b) In a proceeding for a certificate of public
+15 convenience and necessity under W.S. 37-2-205 for a planned
+16 grid infrastructure improvement, the commission shall
+17 authorize cost recovery under this section if the
+18 commission finds that substantial evidence supports all of
+19 the following:
+20
+21 (i) The planned grid infrastructure improvement
+22 is consistent with the public interest;
+23
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (ii) The planned grid infrastructure improvement
+2 is reasonably supported by forecast demand or long-term
+3 reliability benefits;
+4
+5 (iii) Reasonable alternatives to the planned grid
+6 infrastructure improvement have been considered;
+7
+8 (iv) The planned grid infrastructure improvement
+9 is reasonably anticipated to minimize long-term system
+10 costs or reliability risks.
+11
+12 (c) For a planned grid infrastructure improvement
+13 authorized for cost recovery under subsection (b) of this
+14 section, the commission may authorize:
+15
+16 (i) Deferred accounting, including reasonable
+17 carrying charges on amounts deferred;
+18
+19 (ii) Temporary recovery through a tariff rider or
+20 other commission-approved rate mechanism and subsequent
+21 inclusion of prudently incurred costs in rate base.
+22
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (d) The commission shall establish appropriate cost
+2 limitations for each planned grid infrastructure
+3 improvement authorized for cost recovery under subsection
+4 (b) of this section.
+5
+6 (e) In allocating costs under this section:
+7
+8 (i) Costs of facilities constructed for an
+9 identifiable customer or group of customers and costs
+10 caused by a particular development shall be allocated to
+11 the customer, group of customers or development causing the
+12 costs;
+13
+14 (ii) Shared system costs shall be allocated to a
+15 customer or customer class only upon a finding by the
+16 commission, supported by substantial evidence, identifying
+17 the benefits received by the customer or customer class;
+18
+19 (iii) Customers that do not cause the need for or
+20 benefit from a planned grid infrastructure improvement
+21 shall not bear costs or financial risks attributable to
+22 speculative development.
+23
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (f) A planned grid infrastructure improvement
+2 authorized for cost recovery under this section shall be
+3 considered used and useful for the convenience of the
+4 public as provided in W.S. 37-2-119 even if the forecast
+5 demand supporting the planned grid infrastructure
+6 improvement has not fully materialized.
+7
+8 (g) Notwithstanding subsection (c) of this section,
+9 carrying charges attributable to the portion of capacity
+10 constructed for an identifiable customer or group of
+11 customers that is not being utilized by the customer or
+12 group of customers shall not be recovered from other
+13 customers of the public utility. As a condition of
+14 authorizing cost recovery under this section, the
+15 commission shall require contractual commitments or other
+16 financial assurances sufficient to ensure payment of those
+17 carrying charges by the customer or group of customers. The
+18 commission shall provide for the reduction or release of
+19 contractual commitments or financial assurances required
+20 under this subsection as the capacity for which the
+21 commitments or assurances were required is utilized or as
+22 the commission otherwise determines the commitments or
+23 assurances are no longer necessary.
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1
+2 (h) An order authorizing cost recovery under this
+3 section shall:
+4
+5 (i) Identify the costs authorized for recovery
+6 and the matters reserved for subsequent review, including
+7 review of whether costs were prudently incurred;
+8
+9 (ii) Require periodic review of actual costs,
+10 demand and utilization of the planned grid infrastructure
+11 improvement and specify the frequency and scope of that
+12 review;
+13
+14 (iii) Specify how delayed, reduced or unrealized
+15 forecast demand will affect cost recovery and allocate the
+16 financial risk associated with that demand.
+17
+18 (j) Cost recovery and cost allocation under this
+19 section for grid infrastructure constructed, replaced,
+20 improved or expanded to serve an industrial infrastructure
+21 development zone shall comply with W.S. 37-2-137.
+22
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (k) If a certificate of public convenience and
+2 necessity is not required under W.S. 37-2-205, the
+3 commission may, after notice and opportunity for hearing,
+4 make the determinations required by this section related to
+5 a planned grid infrastructure improvement in a proceeding
+6 initiated by the public utility for that purpose.
+7
+8 37-2-139. Wyoming energy authority financial
+9 assistance; retail rate recovery.
+10
+11 (a) Costs associated with financial assistance, loan
+12 guarantees, credit enhancements, debt service reserves or
+13 facilities acquired or financed by the Wyoming energy
+14 authority under W.S. 37-5-608 shall not be recovered from
+15 retail electric customers of a public utility subject to
+16 rate regulation by the commission unless the commission
+17 expressly authorizes recovery of the costs in a proceeding
+18 before the commission.
+19
+20 (b) A public utility shall separately account for
+21 grants, customer contributions, loan proceeds, bond-
+22 financed amounts and other financial assistance received or
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 provided in connection with grid infrastructure or a legacy
+2 modernization project financed under W.S. 37-5-608.
+3
+4 37-5-608. Grid infrastructure and legacy modernization
+5 project financing; requirements; report.
+6
+7 (a) As used in this section:
+8
+9 (i) "Grid infrastructure" means transmission and
+10 distribution lines, advanced conductors, substations,
+11 transformers, switching and protection equipment,
+12 interconnection facilities, communications and controls and
+13 related facilities necessary for the safe and reliable
+14 transmission or distribution of electricity. "Grid
+15 infrastructure" shall not include electric generating
+16 facilities;
+17
+18 (ii) "Legacy industry" means coal mining, trona
+19 mining and processing, bentonite mining and processing, oil
+20 and gas production, including enhanced recovery and
+21 regulated electric utility operations primarily supporting
+22 these industries in this state;
+23
+15 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (iii) "Legacy modernization project" means a
+2 project that modernizes an existing legacy industry
+3 facility in this state or provides infrastructure directly
+4 supporting modernization of an existing legacy industry
+5 facility, including any one (1) or more of the following:
+6
+7 (A) A capital improvement to an existing
+8 facility, including machinery or equipment used in the
+9 operation of the facility, that replaces, upgrades,
+10 modernizes or extends the useful life of the facility,
+11 machinery or equipment;
+12
+13 (B) Infrastructure improvements supporting
+14 increased efficiency or productivity of the facility;
+15
+16 (C) Improvements to environmental compliance
+17 infrastructure;
+18
+19 (D) Upgrades to grid interconnection,
+20 transmission, distribution or reliability infrastructure
+21 directly supporting the facility;
+22
+16 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (E) Improvements to water handling,
+2 reinjection or enhanced recovery infrastructure;
+3
+4 (F) Capital improvements extending mine life
+5 or enhancing mine productivity;
+6
+7 (G) Modernization of existing utility-owned
+8 facilities primarily supporting the legacy industry
+9 facility.
+10
+11 (b) The authority may finance or facilitate the
+12 financing of grid infrastructure serving industrial
+13 infrastructure development zones designated pursuant to
+14 W.S. 18-5-601 and grid infrastructure supporting legacy
+15 modernization projects from funds or revenues available
+16 under this article. Subject to funds being appropriated for
+17 the applicable purpose, financial assistance under this
+18 subsection may include loans, loan guarantees, matching
+19 grants, credit enhancements, debt service reserves and
+20 interest rate assistance.
+21
+22 (c) The authority may finance or facilitate the
+23 financing of legacy modernization projects from funds or
+17 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 revenues available under this article. Subject to funds
+2 being appropriated for the applicable purpose, financial
+3 assistance under this subsection may include loans, loan
+4 guarantees, matching grants, credit enhancements, debt
+5 service reserves and interest rate assistance.
+6
+7 ***********************************************************
+8 STAFF COMMENT
+9 Subsections (b) and (c) provide the Wyoming Energy
+10 Authority with authority to finance grid infrastructure and
+11 legacy modernization projects and expressly include loans
+12 and loan guarantees when appropriated for those purposes.
+13
+14 Wyoming Constitution Article 16, Section 6 generally
+15 prohibits the state from loaning or giving its credit to
+16 private persons or corporations. Article 16, Section 12
+17 provides an exception to Article 16, Section 6 and other
+18 specified constitutional limitations by authorizing a
+19 revolving investment fund for economic development loans
+20 and fully funded loan guarantees. Money may be appropriated
+21 to the revolving investment fund only upon a two-thirds
+22 (2/3) vote of all members of each house voting separately
+23 and is subject to the other limitations in Article 16,
+24 Section 12. Use of the loan or loan guarantee authority
+25 provided by subsections (b) and (c) would therefore require
+26 a funding source authorized consistently with Article 16,
+27 Section 12 or another constitutionally permissible source.
+28 ***********************************************************
+29
+30 (d) Before approving financing for a legacy
+31 modernization project under this section, the authority
+32 shall make written findings that:
+33
+18 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (i) The applicant has demonstrated a credible
+2 plan for continued operation of the facility to be
+3 supported by the project in this state for not less than
+4 five (5) years after completion of the project;
+5
+6 (ii) The project is reasonably anticipated to
+7 preserve or expand employment in this state;
+8
+9 (iii) The project is reasonably anticipated to
+10 provide a measurable fiscal benefit to the state;
+11
+12 (iv) The project is technically and financially
+13 feasible;
+14
+15 (v) For financing requiring repayment, the
+16 applicant has sufficient projected revenues and repayment
+17 capacity, taking into account sensitivity to applicable
+18 commodity prices;
+19
+20 (vi) Financing will support a credible
+21 modernization plan and will not be used solely to cover
+22 operating losses without a viable path to continued
+23 economic operation;
+19 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1
+2 (vii) The applicant has demonstrated that the
+3 financing needs of the project cannot reasonably be
+4 satisfied through private capital markets on commercially
+5 reasonable terms.
+6
+7 (e) In addition to the requirements of subsection (d)
+8 of this section, an agreement to finance a legacy
+9 modernization project under this section shall provide for
+10 remedies for misuse of funds, material misrepresentation,
+11 material failure to perform obligations imposed by the
+12 agreement or cessation of operations at the facility
+13 supported by the project before five (5) years after
+14 completion of the project. Remedies shall include repayment
+15 or recovery of financing to the extent specified in the
+16 agreement. The agreement shall specify the events
+17 triggering each remedy, the method for determining the
+18 amount subject to repayment or recovery, any exceptions
+19 approved by the authority and any security available to
+20 enforce the remedy.
+21
+22 (f) Before approving financing for grid
+23 infrastructure, the authority shall determine that
+20 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 committed revenues, customer commitments and cost-sharing
+2 arrangements reasonably support operating requirements,
+3 foreseeable project risks and any repayment obligations
+4 associated with the financing. Customer commitments and
+5 cost-sharing arrangements required under this subsection
+6 shall be established before any financing is disbursed.
+7 Before approving financial assistance under subsection (b)
+8 of this section, the authority shall determine that the
+9 financing needs of the grid infrastructure cannot
+10 reasonably be satisfied through private capital markets on
+11 commercially reasonable terms.
+12
+13 (g) An agreement to finance grid infrastructure or a
+14 legacy modernization project under this section shall
+15 provide, as applicable, for eligible project costs, funding
+16 sources, ownership and operation of the project, repayment
+17 terms, restrictions on the use of financing, performance
+18 and reporting obligations, remedies for default and
+19 responsibility for project cost overruns. Financing shall
+20 be disbursed in accordance with documented project costs
+21 and applicable project milestones.
+22
+21 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (h) Financing under this section shall not be approved
+2 for an electric generating facility unless the financing is
+3 for modernization of an existing facility owned by a public
+4 utility subject to rate regulation by the public service
+5 commission, other than a cooperative electric utility as
+6 defined in W.S. 37-17-101(a)(i), and primarily supporting a
+7 legacy industry. Before approving financing for a utility-
+8 owned facility under this subsection, the authority shall
+9 make written findings identifying the legacy industry
+10 supported by the facility and the basis for determining
+11 that the facility primarily supports that industry. A
+12 utility-owned facility may qualify under this subsection
+13 notwithstanding that the facility also provides service to
+14 other customers if the authority finds that the facility
+15 primarily supports a legacy industry. Financing under this
+16 section shall not be provided for private electric
+17 generation or for an alternative retail electric supply
+18 arrangement.
+19
+20 (j) The authority is authorized to promote the
+21 continued economic operation and modernization of legacy
+22 industries and facilitate development of grid
+23 infrastructure serving industrial infrastructure
+22 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 development zones and legacy modernization projects as
+2 provided by law.
+3
+4 (k) On or before October 1 of each year, the authority
+5 shall submit a report to the joint minerals, business and
+6 economic development interim committee and the joint
+7 corporations, elections and political subdivisions interim
+8 committee concerning each project to finance grid
+9 infrastructure and each legacy modernization project
+10 financed by the authority under this section or with funds
+11 from the Wyoming energy dominance fund, as established
+12 under 2026 Wyoming Session Laws, Chapter 107. The report
+13 required under this section shall cover the immediately
+14 preceding fiscal year. The authority shall prepare the
+15 report in a manner that protects information confidential
+16 under applicable law. The report shall include:
+17
+18 (i) The amount and type of financing provided for
+19 each project;
+20
+21 (ii) Jobs retained or created, changes in
+22 production and estimated fiscal benefits associated with
+23 legacy modernization projects;
+23 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1
+2 (iii) Grid infrastructure capacity and
+3 reliability improvements associated with projects financed
+4 by the authority;
+5
+6 (iv) For projects subject to reporting under this
+7 subsection, the principal amount of revenue bonds issued
+8 during the reporting period and the principal amount
+9 outstanding at the end of the reporting period, identified
+10 by the statutory authorization under which the bonds were
+11 issued;
+12
+13 (v) Defaults and recoveries during the reporting
+14 period and the remaining financial exposure of the
+15 authority at the end of the reporting period for projects
+16 subject to reporting under this subsection;
+17
+18 (vi) Actual project outcomes compared with the
+19 projected outcomes considered by the authority when
+20 approving financing.
+21
+22 (m) A project financed under this section shall remain
+23 subject to reporting under subsection (k) of this section
+24 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 until all financing has been repaid or otherwise satisfied,
+2 all performance obligations under the financing agreement
+3 have expired and any default or recovery proceedings have
+4 been resolved.
+5
+6 (n) A loan guarantee provided under subsection (b) or
+7 (c) of this section shall not exceed eighty percent (80%)
+8 of the principal amount of the guaranteed loan.
+9
+10 (o) Financial assistance provided under this section
+11 shall be subject to risk-based underwriting, defined limits
+12 on the authority's financial exposure, sufficient reserves,
+13 reasonable borrower or project sponsor investment and
+14 security interests, revenue pledges or other lawful
+15 security.
+16
+17 Section 2. W.S. 37-1-101(a) by creating a new
+18 paragraph (vii), 37-5-602(b) and (c) and by creating a new
+19 subsection (p) and 37-5-603(a) are amended to read:
+20
+21 37-1-101. Definitions.
+22
+25 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (a) As used in chapters 1, 2, 3, 12, 17 and 18 of this
+2 title:
+3
+4 (vii) "Grid infrastructure" means as defined in
+5 W.S. 37-5-608(a)(i).
+6
+7 37-5-602. Authority revenue bonds; issuance; amount.
+8
+9 (b) The authority may issue and have outstanding bonds
+10 to finance energy transmission facilities and related
+11 infrastructure, including grid infrastructure authorized
+12 for financing under W.S. 37-5-608(b), pipeline and other
+13 transportation and distribution projects consistent with
+14 the purposes of W.S. 37-5-503(a), which may be located
+15 within or without the state of Wyoming, in an amount not to
+16 exceed three billion dollars ($3,000,000,000.00). The
+17 financing of a pipeline or other transportation and
+18 distribution projects under this article may include or
+19 consist solely of the purchase of capacity by the authority
+20 as authorized by subsection (m) of this section. Grid
+21 infrastructure projects financed under this section shall
+22 be located within the state of Wyoming.
+23
+26 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (c) The principal amount of any bonds that have been
+2 retired, redeemed, defeased or refunded by the authority
+3 need not be taken into account in computing compliance with
+4 the maximum amounts of bonds authorized to be issued under
+5 subsections (b), and (n) and (p) of this section.
+6
+7 (p) In addition to the bonds otherwise authorized
+8 under this section, the authority may issue revenue bonds
+9 to finance legacy modernization projects authorized under
+10 W.S. 37-5-608(c). The aggregate principal amount of revenue
+11 bonds outstanding under this subsection shall not exceed
+12 two billion dollars ($2,000,000,000.00). Revenue bonds
+13 issued under this subsection shall be issued under and
+14 counted against one (1) authorization under this section
+15 only.
+16
+17 37-5-603. Authority revenue bonds; security; payments
+18 after retirement.
+19
+20 (a) The principal and interest on any bonds that the
+21 authority issues shall be secured by a pledge of revenues
+22 from the operation of the pipeline or other transportation
+23 or distribution system or energy transmission project or
+27 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 revenues generated by the project, infrastructure or
+2 facility financed, by a first mortgage on the facilities,
+3 by guarantees and pledges of the entity owning the
+4 facility, infrastructure, project, pipeline or system, or
+5 of the parent corporation owning said entity or by any
+6 combination thereof or other security as the authority may
+7 determine to be reasonable and prudent. The guarantees and
+8 pledges shall be no less favorable to the authority than
+9 those granted other lenders of the same class.
+10
+11 ***********************************************************
+12 STAFF COMMENT
+13 The amendments below to 2026 Wyoming Session Laws Chapter
+14 107 make legacy modernization projects eligible for
+15 existing grants and loans from the Wyoming energy dominance
+16 fund.
+17
+18 The legislature, in 2026, provided for one hundred five
+19 million dollars ($105,000,000.00) to be deposited into the
+20 Wyoming energy dominance fund. No additional deposits to
+21 the fund are provided for under current law. Additional
+22 funding would require further legislative action.
+23 ***********************************************************
+24
+25 Section 3. 2026 Wyoming Session Laws, Chapter 107,
+26 Section 3(b)(i)(intro) and (ii)(intro) are amended to read:
+27
+28 Section 3.
+29
+28 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (b) Funds in the Wyoming energy dominance
+2 fund are continuously appropriated to the Wyoming
+3 energy authority in order to:
+4
+5 (i) Provide grants for private or
+6 federal funding for applied research,
+7 demonstration, pilot projects or commercial
+8 development projects related to Wyoming energy
+9 needs, including coal innovation, coal‑fired
+10 electricity, trona and bentonite development
+11 projects, natural gas, enhanced oil recovery,
+12 pipeline infrastructure, energy exports, uranium
+13 conversion, uranium enrichment, fuel fabrication,
+14 rare earth and critical mineral processing,
+15 separation and manufacturing, baseload energy
+16 development and deployment, and grid innovations
+17 and legacy modernization projects as defined by
+18 W.S. 37-5-608(a)(iii). Grants shall not be
+19 provided for wind or solar energy projects. For
+20 purposes of this paragraph:
+21
+22 (ii) Provide loans as determined by
+23 the Wyoming energy authority, for applied
+29 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 research, demonstration projects, pilot projects
+2 and commercial deployment projects related to
+3 Wyoming energy needs, including coal innovation,
+4 coal‑fired electricity, trona and bentonite
+5 development projects, natural gas, enhanced oil
+6 recovery, pipeline infrastructure, energy
+7 exports, uranium conversion, uranium enrichment,
+8 fuel fabrication, rare earth and critical mineral
+9 processing and manufacturing, baseload energy
+10 development and deployment, and grid innovation
+11 and legacy modernization projects as defined by
+12 W.S. 37-5-608(a)(iii). Loans shall not be
+13 provided for wind or solar energy projects. Loans
+14 provided under this paragraph shall at a minimum:
+15
+16 Section 4.
+17
+18 (a) The Wyoming energy authority shall promulgate
+19 rules and take all other actions necessary to implement
+20 this act not later than one hundred eighty (180) days after
+21 the effective date of this act.
+22
+30 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0277
+Working Draft
+0.5
+1 (b) The public service commission shall promulgate
+2 rules and take all other actions necessary to implement
+3 this act not later than one hundred eighty (180) days after
+4 the effective date of this act.
+5
+6 Section 5. This act is effective immediately upon
+7 completion of all acts necessary for a bill to become a law
+8 as provided in Article 4, Section 8 of the Wyoming
+9 Constitution.
+10
+11 (END)
+31 [Bill Number]

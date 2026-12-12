@@ -1,0 +1,116 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0167
+HOUSE BILL NO. HB0020
+Charter school eligibility for state educational grants.
+Sponsored by: Joint Education Interim Committee
+A BILL
+for
+1 AN ACT relating to charter schools; providing for charter
+2 school participation in grants, reimbursements and other
+3 state assistance available to school districts; requiring
+4 school districts to submit or include charter schools in
+5 applications and requests for grants, reimbursements and
+6 other state assistance as specified; providing for the
+7 allocation of funds to charter schools; and providing for
+8 an effective date.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 Section 1. W.S. 21-3-314 by creating a new subsection
+13 (g) is amended to read:
+14
+15 21-3-314. Students counted among district ADM;
+16 determination of charter school funding.
+1 HB0020
+
+2027 STATE OF WYOMING 27LSO-0167
+1
+2 (g) Except for a grant for which an authorizer acts
+3 as the local education agency pursuant to W.S.
+4 21-3-302.1(a)(vi), with respect to any grant, reimbursement
+5 or other state assistance for which a school district may
+6 apply or qualify for:
+7
+8 (i) Upon request of a charter school located
+9 within the school district, the board of trustees of the
+10 school district shall timely:
+11
+12 (A) Include the requesting charter school
+13 in any application or request submitted or to be submitted
+14 by the school district; or
+15
+16 (B) If the school district does not
+17 otherwise submit an application or request, submit an
+18 application or request on behalf of the requesting charter
+19 school.
+20
+21 (ii) The requesting charter school shall satisfy
+22 any requirements applicable to the activity, program,
+23 project, expenditure or other purpose for which funds are
+2 HB0020
+
+2027 STATE OF WYOMING 27LSO-0167
+1 sought. Qualifying expenditures made by the requesting
+2 charter school shall be deemed expenditures of the school
+3 district for purposes of determining eligibility for and
+4 the amount of any grant, reimbursement or other state
+5 assistance based upon qualifying expenditures;
+6
+7 (iii) For any grant or other state assistance
+8 that is not based upon qualifying expenditures awarded
+9 pursuant to an application or request under paragraph (i)
+10 of this subsection, the school district shall distribute to
+11 the requesting charter school an amount determined in
+12 accordance with the basis for distribution applicable to
+13 the grant or other state assistance. If no basis for
+14 distribution applies, the requesting charter school's
+15 proportionate share shall be determined using an objective
+16 measure that reflects the purpose for which the grant or
+17 other state assistance was awarded and that is applied
+18 uniformly to all schools participating in the grant or
+19 other state assistance;
+20
+21 (iv) Except as otherwise provided by law, for
+22 any reimbursement or other state assistance based upon
+23 qualifying expenditures, the school district shall
+3 HB0020
+
+2027 STATE OF WYOMING 27LSO-0167
+1 distribute to the requesting charter school the amount
+2 received that is attributable to qualifying expenditures
+3 made by the requesting charter school;
+4
+5 (v) The amount distributed under paragraph (iii)
+6 of this subsection shall not exceed the amount approved by
+7 the entity awarding the grant or other state assistance for
+8 the requesting charter school's activities, programs,
+9 projects or expenditures;
+10
+11 (vi) If more than one (1) charter school
+12 requests participation in the same grant or other state
+13 assistance and the total amount requested exceeds the
+14 amount available for distribution, the amount available
+15 shall be distributed among the requesting charter schools
+16 in proportion to each charter school's share of the total
+17 amount requested.
+18
+19 Section 2. W.S. 21-3-314(g), as created by section 1
+20 of this act, shall apply beginning with school year
+21 2027-2028 and each school year thereafter.
+22
+4 HB0020
+
+2027 STATE OF WYOMING 27LSO-0167
+1 Section 3. This act is effective July 1, 2027.
+2
+3 (END)
+5 HB0020

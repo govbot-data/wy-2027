@@ -1,0 +1,118 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0168
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Nonpublic special purpose school funding study.
+Sponsored by: Joint Education Interim Committee
+A BILL
+for
+1 AN ACT relating to education; requiring the department of
+2 family services to study funding for nonpublic special
+3 purpose schools; requiring consultation with the department
+4 of education and the attorney general; requiring a report;
+5 and providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1.
+10
+11 (a) For purposes of this section, "nonpublic special
+12 purpose school" means an accredited educational program
+13 operating in Wyoming that is not operated by a school
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0168
+Working Draft
+0.3
+1 district organized pursuant to W.S. 21-3-101 et seq. and
+2 that provides specialized educational, behavioral,
+3 therapeutic or residential services to students, including
+4 a program providing educational services pursuant to W.S.
+5 21-13-315 or 21-13-336.
+6
+7 (b) The department of family services, in
+8 consultation with the department of education and the
+9 attorney general, shall study and provide appropriate
+10 recommendations regarding the educational services provided
+11 by nonpublic special purpose schools and the associated
+12 costs to determine whether supplemental funding is
+13 necessary to support the provision of educational services.
+14 The study shall, at a minimum:
+15
+16 (i) Identify nonpublic special purpose schools
+17 operating in Wyoming and the educational services provided
+18 by those schools;
+19
+20 (ii) Review existing sources of state, local and
+21 federal funding available for educational services provided
+22 by nonpublic special purpose schools, including funding and
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0168
+Working Draft
+0.3
+1 reimbursement available for students placed at or receiving
+2 services from those schools;
+3
+4 (iii) Identify the costs incurred by nonpublic
+5 special purpose schools in providing educational services
+6 to Wyoming students and any portion of those costs not met
+7 through the funding sources identified pursuant to
+8 paragraph (ii) of this subsection;
+9
+10 (iv) If necessary, evaluate options to increase
+11 state funding for educational services provided by
+12 nonpublic special purpose schools, including use of
+13 existing funding mechanisms, reimbursements or grants and
+14 the creation of alternative mechanisms;
+15
+16 (v) Identify any constitutional or statutory
+17 limitations applicable to the expenditure of state funds
+18 for nonpublic special purpose schools;
+19
+20 (vi) Consult with the department of health,
+21 school districts, nonpublic special purpose schools and
+22 other interested persons, as necessary.
+23
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0168
+Working Draft
+0.3
+1 (c) The department of family services shall prepare a
+2 report that contains at minimum:
+3
+4 (i) Findings and recommendations resulting from
+5 the study required by subsection (b) of this section;
+6
+7 (ii) A fiscal analysis of recommended options and
+8 proposed funding sources for each recommendation;
+9
+10 (iii) Any proposed legislation necessary to
+11 implement the department's recommendations.
+12
+13 (d) Not later than August 1, 2027, the department of
+14 family services shall submit the report required by
+15 subsection (c) of this section to the joint education
+16 interim committee.
+17
+18 Section 2. This act is effective immediately upon
+19 completion of all acts necessary for a bill to become law
+20 as provided by Article 4, Section 8 of the Wyoming
+21 Constitution.
+22
+23 (END)
+4 [Bill Number]

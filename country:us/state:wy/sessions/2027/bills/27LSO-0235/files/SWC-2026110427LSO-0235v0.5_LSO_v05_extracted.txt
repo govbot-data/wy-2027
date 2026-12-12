@@ -1,0 +1,238 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0235
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Consumptive use of water-data centers.
+Sponsored by: Representative(s) Chestek
+A BILL
+for
+1 AN ACT relating to water; establishing requirements for the
+2 use of water by data centers; providing for the rejection
+3 of specified applications for water use; requiring reports;
+4 providing penalties; specifying applicability; and
+5 providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 41-3-120 is created to read:
+10
+11 41-3-120. Use of water by data centers; reports;
+12 penalties.
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0235
+Working Draft
+0.5
+1 (a) As used in this section, "data center" means any
+2 facility that primarily contains electronic equipment used
+3 to process, store and transmit digital information, that
+4 uses environmental control equipment to maintain the proper
+5 conditions for the operation of the electronic equipment
+6 and that has an electric demand of not less than five (5)
+7 megawatts.
+8
+9 (b) The state engineer or the board of control, as
+10 applicable, shall not approve any application, petition or
+11 permit under this title that would result in any
+12 consumptive use of water for a data center unless the
+13 applicant or petitioner can show that the amount of water
+14 used for the cooling or other environmental management
+15 related to one (1) kilowatt-hour of electricity consumed by
+16 the data center will not exceed an average of two-tenths
+17 (0.2) liters of water over any twelve (12) month period.
+18 This subsection applies to any application, petition or
+19 permit for a municipal water supply or other water supply
+20 to the extent that any portion of the water from that water
+21 supply is used for a data center.
+22
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0235
+Working Draft
+0.5
+1 (c) Each data center that uses water in Wyoming for
+2 the cooling or other environmental management of the data
+3 center shall report not later than March 1 of each year to
+4 the state engineer on the amount of water used by the data
+5 center in the immediately preceding calendar year. The
+6 report shall include the total amount of water used by the
+7 data center during the calendar year and the average liters
+8 of water used for the cooling of one (1) kilowatt-hour of
+9 electricity consumed by the data center for each month of
+10 the preceding calendar year and for the entire calendar
+11 year. All reports submitted under this subsection shall be
+12 made available to the public in a searchable format on the
+13 website of the state engineer. Any data center that fails
+14 to report as required under this subsection shall be
+15 subject to a civil penalty of not more than one thousand
+16 dollars ($1,000.00) per day for each day for each day that
+17 the data center fails to submit the report as required
+18 under this subsection. Any penalty collected under this
+19 subsection shall be distributed to the county public school
+20 fund in the county where the penalty was collected.
+21
+22 (d) For any application, petition or permit approved
+23 under subsection (b) of this section, if the state engineer
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0235
+Working Draft
+0.5
+1 finds that a data center is using water in excess of the
+2 amount specified in subsection (b) of this section the
+3 state engineer shall notify the data center and the data
+4 center shall reduce water usage to the amount specified in
+5 subsection (b) of this section not later than six (6)
+6 months after the date the state engineer provides notice to
+7 the data center. If the data center does not reduce water
+8 usage as provided in this subsection, the state engineer
+9 may cancel or suspend the permit or impose conditions on
+10 the future use thereof to prevent further violation. In
+11 determining the amount of water used by a data center for
+12 purposes of this subsection, the state engineer shall not
+13 include the amount of water used to provide an initial fill
+14 of the cooling or environmental management system or any
+15 refill of the cooling or environmental management system
+16 that occurs not less than five (5) years after the most
+17 recent fill or refill of the system. An appeal from any
+18 decision of the state engineer under this subsection may be
+19 made to the board of control.
+20
+21 Section 2. W.S. 41-3-104(a)(intro), 41-3-931,
+22 41-3-932(c) and 41-4-503 are amended to read:
+23
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0235
+Working Draft
+0.5
+1 41-3-104. Procedure to change use or place of use.
+2
+3 (a) When an owner of a water right wishes to change a
+4 water right from its present use to another use, or from
+5 the place of use under the existing right to a new place of
+6 use, he shall file a petition requesting permission to make
+7 such a change. The petition shall set forth all pertinent
+8 facts about the existing use and the proposed change in
+9 use, or, where a change in place of use is requested, all
+10 pertinent information about the existing place of use and
+11 the proposed place of use. The board may require that an
+12 advertised public hearing or hearings be held at the
+13 petitioner's expense. The petitioner shall provide a
+14 transcript of the public hearing to the board. Subject to
+15 W.S. 41-3-120(b), the change in use, or change in place of
+16 use, may be allowed, provided that the quantity of water
+17 transferred by the granting of the petition shall not
+18 exceed the amount of water historically diverted under the
+19 existing use, nor exceed the historic rate of diversion
+20 under the existing use, nor increase the historic amount
+21 consumptively used under the existing use, nor decrease the
+22 historic amount of return flow, nor in any manner injure
+23 other existing lawful appropriators. The board of control
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0235
+Working Draft
+0.5
+1 shall consider all facts it believes pertinent to the
+2 transfer which may include the following:
+3
+4 41-3-931. Application; when granted generally; denial
+5 subject to review; defects and corrections generally;
+6 cancellation.
+7
+8 Subject to W.S. 41-3-120(b), an application for a permit
+9 for a well in any areas not designated as a critical area
+10 shall be granted as a matter of course, if the proposed use
+11 is beneficial and, if the state engineer finds that the
+12 proposed means of diversion and construction are adequate.
+13 If the state engineer finds that to grant the application
+14 as a matter of course, would not be in public's water
+15 interest, then he may deny the application subject to
+16 review at the next meeting of the state board of control.
+17 If the state engineer shall find that the proposed means of
+18 diversion or construction are inadequate, or if the
+19 application is otherwise defective, he may return the
+20 application for correction. If such correction is not made
+21 within ninety (90) days, the state engineer may cancel the
+22 application.
+23
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0235
+Working Draft
+0.5
+1 41-3-932. Public notice of application or petition;
+2 hearing before state engineer and control area advisory
+3 board; cost.
+4
+5 (c) Subject to W.S. 41-3-120(b), the application or
+6 petition shall be granted and the permit issued only if the
+7 state engineer finds, after receiving the advice of the
+8 control area advisory board, that there are unappropriated
+9 waters in the proposed source, that the proposed means of
+10 diversion or construction is adequate, that the location of
+11 the proposed well or other work does not conflict with any
+12 well spacing or well distribution regulation and that the
+13 proposed use would not be detrimental to the public
+14 interest. In any contested case hearing conducted under
+15 this section, the applicant or petitioner shall bear the
+16 burden of proof. If the state engineer finds that the
+17 application or petition is incomplete or otherwise
+18 defective, he shall return the application or petition for
+19 correction. If the correction is not made within ninety
+20 (90) days, the application or petition shall be rejected.
+21
+22 41-4-503. Recordation; approval or rejection
+23 generally.
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0235
+Working Draft
+0.5
+1
+2 Subject to W.S. 41-3-120(b), all applications which shall
+3 comply with the provisions of this chapter, and with the
+4 regulations of the engineer's office, shall be recorded in
+5 a suitable book kept for that purpose; and it shall be the
+6 duty of the state engineer to approve all applications made
+7 in proper form, which contemplate the application of the
+8 water to a beneficial use and where the proposed use does
+9 not tend to impair the value of existing rights, or be
+10 otherwise detrimental to the public welfare. But where
+11 there is no unappropriated water in the proposed source of
+12 supply, or where the proposed use conflicts with existing
+13 rights, or threatens to prove detrimental to the public
+14 interest, it shall be the duty of the state engineer to
+15 reject such application and refuse to issue the permit
+16 asked for.
+17
+18 Section 3. W.S. 41-3-120(b), as created by section 1
+19 of this act, shall apply to all new water permit
+20 applications or petitions and to all applications or
+21 petitions for changes of water use that are filed on or
+22 after July 1, 2027.
+23
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0235
+Working Draft
+0.5
+1 Section 4. This act is effective July 1, 2027.
+2
+3 (END)
+9 [Bill Number]

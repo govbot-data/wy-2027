@@ -1,0 +1,208 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0210
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Vehicle sales tax collection.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to sales and use tax; requiring the
+2 collection of sales and use tax on specified vehicles to be
+3 collected by the county treasurer; making conforming
+4 amendments; repealing a conflicting provision; and
+5 providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 39-15-103(b)(iii), 39-15-107(b)(i)
+10 and (ii) and 39-15-108(d)(ii) are amended to read:
+11
+12 39-15-103. Imposition.
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0210
+Working Draft
+0.5
+1 (b) Basis of tax. The following shall apply:
+2
+3 (iii) Except for those vehicles specified under
+4 W.S. 39-15-107(b)(viii), The tax imposed by this article
+5 upon the sale of a motor vehicle, motorcycle, moped, off-
+6 road recreational vehicle, multipurpose vehicle, motorboat,
+7 house trailer, trailer coach, trailer or semitrailer
+8 purchased inside or outside the state of Wyoming as a gift
+9 shall be collected from the donee prior to the first
+10 registration based upon the fair market value of the gift
+11 at the time of the gift;
+12
+13 ***********************************************************
+14 *******************
+15 STAFF COMMENT
+16 This bill does not include any changes to the taxation of
+17 snowmobiles. Addressing snowmobiles in the same manner as
+18 other motor vehicles in the draft may cause Wyoming to be
+19 out of compliance with the streamlined sales tax agreement.
+20
+21 The bill also does not include any changes to the taxation
+22 of mobile homes. Mobile homes were not included in the
+23 discussions by the Committee or by the working group, but
+24 were listed in the chart presented by the Department of
+25 Transportation at the previous meeting of the Committee.
+26 ***********************************************************
+27 *******************
+28
+29 39-15-107. Compliance; collection procedures.
+30
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0210
+Working Draft
+0.5
+1 (b) Payment. Except as otherwise provided in this
+2 chapter, there is levied and shall be paid by the purchaser
+3 an excise tax at the rate applied under W.S. 39-15-104 upon
+4 sales and purchases in Wyoming. The vendor shall collect
+5 the tax and give the purchaser a receipt therefor
+6 displaying the tax paid separately. The following shall
+7 apply:
+8
+9 (i) Except as provided by paragraph (viii) of
+10 this subsection, No vendor shall collect taxes imposed by
+11 this article upon the sale of motor vehicles, motorcycles,
+12 mopeds, off-road recreational vehicles, multipurpose
+13 vehicles, motorboats, house trailers, trailer coaches,
+14 trailers or semitrailers. The taxes imposed shall be
+15 collected by the county treasurer prior to the first
+16 registration in Wyoming, and or if the vehicle is not
+17 required to be registered shall be collected by the county
+18 treasurer pursuant to W.S. 39-15-108(b)(ii). The taxes
+19 imposed shall not be collected upon subsequent registration
+20 by the same applicant. The county treasurer may allow the
+21 taxes to be paid electronically after the amount of sales
+22 tax has been determined by the county treasurer. The county
+23 treasurer may charge a fee of not more than the costs of
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0210
+Working Draft
+0.5
+1 processing the transaction but not to exceed a fee of three
+2 percent (3%) as necessary to recoup fees incurred due to
+3 electronic payments. The county treasurer shall provide the
+4 applicant a receipt specifying the amount of sales tax
+5 collected and noting any valid exemption from sales tax.
+6 The county treasurer shall collect and remit to the
+7 department the tax in effect in the county of the owner's
+8 principal residence as indicated on the owner's driver's
+9 license or other government issued identification. The tax
+10 shall not be collected if the vehicle was previously
+11 registered by the same nonresident owner in another state;
+12
+13 ***********************************************************
+14 *******************
+15 STAFF COMMENT
+16 Following discussions of the working group, it may be
+17 appropriate to consider requiring the vendor to send a copy
+18 of the sales invoice to the county treasurers, which may
+19 assist in compliance with the collection of sales taxes
+20 that would no longer be collected by the vendors.
+21 ***********************************************************
+22 *******************
+23
+24 (ii) Except for those vehicles specified under
+25 paragraph (viii) of this subsection, The tax imposed by
+26 this article upon the sale of a motor vehicle, house
+27 trailer, trailer coach, trailer or semitrailer purchased as
+28 a gift shall be collected from the donee prior to the first
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0210
+Working Draft
+0.5
+1 registration based upon the fair market value of the gift
+2 at the time of the gift;
+3
+4 39-15-108. Enforcement.
+5
+6 (d) Liens. The following shall apply:
+7
+8 (ii) Except as provided by W.S.
+9 39-15-107(b)(viii), No vendor shall collect taxes imposed
+10 by this article upon the sale of motor vehicles,
+11 motorcycles, mopeds, off-road recreational vehicles,
+12 multipurpose vehicles, motorboats, house trailers, trailer
+13 coaches, trailers or semitrailers. The taxes imposed shall
+14 be collected by the county treasurer prior to the first
+15 registration in Wyoming, and or if the vehicle is not
+16 required to be registered shall be collected by the county
+17 treasurer pursuant to W.S. 39-15-108(b)(ii). The taxes
+18 imposed shall not be collected upon subsequent registration
+19 by the same applicant. Upon a failure to pay the tax due
+20 upon any vehicle as provided by paragraph (b)(ii) of this
+21 section, the county treasurer shall notify the county clerk
+22 and the county clerk shall notify the department. The
+23 department may file a lien against the vehicle as provided
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0210
+Working Draft
+0.5
+1 by paragraph (i) of this subsection and shall note the lien
+2 on the title of the vehicle. After review by and approval
+3 of the board of county commissioners, the county may also
+4 collect the tax due and any interest, penalties or costs of
+5 collection through the use of a collection agency or by the
+6 filing of a civil action.
+7
+8
+9 ***********************************************************
+10 *******************
+11 STAFF COMMENT
+12 The Department of Revenue noted that amending the
+13 collection procedure above to be the Department of Revenue
+14 instead of the Board of County Commissioners would allow
+15 the Department to use its authority under W.S. 39-15-
+16 107(b)(x) related to the use of collection agencies.
+17 ***********************************************************
+18 *******************
+19
+20 Section 2. W.S. 39-15-107(b)(viii) is repealed.
+21
+22 ***********************************************************
+23 *******************
+24 STAFF COMMENT
+25 The repealed paragraph is included below for Committee
+26 discussion:
+27
+28 (viii) Notwithstanding W.S. 39-15-107(b)(i), the tax
+29 imposed under this article upon the sale of mopeds and
+30 motorcycles as defined in W.S. 31-5-102(a) and off-road
+31 recreational vehicles defined by W.S. 31-1-101(a)(xv) shall
+32 be collected by the vendor in the manner prescribed by this
+33 section;
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0210
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3
+4 Section 3. This act is effective July 1, 2027.
+5
+6 (END)
+7 [Bill Number]

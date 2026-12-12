@@ -1,0 +1,682 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0225
+HOUSE BILL NO. HB0026
+Board of commercial fishing guides and outfitters.
+Sponsored by: Joint Travel, Recreation, Wildlife & Cultural
+Resources Interim Committee
+A BILL
+for
+1 AN ACT relating to game and fish; creating the Wyoming
+2 board of commercial fishing guides and outfitters;
+3 specifying the composition, duties and requirements of the
+4 board; providing definitions; specifying requirements for
+5 commercial fishing guides and fishing outfitters; making
+6 conforming amendments; repealing the commercially guided
+7 fishing boats advisory boards and other obsolete
+8 provisions; specifying duties related to appointment of
+9 members to the board; providing an appropriation; requiring
+10 rulemaking; and providing for effective dates.
+11
+12 Be It Enacted by the Legislature of the State of Wyoming:
+13
+14 Section 1. W.S. 23-3-207 through 23-3-212 are created
+15 to read:
+1 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1
+2 23-3-207. Board of commercial fishing guides and
+3 outfitters; definitions.
+4
+5 (a) As used in this section:
+6
+7 (i) "Board" means the Wyoming board of
+8 commercial fishing guides and outfitters established by
+9 this act;
+10
+11 (ii) "Fishing guide" means a person that
+12 provides angling or fishing assistance or instruction or
+13 transport for the purpose of facilitating angling or
+14 fishing to another person in exchange for financial
+15 compensation or other consideration. "Fishing guide"
+16 includes any person who is employed or contracted by and
+17 operates under a person holding a license to conduct
+18 fishing guiding or outfitting in a specified or designated
+19 location;
+20
+21 (iii) "Fishing outfitter" means a person that
+22 engages in the business of providing, arranging or
+23 contracting fishing guide services for the public;
+2 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1
+2 (iv) "This act" means W.S. 23-3-207 through
+3 23-3-212.
+4
+5 23-3-208. Board of commercial fishing guides and
+6 outfitters; composition; requirements.
+7
+8 (a) There is created the Wyoming board of commercial
+9 fishing guides and outfitters within the department of
+10 administration and information.
+11
+12 (b) The board shall consist of eight (8) members. One
+13 (1) member shall be appointed from each appointment
+14 district under W.S. 9-1-218. One (1) member shall be a
+15 member of the game and fish commission of Wyoming or the
+16 commission's designated representative. Of the seven (7)
+17 members appointed from the appointment districts under this
+18 subsection, not less than two (2) members shall be
+19 Wyoming-owned drift boat guide business owners.
+20
+21 (c) Members of the board shall be appointed by the
+22 governor with the advice and consent of the senate. Members
+23 may be removed by the governor as provided by W.S. 9-1-202.
+3 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 If a vacancy occurs in the membership of the board of any
+2 appointed term, the governor, with the advice and consent
+3 of the senate, shall appoint a member with qualifications
+4 similar to the member to be replaced to serve the unexpired
+5 term. Any vacancy occurring between sessions of the
+6 legislature may be filled by the governor in accordance
+7 with W.S. 28-12-101(b).
+8
+9 (d) Except as otherwise provided in this subsection,
+10 terms of each member shall be four (4) years. For initial
+11 appointments to the board, two (2) members shall be
+12 appointed to a two (2) year term, three (3) members shall
+13 be appointed to a three (3) year term and two (2) members
+14 shall be appointed to a four (4) year term.
+15
+16 (e) The board shall select one (1) member to serve as
+17 chairman and one (1) member as vice-chairman. The terms of
+18 office under this subsection shall not exceed one (1) year.
+19
+20 (f) The board shall meet upon the call of the
+21 chairman, at the call of a majority of board members or
+22 upon request of the governor. Four (4) members shall
+23 constitute a quorum.
+4 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1
+2 (g) Members of the board shall serve without
+3 compensation but shall be entitled to per diem and mileage
+4 in accordance with W.S. 33-1-302(a)(vii) when performing
+5 official duties of the board.
+6
+7 (h) The board may request the attorney general to
+8 provide legal opinions or may employ an attorney to
+9 represent the board. Fees and expenses of the attorney
+10 general arising from requests made under this subsection
+11 shall be paid from the account created in W.S. 23-3-211 if
+12 billed to the board by the attorney general.
+13
+14 23-3-209. Board of commercial fishing guides and
+15 outfitters; duties.
+16
+17 (a) The board shall:
+18
+19 (i) Adopt an official seal;
+20
+21 (ii) Implement this act and adopt necessary
+22 rules in accordance with the Wyoming Administrative
+23 Procedure Act, including rules establishing licensing
+5 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 requirements and professional and safety standards for
+2 fishing guides and fishing outfitters;
+3
+4 (iii) Report the budget of the board to the
+5 governor in accordance with W.S. 9-2-1014;
+6
+7 (iv) License and regulate fishing guides and
+8 fishing outfitters in accordance with this act. In
+9 conducting duties under this paragraph, the board may:
+10
+11 (A) Examine applicants for licensure under
+12 this act;
+13
+14 (B) Deny or approve applications for
+15 licensure;
+16
+17 (C) Revoke or suspend licenses in
+18 accordance with this act and rules of the board;
+19
+20 (D) Impose reasonable restrictions and
+21 limitations on licensees as necessary to implement this
+22 act;
+23
+6 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 (E) Designate areas within the state by
+2 rule in which a licensee may conduct fishing guide or
+3 fishing outfitter activities under the license.
+4
+5 (b) The board may employ personnel as required to
+6 implement this act and establish compensation for any
+7 personnel, subject to legislative budget authorization. The
+8 board may investigate violations of this act, including
+9 violations of W.S. 23-3-210. In enforcing this act and
+10 rules of the board, the board shall require any
+11 investigators employed by the board to receive peace
+12 officer training and qualification under W.S. 9-1-701
+13 through 9-1-711.
+14
+15 (c) The board may:
+16
+17 (i) Adopt rules to establish fees for
+18 applications and licenses for fishing guides and fishing
+19 outfitters. Fees imposed under this paragraph shall be set
+20 in accordance with W.S. 33-1-201;
+21
+22 (ii) Establish memoranda of understanding or
+23 other agreements with federal, state and local agencies for
+7 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 data sharing activities and to streamline or administer
+2 concurrent enforcement of regulations, including those
+3 regulating fishing guides and fishing outfitters under
+4 state and federal law;
+5
+6 (iii) Set limits on or otherwise regulate the
+7 number of commercially guided fishing boats operated by
+8 fishing guides or fishing outfitters allowed to launch into
+9 or use any river or lake or section thereof in this state
+10 to protect the quality of the fishing experience, the
+11 fishery and other aquatic resources and species in this
+12 state;
+13
+14 (iv) Promulgate rules governing the registration
+15 and means of tracking the number of commercially guided
+16 fishing boats launching into or using any river or lake or
+17 section thereof. The board may hold public meetings in each
+18 county in which rules promulgated under this paragraph may
+19 apply.
+20
+21 (d) Unless a court issues a search warrant based on
+22 probable cause that a private property owner is engaged in
+23 illegal fishing guide or fishing outfitter activities, no
+8 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 investigator of the board shall enter private property
+2 without express permission from the property owner. The
+3 board shall not require private landowners to sign an
+4 authorization form for fishing guides and fishing
+5 outfitters licensed by the board to enter lands owned by
+6 the private landowner.
+7
+8 23-3-210. Board of commercial fishing guides and
+9 outfitters; licensing requirements for fishing guides and
+10 fishing outfitters.
+11
+12 (a) No person shall hold himself out as, engage in
+13 the business of or act in the capacity of a fishing guide
+14 or fishing outfitter or shall provide fishing guide or
+15 fishing outfitter services unless the person is licensed as
+16 a fishing guide or fishing outfitter under this act.
+17
+18 (b) No person engaged in the business of or acting in
+19 the capacity of a fishing guide or fishing outfitter is
+20 entitled to maintain an action for compensation for fishing
+21 guide or fishing outfitter services provided to any other
+22 person unless the person providing services is licensed
+23 under this act at the time of providing services.
+9 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1
+2 (c) No person shall advertise fishing guide or
+3 fishing outfitter services to be performed in Wyoming
+4 without listing the Wyoming fishing guide or fishing
+5 outfitter license number of one (1) or more licensed
+6 fishing guides or fishing outfitters who are contractually
+7 obligated to provide the services advertised.
+8
+9 (d) An applicant for a fishing guide license or a
+10 fishing outfitter license shall, in addition to any other
+11 criteria imposed by rule of the board, possess the
+12 following qualifications:
+13
+14 (i) Be not less than eighteen (18) years of age;
+15
+16 (ii) Have experience in fishing, angling or
+17 other activities conducted by fishing guides or fishing
+18 outfitters for not less than one (1) year or similar
+19 experience as accepted by the board;
+20
+21 (iii) Possess through ownership, lease,
+22 authorization or other agreement equipment and facilities
+23 necessary to the type of services the applicant offers and
+10 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 applicable to the area conditions in which the applicant
+2 operates;
+3
+4 (iv) Possess knowledge and skills to exercise
+5 best practices in the provision of fishing guide and
+6 fishing outfitter services, including:
+7
+8 (A) Training on fish handling and harvest,
+9 including principles for handling caught fish, proper
+10 release techniques and species-specific training;
+11
+12 (B) Resource monitoring, including
+13 protocols for monitoring water temperatures to prevent fish
+14 mortality during thermal stress events;
+15
+16 (C) Ethical river etiquette and strategies
+17 for minimizing and avoiding conflict between commercial and
+18 private users of waters for fishing;
+19
+20 (D) Demonstrated understanding of Wyoming
+21 game and fish commission regulations on boating and
+22 fishing.
+23
+11 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 (v) Certification in first aid and
+2 cardiopulmonary resuscitation.
+3
+4 (e) In addition to subsection (d) of this section,
+5 each applicant for a fishing guide license or fishing
+6 outfitter license shall report all of the following:
+7
+8 (i) Any conviction or forfeiture of any bond
+9 amount for a violation of federal or state law or
+10 applicable regulation relating to wildlife, game or fish
+11 within five (5) years before the date of filing license
+12 application;
+13
+14 (ii) Any felony conviction;
+15
+16 (iii) Any conviction for a violation of federal
+17 or state law relating to criminal fraud and occurring
+18 within five (5) years prior to the date of filing
+19 application.
+20
+21 (f) Application for a license authorized by this act
+22 shall be made on a form prescribed and furnished by the
+23 board, contain information required by the board and this
+12 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 act and be signed by the applicant. The board may impose an
+2 application fee of not to exceed a reasonable amount
+3 necessary to defray the costs incurred in processing the
+4 application, administering the examination required by this
+5 section and conducting necessary investigation.
+6
+7 (g) Each applicant for a license under this act shall
+8 submit to examination by the board. The examination shall
+9 be administered by the board and shall:
+10
+11 (i) Be standardized for each type of license
+12 issued under this act;
+13
+14 (ii) Require sufficient knowledge of the
+15 services to be provided under the license;
+16
+17 (iii) Test the ability of the applicant to
+18 perform services under the license in a safe manner;
+19
+20 (iv) Require special knowledge applicable to the
+21 particular type of license for which application is made.
+22
+13 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 (h) In addition to examination under subsection (g)
+2 of this section, the board may investigate the
+3 qualifications of the applicant to ensure compliance with
+4 this act.
+5
+6 (j) The board shall require the applicant for a
+7 license under this section to post and maintain a liability
+8 insurance policy to protect clients and property owners
+9 against injury or damage as a result of negligence by
+10 fishing guides, fishing outfitters or their agents or
+11 employees. The limits of coverage shall be not less than
+12 twenty-five thousand dollars ($25,000.00) for property
+13 damage and for personal injury or death, not less than one
+14 hundred thousand dollars ($100,000.00) for injury to or
+15 death of one (1) person and not less than three hundred
+16 thousand dollars ($300,000.00) for all injuries or death
+17 from any one (1) occurrence.
+18
+19 (k) Upon passage of any required examination and if
+20 it determines the applicant is otherwise in compliance with
+21 the requirements of this act and the board's rules, the
+22 board shall issue a license upon payment of the applicable
+23 fee as established by the board pursuant to W.S. 33-1-201.
+14 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1
+2 (m) A license issued under this act is valid for the
+3 calendar year in which issued and shall expire on December
+4 31 of that year unless otherwise suspended or revoked. A
+5 license may be renewed upon submission of application with
+6 the board in accordance with the board's rules and payment
+7 of the appropriate fee prescribed by the board.
+8
+9 23-3-211. Board of commercial fishing guides and
+10 outfitters; reporting; violations; license suspension and
+11 revocation; penalties.
+12
+13 (a) A fishing guide or fishing outfitter licensed
+14 under this act shall promptly report any violation of
+15 federal or state law or regulation governing wildlife, game
+16 and fish observed by him to any commissioned game and fish
+17 law enforcement officer, a representative of the involved
+18 federal land management agency or to the board.
+19
+20 (b) The board may require a licensee to pay damages
+21 as provided by subsection (c) of this section, may refuse
+22 to issue or renew or may suspend or revoke a license issued
+15 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 under this act or may otherwise discipline a licensee for
+2 any of the following causes:
+3
+4 (i) Fraud or substantial misrepresentation in
+5 obtaining a license under this act;
+6
+7 (ii) Fraudulent advertising;
+8
+9 (iii) Conviction of a felony that relates to the
+10 provision of fishing guide or fishing outfitter services or
+11 to the ability to practice as a fishing guide or fishing
+12 outfitter;
+13
+14 (iv) Violation of any significant federal or
+15 state law or related regulations pertaining to wildlife,
+16 game or fish;
+17
+18 (v) Unethical or dishonorable conduct;
+19
+20 (vi) A substantial breach of contract with any
+21 person using fishing guide or fishing outfitter services of
+22 the licensee;
+23
+16 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 (vii) Willful violation of the terms and
+2 conditions under which the license is issued;
+3
+4 (viii) Inhumane treatment of any animal;
+5
+6 (ix) Willfully endangering the health and safety
+7 of any person;
+8
+9 (x) Violation of this act or any rule of the
+10 board.
+11
+12 (c) If a client of a fishing guide or fishing
+13 outfitter licensed under this act is injured by any of the
+14 causes specified under subsection (b) of this section, the
+15 board may require the fishing guide or fishing outfitter,
+16 as a condition of returning a license, to pay to the client
+17 any court-ordered damages, including any:
+18
+19 (i) Fees paid by the client to the fishing guide
+20 or fishing outfitter;
+21
+17 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 (ii) Actual travel and lodging expenses incurred
+2 by the client in attempting to use the fishing guide or
+3 fishing outfitter's services;
+4
+5 (iii) Other actual expenses incurred by the
+6 client in attempting to use the fishing guide's or fishing
+7 outfitter's services.
+8
+9 (d) Except as provided in subsection (e) of this
+10 section, suspension and revocation proceedings under this
+11 section shall be conducted in accordance with the Wyoming
+12 Administrative Procedure Act.
+13
+14 (e) Upon receipt from the department of family
+15 services of a certified copy of an order from a court to
+16 withhold, suspend or otherwise restrict a license issued by
+17 the board, the board shall notify the party named in the
+18 court order of the withholding, suspension or restriction
+19 in accordance with the terms of the court order. No appeal
+20 under the Wyoming Administrative Procedure Act shall be
+21 allowed for a license withheld, suspended or restricted
+22 under this subsection.
+23
+18 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 (f) No person shall directly or indirectly compensate
+2 a person holding himself out as engaging in the business of
+3 or acting in the capacity of a fishing guide or fishing
+4 outfitter unless that person provides proof that the person
+5 is a licensed fishing guide or fishing outfitter.
+6
+7 (g) Except as provided in subsection (h) of this
+8 section, any person violating any provision of this act is
+9 guilty of a misdemeanor punishable by a fine of not to
+10 exceed five thousand dollars ($5,000.00).
+11
+12 (h) A person violating W.S. 23-3-210(a), (b) or (c)
+13 is guilty of a misdemeanor punishable by a fine in an
+14 amount not to exceed seven thousand five hundred dollars
+15 ($7,500.00), imprisonment for not more than one (1) year,
+16 or both.
+17
+18 (j) In addition to subsection (g) of this section,
+19 the court may, in its discretion, revoke any license issued
+20 under this act or W.S. 23-1-101 through 23-6-208 for any
+21 person violating this act for the remainder of the year in
+22 which the conviction occurs and may suspend the privilege
+23 to receive any license under this act or under W.S.
+19 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 23-1-101 through 23-6-208 for a period not to exceed five
+2 (5) years.
+3
+4 23-3-212. Board of commercial fishing guides and
+5 outfitters account.
+6
+7 There is created the board of commercial fishing guides and
+8 outfitters account. All fees received under this act shall
+9 be deposited in the account. The state treasurer shall
+10 invest funds in the account in accordance with law and all
+11 earnings from the account shall be deposited into the
+12 account. Funds shall not be expended from the account
+13 except upon legislative appropriation.
+14
+15 Section 2. W.S. 1-41-103(c)(iii)(intro), (D),
+16 (iv)(intro) and (B), 6-1-104(a)(vi) by creating a new
+17 subparagraph (S), 7-2-101(a)(iv) by creating a new
+18 subparagraph (Q) and 9-3-402(a)(xviii) are amended to read:
+19
+20 1-41-103. Self-insurance account; creation;
+21 authorized payments.
+22
+20 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 (c) Expenditures shall be made out of the
+2 self-insurance account for the following claims which have
+3 been settled or reduced to final judgment:
+4
+5 (iii) Claims against a peace officer employed,
+6 with or without compensation, by the Wyoming state board of
+7 outfitters and professional guides, the Wyoming board of
+8 commercial fishing guides and outfitters, the University of
+9 Wyoming or a local government brought under the Wyoming
+10 Governmental Claims Act, provided:
+11
+12 (D) Any amount up to twenty thousand
+13 dollars ($20,000.00) paid for or in defense of each claim
+14 against a peace officer employed by the Wyoming state board
+15 of outfitters and professional guides or the Wyoming board
+16 of commercial fishing guides and outfitters shall be paid
+17 by the applicable board; and
+18
+19 (iv) Claims against a peace officer employed,
+20 with or without compensation, by the Wyoming state board of
+21 outfitters and professional guides, the Wyoming board of
+22 commercial fishing guides and outfitters, the University of
+21 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 Wyoming or a local government arising under 42 U.S.C. 1983
+2 or other federal statutes, provided:
+3
+4 (B) Any amount up to twenty thousand
+5 dollars ($20,000.00) paid for or in defense of each claim
+6 against a peace officer employed by the Wyoming state board
+7 of outfitters and professional guides or the Wyoming board
+8 of commercial fishing guides and outfitters shall be paid
+9 by the applicable board;
+10
+11 6-1-104. Definitions.
+12
+13 (a) As used in this act, unless otherwise defined:
+14
+15 (vi) "Peace officer" includes the following
+16 officers assigned to duty in the state of Wyoming:
+17
+18 (S) Investigators employed by the Wyoming
+19 board of commercial fishing guides and outfitters and
+20 qualified under W.S. 9-1-701 through 9-1-711, when
+21 enforcing W.S. 23-3-207 through 23-3-212 and rules
+22 promulgated by the Wyoming board of commercial fishing
+23 guides and outfitters.
+22 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1
+2 7-2-101. Definitions.
+3
+4 (a) As used in W.S. 7-2-101 through 7-2-107:
+5
+6 (iv) "Peace officer" means:
+7
+8 (Q) Investigators employed by the Wyoming
+9 board of commercial fishing guides and outfitters and
+10 qualified under W.S. 9-1-701 through 9-1-711, when
+11 enforcing W.S. 23-3-207 through 23-3-212 and rules
+12 promulgated by the Wyoming board of commercial fishing
+13 guides and outfitters.
+14
+15 9-3-402. Definitions.
+16
+17 (a) As used in this article:
+18
+19 (xviii) "Law enforcement officer" or "officer"
+20 means any member who is a county sheriff, deputy county
+21 sheriff, municipal police officer, duly authorized
+22 investigator of the Wyoming livestock board meeting the
+23 specifications of W.S. 7-2-101(a)(iv)(E), duly authorized
+23 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 personnel of the Wyoming gaming commission meeting the
+2 specifications of W.S. 7-2-101(a)(iv)(P), investigator
+3 employed by the Wyoming state board of outfitters and
+4 professional guides meeting the specifications of W.S.
+5 7-2-101(a)(iv)(J), investigator employed by the Wyoming
+6 board of commercial fishing guides and outfitters meeting
+7 the specifications of W.S. 7-2-101(a)(iv)(Q), Wyoming
+8 correctional officer, probation and parole agent employed
+9 by the Wyoming department of corrections, Wyoming law
+10 enforcement academy instructor, full-time state park
+11 ranger, University of Wyoming campus police officer,
+12 community college police officer, detention officer,
+13 dispatcher for law enforcement agencies or any person
+14 employed on a full-time basis as a correctional forestry
+15 crew supervisor, correctional crew supervisor or
+16 correctional forestry crew manager by the Wyoming state
+17 forestry division of the office of state lands and
+18 investments or any other agency;
+19
+20 Section 3. W.S. 23-3-206 is repealed.
+21
+22 Section 4.
+23
+24 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 (a) Upon the effective date of this section, the
+2 governor shall appoint members of the Wyoming board of
+3 commercial fishing guides and outfitters, in accordance
+4 with W.S. 23-3-208, as created by section 1 of this act.
+5 Nothing in this subsection shall prohibit the governor from
+6 appointing members of the commercially guided fishing boats
+7 advisory board created in W.S. 23-3-206(b), as repealed by
+8 section 3 of this act, to the board of commercial fishing
+9 guides and outfitters.
+10
+11 (b) Upon appointment of the members of the board
+12 under subsection (a) of this section, the Wyoming board of
+13 commercial fishing guides and outfitters:
+14
+15 (i) May take any action necessary in order to
+16 implement this act beginning on July 1, 2027;
+17
+18 (ii) Shall promulgate all rules necessary to
+19 implement this act.
+20
+21 (c) The game and fish commission shall promulgate all
+22 rules necessary to implement this act.
+23
+25 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 Section 5. There is appropriated fifty thousand
+2 dollars ($50,000.00) from the general fund to the board of
+3 commercial fishing guides and outfitters account created in
+4 W.S. 23-3-212, as created by section 1 of this act, for
+5 purposes of administrative expenses and the costs of
+6 implementing this act by the board of commercial fishing
+7 guides and outfitters. This appropriation shall be for the
+8 period beginning with the effective date of this section
+9 and ending June 30, 2028. This appropriation shall not be
+10 transferred or expended for any other purpose and any
+11 unexpended, unobligated funds remaining from this
+12 appropriation shall revert as provided by law on June 30,
+13 2028.
+14
+26 HB0026
+
+2027 STATE OF WYOMING 27LSO-0225
+1 Section 6.
+2
+3 (a) Except as provided by subsection (b) of this
+4 section, this act is effective July 1, 2027.
+5
+6 (b) Sections 4 through 6 of this act are effective
+7 immediately upon completion of all acts necessary for a
+8 bill to become law as provided by Article 4, Section 8 of
+9 the Wyoming Constitution.
+10
+11 (END)
+27 HB0026

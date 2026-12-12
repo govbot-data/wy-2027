@@ -1,0 +1,42 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0154
+HOUSE BILL NO. HB0015
+Clarifying life imprisonment reference for murder.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; modifying
+2 references to life imprisonment for adult and juvenile
+3 first-degree murder convictions; and providing for an
+4 effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 6-2-101(b) is amended to read:
+9
+10 6-2-101. Murder in the first degree; penalty.
+11
+12 (b) A person convicted of murder in the first degree
+13 shall be punished by death, life imprisonment without
+14 parole or life imprisonment according to law, except that a
+15 pursuant to W.S. 6-10-301(c). A person convicted of murder
+16 in the first degree who was under the age of eighteen (18)
+1 HB0015
+
+2027 STATE OF WYOMING 27LSO-0154
+1 years at the time of the offense shall be punished by life
+2 imprisonment pursuant to W.S. 6-10-301(c).
+3
+4 Section 2. This act is effective July 1, 2027.
+5
+6 (END)
+2 HB0015

@@ -1,0 +1,99 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.2
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0110
+Working Draft
+0.2
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Residential real property-taxable value.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to taxation and revenue; providing for
+2 administration of property tax; specifying property tax
+3 assessment rates for residential real property; making
+4 conforming amendments; specifying applicability; and
+5 providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 39-11-101(a)(xvii) by creating a new
+10 subparagraph (C), by renumbering (C) as (D) and by creating
+11 a new paragraph (xix) and 39-13-103(b)(iii)(intro), by
+12 creating a new subparagraph (C) and by renumbering (C) as
+13 (D) are amended to read:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0110
+Working Draft
+0.2
+1
+2 39-11-101. Definitions.
+3
+4 (a) As used in this act unless otherwise specifically
+5 provided:
+6
+7 (xvii) "Taxable value" means a percent of the
+8 fair market value of property in a particular class as
+9 follows:
+10
+11 (C) Residential real property, eight and
+12 three-tenths percent (8.3%);
+13
+14 (C) (D) All other property, real and
+15 personal, including property valued and assessed under W.S.
+16 39-13-102(m)(vi) and (ix), nine and one-half percent
+17 (9.5%).
+18
+19 (xix) "Residential real property" means real
+20 property improved by a dwelling designed to house not more
+21 than three (3) families and includes associated residential
+22 land where the dwelling is located if the land is owned by
+23 the owner of the dwelling. The dwelling may be any type of
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0110
+Working Draft
+0.2
+1 residence including a single family home or an individual
+2 condominium unit if the dwelling is used as a residence.
+3
+4 39-13-103. Imposition.
+5
+6 (b) Basis of tax. The following shall apply:
+7
+8 (iii) Beginning January 1, 1989, "Taxable value"
+9 means a percent of the fair market value of property in a
+10 particular class as follows:
+11
+12 (C) Residential real property, eight and
+13 three-tenths percent (8.3%);
+14
+15 (C) (D) All other property, real and
+16 personal, nine and one-half percent (9.5%).
+17
+18 Section 2. This act shall first apply to the tax year
+19 beginning January 1, 2027.
+20
+21 Section 3. This act is effective immediately upon
+22 completion of all acts necessary for a bill to become law
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0110
+Working Draft
+0.2
+1 as provided by Article 4, Section 8 of the Wyoming
+2 Constitution.
+3
+4 (END)
+4 [Bill Number]

@@ -1,0 +1,758 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.7
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Wyoming industrial third-party power generation act.
+Sponsored by: Representative(s) Filer
+A BILL
+for
+1 AN ACT relating to public utilities; providing legislative
+2 findings; providing a limited exemption from regulation as
+3 a public utility for persons providing electricity service
+4 to industrial consumers as specified; establishing
+5 qualifications, requirements and limitations for the
+6 exemption; providing a right of refusal for public
+7 utilities as specified; specifying customer protections
+8 associated with the exemption; providing definitions;
+9 making conforming amendments; requiring rulemaking; and
+10 providing for effective dates.
+11
+12 Be It Enacted by the Legislature of the State of Wyoming:
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 Section 1.
+2
+3 (a) The legislature finds that:
+4
+5 (i) Wyoming's continued economic development
+6 requires access to reliable, dispatchable, affordable and
+7 timely electrical generation;
+8
+9 (ii) New industrial development, including
+10 manufacturing, mineral processing, data processing,
+11 advanced computing and other energy-intensive industries,
+12 may require electrical loads that cannot always be served
+13 by the incumbent electric utility within commercially
+14 reasonable development timelines;
+15
+16 (iii) Incumbent electric utilities should first
+17 have a reasonable opportunity to serve new and expanding
+18 industrial electrical loads;
+19
+20 (iv) When an incumbent electric utility cannot
+21 provide the required electrical capacity to meet the demand
+22 for new industrial development within a commercially
+23 reasonable period, qualifying industrial consumers should
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 be permitted to contract privately with independent
+2 electrical generators;
+3
+4 (v) Private generation arrangements authorized
+5 under this act should not result in increased costs to
+6 existing residential, commercial, agricultural or other
+7 utility customers;
+8
+9 (vi) Private generation arrangements authorized
+10 under this act should contribute to Wyoming's tax base and
+11 should not avoid otherwise applicable state or local taxes;
+12
+13 (vii) Electrical generation authorized under this
+14 act should be developed responsibly and employ commercially
+15 reasonable modern technologies and practices to minimize
+16 impacts to Wyoming's water, land, air, wildlife, viewsheds
+17 and other resources of the state.
+18
+19 (b) Nothing in this act is intended or shall be
+20 construed to establish unrestricted retail electric
+21 competition or otherwise deregulate Wyoming's electric
+22 utility system and laws.
+23
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 Section 2. W.S. 37-19-101 through 37-19-107 are
+2 created to read:
+3
+4 CHAPTER 19
+5 THIRD-PARTY ELECTRIC GENERATION
+6
+7 37-19-101. Definitions.
+8
+9 (a) As used in this chapter:
+10
+11 (i) "Best available commercially reasonable
+12 technology and practices" means equipment, technology,
+13 design practices and operational practices that are
+14 commercially demonstrated and viable and reasonably
+15 available for a facility of comparable size, type and
+16 location and that materially reduce adverse impacts without
+17 rendering the project economically or technically
+18 infeasible;
+19
+20 (ii) "Incumbent electric utility" means the
+21 electric public utility, cooperative electric utility,
+22 municipal electric utility or other entity possessing a
+23 certificate of necessity and convenience under W.S. 37-2-
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 205 or 37-2-205.1 to provide retail electric service within
+2 the territory in which a qualifying industrial consumer
+3 proposes to locate or expand;
+4
+5 (iii) "Qualifying industrial consumer" means a
+6 commercial or industrial electric customer who satisfies
+7 all of the following:
+8
+9 (A) A reasonably anticipated electrical
+10 demand of not less than five (5) megawatts;
+11
+12 (B) The qualifying industrial consumer shall
+13 take electricity from only one (1) qualifying third-party
+14 generator under a qualifying third-party generation
+15 arrangement;
+16
+17 (C) Engagement in an industrial or
+18 commercial activity that is the same as or substantially
+19 similar to the industrial or commercial activities of any
+20 other customer receiving electricity from the same
+21 qualifying third-party generator, if applicable;
+22
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (D) Compliance with all requirements of this
+2 chapter.
+3
+4 (iv) "Qualifying third-party generation
+5 arrangement" means a contract or other agreement under
+6 which a qualifying third-party generator provides
+7 electricity to not more than five (5) qualifying industrial
+8 consumers in accordance with this chapter;
+9
+10 (v) "Qualifying third-party generator" means a
+11 person that owns, operates or controls electrical
+12 generation facilities and that sells electricity directly
+13 to not more than five (5) qualifying industrial consumers
+14 under this chapter.
+15
+16 37-19-102. Third-party generators; exemption;
+17 qualifying industrial consumer requirements; compliance
+18 with other regulations.
+19
+20 (a) Notwithstanding this title and subject to
+21 subsection (c) of this section, qualifying third-party
+22 generators shall not be considered or treated as a public
+23 utility solely because the qualifying third-party generator
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 generates, transmits, distributes, sells or furnishes
+2 electricity under this chapter.
+3
+4 (b) In accordance with subsection (a) of this section,
+5 the commission shall have no jurisdiction to:
+6
+7 (i) Establish, approve or otherwise regulate the
+8 rates charged by a qualifying third-party generator;
+9
+10 (ii) Approve the commercial terms of a qualifying
+11 third-party generation agreement;
+12
+13 (iii) Require a certificate of public convenience
+14 and necessity under W.S. 37-2-205 or 37-2-205.1 from a
+15 qualifying third-party generator solely because the
+16 qualifying third-party generator is selling or distributing
+17 electricity in accordance with this chapter;
+18
+19 (iv) Regulate the economic terms for a qualifying
+20 third-party generator solely because of the sale or
+21 distribution of electricity under this chapter.
+22
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (c) Nothing in this chapter shall be construed to
+2 exempt qualifying third-party generators from complying
+3 with:
+4
+5 (i) Generally applicable electrical safety
+6 requirements;
+7
+8 (ii) Requirements under the Wyoming Environmental
+9 Quality Act, the Industrial Development Information and
+10 Siting Act and any other applicable environmental
+11 requirement;
+12
+13 (iii) Building or fire codes, whether enacted
+14 under state law or local regulation;
+15
+16 (iv) Applicable land-use and zoning requirements;
+17
+18 (v) Transmission or interconnection requirements;
+19
+20 (vi) Reliability requirements under federal law;
+21
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (vii) Regulations enacted under federal law,
+2 including those enacted by the federal energy regulatory
+3 commission;
+4
+5 (viii) Any other generally applicable state or
+6 federal law unrelated to the regulation of a qualifying
+7 third-party generator as a public utility.
+8
+9 (d) A qualifying industrial consumer may enter into a
+10 contract or other agreement with a qualifying third-party
+11 generator for the provision of electric service, subject to
+12 all of the following:
+13
+14 (i) The qualifying third-party generator shall
+15 sell electricity or provide electric service under this
+16 chapter to only one (1) qualifying industrial consumer. For
+17 purposes of this paragraph, each subsidiary or other
+18 subunit of a qualifying industrial consumer shall each be
+19 treated separately as one (1) qualifying industrial
+20 consumer;
+21
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (ii) Each qualifying industrial consumer shall
+2 have an electrical demand and shall take electric service
+3 for not less than five (5) megawatts;
+4
+5 (iii) Before taking electric service in
+6 accordance with this chapter, each qualifying industrial
+7 consumer shall provide the incumbent electric utility with
+8 the right of first refusal in accordance with W.S. 37-19-
+9 103.
+10
+11 37-19-103. Qualifying industrial consumers; right of
+12 first refusal by incumbent electric utilities.
+13
+14 (a) Before electricity is sold or provided under a
+15 qualifying third-party generation arrangement, the public
+16 utility, or all relevant public utilities if the service
+17 area is served by more than one (1) public utility, shall
+18 be provided with a right of first refusal to sell or
+19 provide the electricity that would be subject to the
+20 qualifying third-party generation arrangement.
+21
+22 (b) If the incumbent electric utility declines to sell
+23 or provide the electricity that would be subject to the
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 qualifying third-party arrangement or otherwise declines to
+2 exercise the right of first refusal specified in subsection
+3 (a) of this section, the qualifying industrial consumer may
+4 request that a right of first refusal be given to one (1)
+5 or more electric utilities whose service territory is
+6 immediately adjacent and contiguous to the service
+7 territory of the location of the qualifying third-party
+8 generation arrangement. Nothing in this subsection shall
+9 require a qualifying industrial consumer to offer a right
+10 of first refusal under this subsection and nothing shall
+11 grant an electric utility or qualifying third-party
+12 generator the authority to request or require a right of
+13 first refusal under this subsection.
+14
+15 (c) A qualifying third-party generator, incumbent
+16 electric utility or qualifying industrial consumer may file
+17 a petition with the commission for a determination that the
+18 right of first refusal has been provided under this section
+19 or exercised by the public utility. The following shall
+20 apply to petitions specified in this subsection:
+21
+22 (i) Any petition filed under this paragraph shall
+23 only request a determination as to whether the right of
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 first refusal required under this paragraph has been
+2 provided as required or exercised by the public utility.
+3 Nothing in this subparagraph shall be construed to
+4 authorize the commission to analyze or determine the
+5 viability of a public utility or, for public utilities not
+6 subject to commission rate regulation, the reasonableness
+7 of rates established by the board of directors;
+8
+9 (ii) The commission shall render a decision on
+10 any petition filed under this paragraph not later than
+11 ninety (90) days after the petition is filed. If the
+12 commission does not issue a determination within ninety
+13 (90) days, the exemption under W.S. 37-1-101(a)(v)(H)(XI)
+14 shall apply.
+15
+16 37-19-104. Third-party electric generation; ratepayers
+17 of incumbent electric utilities; requirements.
+18
+19 (a) No costs attributable to a qualifying third-party
+20 generation arrangement incurred pursuant to this chapter
+21 shall be shifted to or paid by the existing customers of an
+22 incumbent electric utility.
+23
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (b) A qualifying third-party generator and the
+2 qualifying industrial consumers operating under a
+3 qualifying third-party generation arrangement shall be
+4 responsible for all costs reasonably attributable to the
+5 arrangement, including interconnection, transmission,
+6 distribution, substation construction or modification,
+7 system upgrades, metering, backup or standby service,
+8 capacity reservation, wheeling charges, stranded
+9 investments specifically incurred to serve a participating
+10 qualifying industrial consumer and all other infrastructure
+11 and operating costs reasonably attributable to the
+12 arrangement.
+13
+14 (c) Nothing in this chapter shall require an incumbent
+15 electric utility to provide backup or standby electric
+16 service without appropriate compensation from the
+17 applicable qualifying third-party generator or qualifying
+18 industrial consumer.
+19
+20 (d) This act shall be construed to provide the
+21 greatest amount of flexibility for new electrical loads,
+22 new industrial facilities and substantial expansions of
+23 existing facilities.
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1
+2 (e) If an existing customer of an incumbent electric
+3 utility seeks a third-party generation arrangement from a
+4 qualifying third-party generator under this chapter after
+5 the incumbent electric utility has made substantial,
+6 customer-specific investments in reliance on serving that
+7 customer, the existing customer shall be responsible for
+8 its share of all reasonably incurred stranded costs. For
+9 purposes of this subsection, the existing customer shall
+10 not be responsible for the stranded costs of any investment
+11 for which the incumbent electric utility has fully
+12 recovered from the ratepayers of the utility.
+13
+14 37-19-105. Third-party electric generation; contracts
+15 and agreements; transmission and infrastructure facilities
+16 for agreements; limitations on facilities.
+17
+18 (a) A qualifying third-party generator and one (1)
+19 qualifying industrial consumer may, as part of an agreement
+20 or contract entered into in accordance with this chapter,
+21 privately negotiate electricity prices, contract duration,
+22 generation capacity, minimum purchase requirements,
+23 reliability requirements, generation technology, backup
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 generation, curtailment and other commercial terms. Any
+2 terms or conditions negotiated under this subsection shall
+3 not require approval by the commission.
+4
+5 (b) In providing electric service under this chapter,
+6 a qualifying third-party generator or a qualifying
+7 industrial consumer may construct and operate private
+8 infrastructure and facilities for providing electric
+9 service pursuant to a qualifying third-party generation
+10 arrangement, subject to the following:
+11
+12 (i) Any infrastructure and facilities constructed
+13 and operated in accordance with this subsection shall
+14 comply with all requirements of this chapter;
+15
+16 (ii) Facilities and infrastructure used for
+17 electric service for the qualifying industrial consumer may
+18 be located:
+19
+20 (A) Contiguously to the qualifying
+21 industrial consumer or the qualifying third-party
+22 generator;
+23
+15 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (B) Within the same industrial park or
+2 development;
+3
+4 (C) Within a specified geographic radius;
+5
+6 (D) On noncontiguous property, provided that
+7 the facilities and infrastructure are connected through
+8 lawful private transmission and delivery infrastructure.
+9
+10 (iii) Nothing in this chapter shall be construed
+11 to authorize or grant the right of eminent domain to a
+12 qualifying third-party generator or a qualifying industrial
+13 consumer.
+14
+15 (c) Nothing in this chapter shall require an incumbent
+16 electric utility to provide the use of its facilities or
+17 infrastructure to a qualifying third-party generator,
+18 except as otherwise required by state or federal law.
+19
+20 (d) If an incumbent electric utility voluntarily or
+21 otherwise provides transmission, distribution,
+22 interconnection or standby facilities, infrastructure or
+23 services for a qualifying third-party generator under this
+16 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 chapter, the qualifying third-party generator and its
+2 qualifying industrial consumer shall pay all applicable
+3 costs associated with the facilities, infrastructure and
+4 services provided. The existing customers of an incumbent
+5 electric utility shall not be responsible or liable for any
+6 and all costs specified in this subsection.
+7
+8 37-19-106. Third-party electric generation; taxation;
+9 technology and practice requirements; technology
+10 neutrality; reliability; customer aggregation.
+11
+12 (a) Electricity sold or provided under a third-power
+13 generation arrangement shall remain subject to all
+14 applicable excise taxes under Wyoming law.
+15
+16 (b) A qualifying third-party generator or other person
+17 legally responsible for the sale of electricity under a
+18 qualifying third-party generation arrangement shall
+19 register with the department of revenue as required by law,
+20 collect all applicable taxes, report all taxable sales and
+21 remit all taxes in accordance with Wyoming law.
+22
+17 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (c) Nothing in this chapter shall by itself create an
+2 exemption from any applicable tax required under Wyoming
+3 law. Nothing in this chapter shall be construed to limit a
+4 qualifying third-party generator or qualifying industrial
+5 consumer from utilizing any tax exemption available under
+6 Wyoming law.
+7
+8 (d) Each qualifying third-party generation facility
+9 providing electricity under this chapter shall use the best
+10 available commercially reasonable technology and practices
+11 appropriate to the generation technology, facility size and
+12 location to minimize unreasonable impacts on Wyoming's
+13 natural resources and neighboring properties. For purposes
+14 of this subsection:
+15
+16 (i) In determining and employing the best
+17 available commercially reasonable technology and practices,
+18 each qualifying third-party generation facility shall
+19 consider:
+20
+21 (A) Watershed consumption and conservation;
+22
+23 (B) Water quality;
+18 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1
+2 (C) Noise emissions;
+3
+4 (D) Viewshed and visual impacts;
+5
+6 (E) Air emissions;
+7
+8 (F) Surface land disturbance;
+9
+10 (G) Reclamation requirements;
+11
+12 (H) Wildlife and habitat impacts, where
+13 applicable;
+14
+15 (J) Other material environmental impacts.
+16
+17 (ii) Nothing in this subsection shall be
+18 construed to authorize the commission to specify, impose or
+19 enforce this subsection;
+20
+21 (iii) All applicable state agencies and local
+22 governments shall retain their existing jurisdiction over
+19 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 environmental permitting, siting, zoning, building
+2 requirements and other applicable requirements;
+3
+4 (iv) Nothing in this subsection shall be
+5 construed to duplicate or supersede any requirements under
+6 the Wyoming Environmental Quality Act or the Industrial
+7 Development Information and Siting Act.
+8
+9 (e) In providing electric service under this chapter,
+10 a qualifying third-party generation facility may use any
+11 lawful generation technology, including coal, natural gas,
+12 wind, solar, nuclear energy, geothermal, hydroelectric and
+13 energy storage technology. No preference or disadvantage
+14 shall be imposed solely based on the generation source
+15 unless otherwise required by law.
+16
+17 (f) Nothing in this chapter shall:
+18
+19 (i) Impair any applicable federal or state
+20 electric reliability standards;
+21
+22 (ii) Require an incumbent electric utility to
+23 compromise system reliability;
+20 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1
+2 (iii) Require an incumbent electric utility to
+3 provide emergency or backup electricity to a qualifying
+4 third-party generator or a qualifying industrial consumer,
+5 except under an approved agreement, contract or tariff;
+6
+7 (iv) Supersede any applicable requirements of the
+8 federal energy regulatory commission;
+9
+10 (v) Authorize a qualifying third-party generator
+11 to engage in interstate or wholesale transactions contrary
+12 to federal law.
+13
+14 (g) For purposes of this chapter, no person shall
+15 artificially divide ownership, facilities, meters or
+16 corporate entities to circumvent or evade the requirements
+17 for qualifying industrial consumers in W.S. 37-19-
+18 101(a)(iii).
+19
+20 37-19-107. Rulemaking; reporting; legislative review.
+21
+22 (a) The commission may adopt rules necessary to
+23 administer matters remaining within its jurisdiction, as
+21 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 specified in this chapter. The authorization for rulemaking
+2 under this subsection shall not include jurisdiction for
+3 rulemaking to regulate economic matters of any qualifying
+4 third-party generator or any qualifying third-party
+5 generation arrangement authorized under this chapter.
+6
+7 (b) Not later than July 1, 2028 and each July 1
+8 thereafter, each qualifying third-party generator providing
+9 electric service under this chapter shall provide a report
+10 to the Wyoming energy authority on all of the following
+11 concerning each qualifying third-party generation
+12 arrangement that the generator has entered into under this
+13 chapter:
+14
+15 (i) The total megawatts of generation capacity of
+16 the qualifying third-party generator;
+17
+18 (ii) The number of qualifying industrial
+19 consumers of the qualifying third-party generator;
+20
+21 (iii) The generation technology used by the
+22 qualifying third-party generator;
+23
+22 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (iv) The total electricity sold and provided
+2 under this chapter for the immediately preceding calendar
+3 year;
+4
+5 (v) Documentation showing that all applicable
+6 taxes have been reported and paid by the applicable
+7 deadlines.
+8
+9 (c) Not later than August 15, 2028 and each August 15
+10 thereafter, the Wyoming energy authority shall report to
+11 the joint corporations, elections and political
+12 subdivisions interim committee and the joint minerals,
+13 business and economic development interim committee by
+14 providing the information provided by all qualifying third-
+15 party generators submitted under subsection (b) of this
+16 section in an aggregate form.
+17
+18 (d) Not later than April 1, 2032 and each April 1
+19 every five (5) years thereafter, the Wyoming energy
+20 authority shall report to the joint corporations, elections
+21 and political subdivisions interim committee and the joint
+22 minerals, business and economic development interim
+23 committee on all of the following:
+23 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1
+2 (i) The total number of qualifying third-party
+3 generation projects from the immediately preceding five (5)
+4 years;
+5
+6 (ii) The total megawatts of generation
+7 constructed under this chapter;
+8
+9 (iii) The total industrial investment
+10 attributable to this chapter;
+11
+12 (iv) The total tax revenue generated from
+13 qualifying third-party generation under this chapter;
+14
+15 (v) Impacts on incumbent electric utilities;
+16
+17 (vi) Impacts on ratepayers and customers of
+18 incumbent electric utilities;
+19
+20 (vii) Environmental impacts of projects completed
+21 under this chapter;
+22
+24 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (viii) Any recommended changes to this chapter or
+2 other legislation concerning qualifying third-party
+3 electric generation.
+4
+5 (e) Nothing in this section shall be construed to:
+6
+7 (i) Authorize the commission to regulate
+8 qualifying third-party generation arrangements or
+9 qualifying third-party generators under this chapter,
+10 except as expressly authorized by this chapter;
+11
+12 (ii) Require any qualifying third-party generator
+13 to provide or release privately negotiated rates or
+14 proprietary commercial information that are part of
+15 qualifying third-party generation arrangements, except as
+16 otherwise required by law.
+17
+18 Section 2. W.S. 37-1-101(a)(intro) and (vi)(H) by
+19 creating a new subdivision (XI) is amended to read:
+20
+21 37-1-101. Definitions.
+22
+25 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (a) As used in chapters 1, 2, 3, 12, 17, and 18 and
+2 19 of this title:
+3
+4 (vi) "Public utility" means and includes every
+5 person that owns, operates, leases, controls or has power
+6 to operate, lease or control:
+7
+8 (H) None of the provisions of this chapter
+9 shall apply to:
+10
+11 (XI) The sale or provision of
+12 electricity under a qualifying third-party generation
+13 arrangement under W.S. 37-19-101 through 37-19-107.
+14
+15 Section 3.
+16
+17 (a) The public service commission shall promulgate all
+18 rules necessary to implement this act.
+19
+20 (b) For purposes of rulemaking under this section, it
+21 is the intent of the legislature that:
+22
+26 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (i) This act shall provide controlling statutes
+2 for qualifying third-party generation arrangements;
+3
+4 (ii) The jurisdiction of the public service
+5 commission shall not be expanded or extended to economic
+6 matters of qualifying third-party generators, qualifying
+7 industrial consumers and qualifying third-party generation
+8 arrangements authorized by this act;
+9
+10 (iii) Any existing rule of the public service
+11 commission inconsistent with this act shall be amended to
+12 conform with this act.
+13
+14 Section 4.
+15
+16 (a) Except as provided in subsection (b) of this
+17 section, this act is effective July 1, 2027.
+18
+19 (b) Sections 3 and 4 of this act are effective
+20 immediately upon completion of all acts necessary for a
+21 bill to become law as provided by Article 4, Section 8 of
+22 the Wyoming Constitution.
+23
+27 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0157
+Working Draft
+0.7
+1 (END)
+28 [Bill Number]

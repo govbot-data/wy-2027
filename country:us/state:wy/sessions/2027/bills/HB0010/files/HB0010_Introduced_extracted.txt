@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0219
+HOUSE BILL NO. HB0010
+State museum-fees authorization.
+Sponsored by: Joint Travel, Recreation, Wildlife & Cultural
+Resources Interim Committee
+A BILL
+for
+1 AN ACT relating to the administration of the government;
+2 authorizing the director of the department of state parks
+3 and cultural resources to establish and collect fees for
+4 the Wyoming state museum; authorizing rulemaking; providing
+5 for the disposition of collected fees; renaming and
+6 continuing a fund; and providing for an effective date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 9-2-414(a) by creating a new
+11 paragraph (iv) and by creating a new subsection (d) is
+12 amended to read:
+13
+1 HB0010
+
+2027 STATE OF WYOMING 27LSO-0219
+1 9-2-414. Department of state parks and cultural
+2 resources; powers and duties relative to museums,
+3 historical sites and parks.
+4
+5 (a) The director may:
+6
+7 (iv) By rule, establish and collect fees for:
+8
+9 (A) Nonresident admission to the Wyoming
+10 state museum;
+11
+12 (B) Participation in museum-related events;
+13
+14 (C) Other museum services.
+15
+16 (d) Fees collected under paragraph (a)(iv) of this
+17 section shall be deposited into the museum enterprise fund,
+18 previously known as the department of commerce enterprise
+19 fund, which is hereby codified and continued.
+20
+21 Section 2. This act is effective July 1, 2027.
+22
+23 (END)
+2 HB0010

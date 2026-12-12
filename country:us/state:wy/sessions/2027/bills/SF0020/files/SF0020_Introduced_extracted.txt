@@ -1,0 +1,165 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0125
+SENATE FILE NO. SF0020
+K-12 school facilities routine and major maintenance.
+Sponsored by: Select Committee on School Facilities
+A BILL
+for
+1 AN ACT relating to K-12 public school finance; modifying
+2 the allowable educational square footage utilized to
+3 calculate routine and major maintenance for school
+4 districts; providing appropriations; specifying
+5 applicability; and providing for effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 21-13-309(m)(v)(G)(II) and
+10 21-15-109(c)(iii)(C) are amended to read:
+11
+12 21-13-309. Determination of amount to be included in
+13 foundation program for each district.
+14
+1 SF0020
+
+2027 STATE OF WYOMING 27LSO-0125
+1 (m) In determining the amount to be included in the
+2 foundation program for each district, the state
+3 superintendent shall:
+4
+5 (v) Based upon ADM computations and identified
+6 school configurations within each district pursuant to
+7 paragraph (iv) of this subsection, compute the foundation
+8 program amount for each district as prescribed by the
+9 education resource block grant model as defined under W.S.
+10 21-13-101(a)(xiv). The following criteria shall be used by
+11 the state superintendent in the administration of the
+12 education resource block grant model:
+13
+14 (G) Amounts within the education resource
+15 block grant model for maintenance and operations shall be
+16 based upon the lesser of the actual educational gross
+17 square footage of school buildings and facilities or the
+18 education space prescribed by statewide adequacy standards
+19 under W.S. 21-15-115 subject to the following:
+20
+21 (II) Actual gross square footage of
+22 education space shall be the gross square footage
+23 prescribed by statewide building adequacy standards
+2 SF0020
+
+2027 STATE OF WYOMING 27LSO-0125
+1 promulgated pursuant to W.S. 21-15-115. Education space
+2 capacity in excess of one hundred fifteen percent (115%)
+3 one hundred thirty-five percent (135%) of the standard
+4 space level shall not be included in actual gross square
+5 footage computations under this subdivision.
+6
+7 21-15-109. Major building and facility repair and
+8 replacement payments; computation; square footage
+9 allowance; use of payment funds; accounting and reporting
+10 requirements.
+11
+12 (c) To compute the major building and facility repair
+13 and replacement payment for each district, the department
+14 shall:
+15
+16 (iii) Except as otherwise provided by this
+17 paragraph, adjust the total amount of gross square footage
+18 determined for educational buildings under subparagraph
+19 (c)(ii)(C) of this section by excluding from computations
+20 under this section the square footage for those educational
+21 buildings closed and not operational as provided for under
+22 paragraph (c)(iv) of this section and any amount including
+23 the gross square footage of portable buildings, which
+3 SF0020
+
+2027 STATE OF WYOMING 27LSO-0125
+1 exceeds capacity levels specified by this paragraph which
+2 are above the statewide minimum gross square footage
+3 criteria as prescribed by the statewide building and
+4 facility adequacy standards promulgated under W.S.
+5 21-15-115(a). For the purpose of adjusting the gross square
+6 footage of educational buildings under this paragraph, the
+7 gross square footage of buildings used for the provision of
+8 certified child care, developmental preschool and
+9 cooperative education programs pursuant to subparagraph
+10 (c)(i)(A) of this section shall not be excluded. For
+11 purposes of this section, per student gross square footage
+12 criteria prescribed by the statewide building adequacy
+13 standards shall be based upon an average daily membership
+14 (ADM) computed as defined under W.S. 21-13-101(a)(i) for
+15 the prior school year. For purposes of computations under
+16 this section, the allowable capacity in educational
+17 building gross square footage for each district including
+18 portable buildings but excluding buildings used for the
+19 provision of certified child care, developmental preschool
+20 and cooperative education programs pursuant to subparagraph
+21 (c)(i)(A) of this section, shall be as follows:
+22
+4 SF0020
+
+2027 STATE OF WYOMING 27LSO-0125
+1 (C) Except as otherwise provided in this
+2 subparagraph, for each school year, up to one hundred
+3 fifteen percent (115%) of the prescribed per student gross
+4 square footage criteria. For school year 2025-2026, up to
+5 one hundred thirty-five percent (135%) of the prescribed
+6 per student gross square footage criteria.
+7
+8 Section 2.
+9
+10 (a) There is appropriated sixteen million eight
+11 hundred forty thousand dollars ($16,840,000.00) from the
+12 public school foundation program account to the state
+13 construction department for major maintenance payments to
+14 school districts made necessary by the amendments enacted
+15 in section 1 of this act. This appropriation shall be for
+16 the period beginning July 1, 2027 and ending June 30, 2028.
+17 This appropriation shall not be transferred or expended for
+18 any other purpose and any unexpended, unobligated funds
+19 remaining from this appropriation shall revert as provided
+20 by law on June 30, 2028. It is the intent of the
+21 legislature that this appropriation be included in the
+22 standard budget for the state construction department for
+23 the immediately succeeding fiscal biennium.
+5 SF0020
+
+2027 STATE OF WYOMING 27LSO-0125
+1
+2 (b) There is appropriated five million twenty
+3 thousand dollars ($5,020,000.00) from the public school
+4 foundation program account to the department of
+5 education-school finance for routine maintenance payments
+6 to school districts made necessary by the amendments
+7 enacted in section 1 of this act. This appropriation shall
+8 be for the period beginning July 1, 2027 and ending June
+9 30, 2028. This appropriation shall not be transferred or
+10 expended for any other purpose and any unexpended,
+11 unobligated funds remaining from this appropriation shall
+12 revert as provided by law on June 30, 2028. It is the
+13 intent of the legislature that this appropriation be
+14 included in the standard budget for the department of
+15 education-school finance for the immediately succeeding
+16 fiscal biennium.
+17
+18 Section 3. W.S. 21-13-309 and 21-15-109, as amended
+19 by section 1 of this act, shall apply to routine and major
+20 maintenance calculations for school year 2027-2028, and
+21 each school year thereafter.
+22
+6 SF0020
+
+2027 STATE OF WYOMING 27LSO-0125
+1 Section 4. This act is effective July 1, 2027.
+2
+3 (END)
+7 SF0020

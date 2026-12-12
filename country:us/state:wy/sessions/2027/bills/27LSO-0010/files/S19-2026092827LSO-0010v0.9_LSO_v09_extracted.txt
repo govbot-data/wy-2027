@@ -1,0 +1,1050 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.9
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Wyoming Digital Asset Authority.
+Sponsored by: Select Committee on Blockchain, Financial
+Technology and Digital Innovation Technology
+A BILL
+for
+1 AN ACT relating to trade and commerce; reconstituting the
+2 Wyoming stable token commission as the Wyoming digital
+3 asset authority; specifying powers and duties of the
+4 authority; transferring funding and employees from the
+5 Wyoming stable token commission to the Wyoming digital
+6 asset authority as specified; providing definitions;
+7 repealing obsolete provisions; making conforming
+8 amendments; specifying applicability; requiring reporting;
+9 and providing for an effective date.
+10
+11 Be It Enacted by the Legislature of the State of Wyoming:
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 Section 1.
+2
+3 (a) The Wyoming stable token commission created by the
+4 Wyoming Stable Token Act is hereby reconstituted as the
+5 Wyoming digital asset authority, as created in this act, on
+6 July 1, 2027. The Wyoming digital asset authority shall be
+7 the successor to the Wyoming stable token commission. All
+8 powers, duties, property, equipment, obligations and
+9 unexpended funds of the Wyoming stable token commission are
+10 transferred to the Wyoming digital asset authority, except
+11 as provided in this section.
+12
+13 (b) The following shall apply to the reorganization
+14 specified in subsection (a) of this section:
+15
+16 (i) No plan of reorganization under W.S. 9-2-
+17 1707(a)(iii) for the reconstitution of the Wyoming stable
+18 token commission as the Wyoming digital asset authority
+19 shall be required;
+20
+21 (ii) Upon the transfer of the Wyoming stable
+22 token commission to the Wyoming digital asset authority,
+23 the Wyoming digital asset authority shall assume all duties
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 and authorities previously granted under Wyoming law to the
+2 Wyoming stable token commission.
+3
+4 (c) Nothing in this act shall be construed to impair
+5 any existing contracts, agreements or other obligations of
+6 the Wyoming stable token commission executed before the
+7 effective date of this act. The Wyoming digital asset
+8 authority shall, to the greatest extent authorized by law,
+9 fulfill existing agreements, contracts and other
+10 obligations of the Wyoming stable token commission from
+11 funds transferred under this act or other funds
+12 appropriated to the Wyoming digital asset authority for
+13 those purposes. To the extent that the Wyoming stable token
+14 commission has outstanding contracts, agreements or other
+15 obligations that cannot be lawfully transferred, assigned
+16 or assumed by the Wyoming digital asset authority, the
+17 Wyoming stable token commission shall continue to exist
+18 solely for the limited purpose of retaining, administering
+19 and performing that contract, agreement or other obligation
+20 until the contract, agreement or other obligation expires,
+21 is terminated, is fully performed or may be lawfully
+22 transferred, assigned or assumed by the Wyoming digital
+23 asset authority. The board, director and employees of the
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 Wyoming digital asset authority shall act as the board,
+2 director and employees of the Wyoming stable token
+3 commission, during the limited continuation period, solely
+4 for purposes of administering and performing those retained
+5 contracts, agreements or other obligations.
+6
+7 (d) The following shall be transferred from the
+8 Wyoming stable token commission to the Wyoming digital
+9 asset authority on July 1, 2027, subject to subsection (c)
+10 of this section:
+11
+12 (i) Any unexpended, unobligated funds
+13 appropriated or reappropriated to the Wyoming stable token
+14 commission under 2026 Wyoming Session Laws, Chapter 44,
+15 Section 2, Section 091 and Section 303(d);
+16
+17 (ii) The six (6) authorized at-will employee
+18 contract positions provided to the Wyoming stable token
+19 commission under 2026 Wyoming Session Laws, Chapter 44,
+20 Section 2, Section 091;
+21
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 (iii) Any unexpended, unobligated funds
+2 appropriated and any positions provided to the Wyoming
+3 stable token commission during the 2027 general session.
+4
+5 (e) The Wyoming digital asset authority shall submit a
+6 standard budget request for the next fiscal biennium
+7 beginning July 1, 2028 and ending June 30, 2030.
+8
+9 (f) The terms of the three (3) members of the board of
+10 the Wyoming stable token commission under W.S. 40-31-
+11 103(b)(i) through (iii) serving on June 29, 2027 shall
+12 expire on June 30, 2027. The four (4) subject matter
+13 experts serving on the board of the Wyoming stable token
+14 commission under W.S. 40-31-103(b)(iv) on June 30, 2027
+15 shall become the initial members of the seven (7) member
+16 board of the Wyoming digital asset authority on July 1,
+17 2027. The four (4) subject matter experts serving as the
+18 initial members of the board of the Wyoming digital asset
+19 authority shall not be subject to senate confirmation under
+20 W.S. 40-31-103(b), as amended by this act, and shall not be
+21 required to complete the application process under W.S. 40-
+22 31-103(e), as created by this act. Of the initial members
+23 of the board, two (2) members shall serve for two (2) years
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 and two (2) members shall serve for one (1) year. The
+2 members who shall serve two (2) year terms and the members
+3 who shall serve one (1) year terms shall be determined by
+4 random selection at the first meeting of the board of the
+5 Wyoming digital asset authority. The initial members of the
+6 board of the Wyoming digital asset authority shall, by
+7 majority vote, select the remaining three (3) members of
+8 the seven (7) member board in accordance with W.S. 40-31-
+9 103(b) and (e), as amended and created by this act, not
+10 later than October 1, 2027. The remaining three (3) members
+11 selected under this subsection shall be selected through
+12 the application process under W.S. 40-31-103(e), as created
+13 by this act and shall be subject to senate confirmation as
+14 provided by W.S. 40-31-103(b), as amended by this act. The
+15 initial terms of the remaining three (3) board members
+16 selected by the initial members under this subsection shall
+17 be three (3) years. Thereafter, all members of the board
+18 shall serve terms as provided by W.S. 40-31-103(f), as
+19 created by this act.
+20
+21 Section 2. W.S. 40-31-111 is created to read:
+22
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 40-31-111. Custody of government-issued digital
+2 assets; limitations.
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 The Authority may act as a custodian of government-issued
+8 digital assets, establish trust and asset management
+9 accounts, and retain legal custody and fiduciary
+10 responsibility even when digital assets are held by a
+11 financial institution qualified as a custodian. The Select
+12 Committee may wish to consider whether to address how
+13 fiduciary standards apply and how liability is allocated if
+14 losses occur.
+15 ***********************************************************
+16 *******************
+17
+18 (a) The authority shall not act as a custodian of
+19 government-issued digital assets on behalf of a state
+20 agency, political subdivision or instrumentality of the
+21 state under W.S. 40-31-105(c)(ix) unless the authority and
+22 the state agency, political subdivision or instrumentality
+23 of the state enter into a written agreement. Any
+24 government-issued digital asset for which the authority
+25 serves as a custodian under W.S. 40-31-105(c)(ix) shall be
+26 held pursuant to a written custodial agreement with a
+27 financial institution recognized as a qualified custodian
+28 under W.S. 34-29-104 or federal law and who is providing
+29 custodial services.
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1
+2 (b) The financial institution shall hold the
+3 government-issued digital assets designated under
+4 subsection (a) of this section for safekeeping and control
+5 on behalf of the authority. Any custodial agreement entered
+6 into by the authority and a financial institution under
+7 subsection (a) of this section shall not divest the
+8 authority of legal custody of or fiduciary responsibility
+9 for any digital asset held on behalf of a state agency,
+10 political subdivision or instrumentality of the state.
+11
+12 (c) Digital assets held under this section shall:
+13
+14 (i) Be held solely for the benefit of the
+15 applicable state agency, political subdivision or
+16 instrumentality of the state in a fiduciary or custodial
+17 capacity;
+18
+19 (ii) Remain the sole legal property of the state
+20 agency, political subdivision or instrumentality of the
+21 state;
+22
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 (iii) Be segregated from the assets of the
+2 authority, assets of the financial institution and the
+3 assets of any other customer of the financial institution.
+4
+5 (d) No financial institution holding digital assets
+6 under this section shall use, pledge, lend, stake,
+7 rehypothecate or otherwise encumber any digital asset
+8 except as expressly authorized by the authority in writing.
+9
+10 Section 3. W.S. 7-19-106(a)(xli), 7-19-201(a)(xxxv),
+11 40-31-102(a)(intro), (ii) through (iv), (viii) and by
+12 creating new paragraphs (xi) through (xvi), 40-31-103(a),
+13 (b)(intro), (c), (d)(intro) and by creating new subsections
+14 (e) through (h), 40-31-105(a), (b), (c)(intro), (i), (iii),
+15 (vi), (v), (vii) and by creating new paragraphs (viii)
+16 through (xvii), (d) and (e), 40-31-106(a), (c)(i) and
+17 (iii), (d) and (e) and 40-31-107 through 40-31-110 are
+18 amended to read:
+19
+20 7-19-106. Access to, and dissemination of,
+21 information.
+22
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 (a) Criminal history record information shall be
+2 disseminated by criminal justice agencies in this state,
+3 whether directly or through any intermediary, only to:
+4
+5 (xli) The Wyoming stable token commission
+6 digital asset authority for purposes of W.S. 40-31-
+7 103(b)(iv) 40-31-103(g)(ii) and 40-31-105(c)(vii);
+8
+9 7-19-201. State or national criminal history record
+10 information.
+11
+12 (a) The following persons shall be required to submit
+13 to fingerprinting in order to obtain state and national
+14 criminal history record information:
+15
+16 (xxxv) Persons applying to be a subject matter
+17 expert of selected to the board of the Wyoming stable token
+18 commission digital asset authority or the director of the
+19 Wyoming stable token commission digital asset authority as
+20 required by W.S. 40-31-103(b)(iv) 40-31-103(g)(ii) or 40-
+21 31-105(c)(vii);
+22
+23 CHAPTER 31
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 WYOMING DIGITAL ASSET AUTHORITY
+2
+3 40-31-102. Definitions.
+4
+5 (a) As used in this act chapter:
+6
+7 (ii) "Board" means the board of the Wyoming
+8 stable token commission digital asset authority;
+9
+10 (iii) "Director" means the director of the
+11 Wyoming stable token commission digital asset authority;
+12
+13 (iv) "Financial institution" means any entity
+14 approved by the commission authority to act as a manager or
+15 otherwise to manage, operate and maintain government-issued
+16 digital assets, Wyoming stable tokens or any entity
+17 recognized as a qualified custodian of digital assets under
+18 W.S. 34-29-104 or federal law that enters into a custodial
+19 agreement with the authority under W.S. 40-31-111 and
+20 provides custodial services;
+21
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 (viii) "Wyoming stable token" means the
+2 redeemable virtual currency issued and designated by the
+3 commission authority pursuant to this act chapter;
+4
+5 (xi) "Authority" means the Wyoming digital asset
+6 authority;
+7
+8 (xii) "Blockchain" means as defined in W.S. 34-
+9 29-106(g)(i);
+10
+11 (xiii) "Custodial services" means as defined in
+12 W.S. 34-29-104(r)(iii);
+13
+14 (xiv) "Digital asset" means as defined in W.S.
+15 34-29-101(a)(i);
+16
+17 (xv) "Distributed ledger technology" means as
+18 defined in W.S. 17-32-102(a)(v);
+19
+20 (xvi) "Distributed ledger protocol" means as
+21 defined in W.S. 17-32-102(a)(xiv).
+22
+23 40-31-103. Wyoming digital asset authority.
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1
+2 (a) There is created the Wyoming stable token
+3 commission digital asset authority, which is a body politic
+4 and corporate operating as an instrumentality of the state
+5 of Wyoming, with authority to adopt an official seal and to
+6 sue and be sued. The commission may enter into agreements
+7 with other states for the purposes of consulting,
+8 coordinating and facilitating the use of Wyoming stable
+9 tokens issued by the commission under this act.
+10
+11 (b) The commission authority shall be governed by a
+12 board. composed of: The board shall consist of seven (7)
+13 voting members. Members of the board shall be selected by
+14 the board in accordance with subsection (e) of this section
+15 and with the advice and consent of the senate as provided
+16 by W.S. 28-12-101 through 28-12-103. For purposes of
+17 applying the procedures under W.S. 28-12-101 through 28-12-
+18 103, the board shall exercise the powers and perform the
+19 duties of the governor under those provisions. Any vacancy
+20 on the board shall be filled by the board in accordance
+21 with subsection (e) of this section and W.S. 28-12-101. The
+22 board may, by a majority vote of all the members of the
+23 board, remove any member of the board for any reason.
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1
+2 ***********************************************************
+3 *******************
+4 STAFF COMMENT
+5 The Select Committee may wish to consider the following:
+6 • This bill draft provides that members of the board are
+7 selected by the board, vacancies are filled by the
+8 board, and members may be removed by a majority vote
+9 of the board. The Select Committee may wish to
+10 consider whether this governance structure provides
+11 appropriate independence and accountability or whether
+12 some appointment authority should be vested in an
+13 elected official or other entity outside of the board.
+14 • Subsection (b) authorizes the board to remove any
+15 member of the board by majority vote for any reason.
+16 The Select Committee may wish to consider whether
+17 board members should be removable only for cause and
+18 whether minimum procedural protections should be
+19 provided before a member is removed.
+20 ***********************************************************
+21 *******************
+22
+23 (c) Members of the board appointed pursuant to
+24 paragraph (b)(iv) of this section who are not state
+25 employees or elected government officials shall receive the
+26 same per diem, expenses and travel allowance as members of
+27 the legislature under W.S. 28-5-101 while in attendance at
+28 meetings of the board and while performing their duties as
+29 members of the board. Members of the board who are state
+30 employees or elected government officials shall be
+31 considered to be acting within the scope of regular
+32 employment when conducting the official business of the
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 board and shall receive their regular pay without
+2 additional compensation.
+3
+4 (d) The commission authority is subject to the
+5 requirements of:
+6
+7 (e) The board shall establish and maintain a process
+8 for receiving and reviewing applications for membership on
+9 the board. Members of the board shall be selected on the
+10 basis of demonstrated expertise relevant to the powers and
+11 duties of the authority. In selecting members of the board,
+12 the board shall determine the areas of expertise needed to
+13 fulfill the authority's responsibilities, taking into
+14 account the current and anticipated needs of the authority
+15 and the collective expertise of the members serving on the
+16 board at the time of selection.
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21 The Select Committee may wish to consider whether to
+22 prohibit or allow elected officials to be members of the
+23 board. As currently drafted, an elected official could be
+24 selected as a member of the board.
+25 ***********************************************************
+26 *******************
+27
+15 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 (f) Except as otherwise provided by law for the
+2 initial members of the board, each member of the board
+3 shall serve a term of three (3) years. No member of the
+4 board shall serve more than two (2) three (3) year terms.
+5
+6 (g) Each member of the board shall be:
+7
+8 (i) Free from conflict of interest that would
+9 impair the board member's independent judgment in
+10 performing the duties of the board. A member shall disclose
+11 any actual or potential conflict of interest to the board.
+12 The board shall, by majority vote of the members who are
+13 not the subject of the disclosure, determine whether a
+14 conflict of interest exists and whether the member shall be
+15 recused from participating in any matter involving the
+16 conflict. If the board determines that the conflict of
+17 interest cannot be cured by recusal, the board may remove
+18 the member from the board;
+19
+20 ***********************************************************
+21 *******************
+22 STAFF COMMENT
+23 Paragraph (i) authorizes the board to determine whether a
+24 conflict of interest exists, whether recusal is sufficient
+25 to address the conflict, and whether a conflict warrants
+26 removal from the board. The Select Committee may wish to
+16 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 consider whether additional standards or procedures should
+2 be provided to guide conflict-of-interest determinations
+3 and removal decisions.
+4 ***********************************************************
+5 *******************
+6
+7 (ii) Required to submit to fingerprinting for
+8 submission to the federal bureau of investigation and any
+9 governmental agency or entity authorized to receive
+10 fingerprints to obtain state and national criminal history
+11 record information and for an international criminal
+12 history background check, unless the member of the board is
+13 a state employee or elected government official at the time
+14 of the selection to the board.
+15
+16 (h) The board shall annually elect a chairman from
+17 among the members of the board. The board shall promulgate
+18 rules, consistent with the requirements of this chapter, to
+19 prescribe the frequency of meetings of the board, establish
+20 quorum and voting requirements and provide any other
+21 requirements for the governance of the board as the board
+22 deems necessary.
+23
+24 40-31-105. Powers and duties of the authority.
+25
+17 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 This bill draft grants the Authority a broad range of
+5 powers, including issuance, management, and custodial
+6 authority of government-issued digital assets, payment
+7 infrastructure development, contracting, intergovernmental
+8 coordination, and employment. The Select Committee may wish
+9 to consider whether the broad powers granted here are
+10 necessary to accomplish the intended purpose of the
+11 Authority and whether additional statutory limitations,
+12 standards, or oversight mechanisms are necessary.
+13
+14 In addition, the bill draft grants the Authority powers
+15 that may interact with the statutory or constitutional
+16 responsibilities of other state agencies and elected
+17 officials, including the State Treasurer, State Auditor,
+18 Secretary of State, the Governor, and the Attorney General.
+19 The Select Committee may wish to consider whether
+20 additional statutory clarity or coordination provisions are
+21 necessary to avoid overlap, preserve existing authorities,
+22 and ensure accountability.
+23 ***********************************************************
+24 *******************
+25
+26 (a) This act chapter shall be administered by the
+27 commission in accordance with this act authority.
+28
+29 (b) The commission authority shall adopt rules and
+30 regulations as necessary to administer this act chapter and
+31 to ensure compliance with all applicable state and federal
+32 law.
+33
+34 ***********************************************************
+35 *******************
+36 STAFF COMMENT
+18 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 The Select Committee may wish to consider whether further
+2 direction is necessary for the rulemaking authority given
+3 the breadth of the underlying duties and powers.
+4 ***********************************************************
+5 *******************
+6
+7 (c) The commission authority may:
+8
+9 (i) To the extent permitted by law, issue,
+10 maintain and manage government-issued digital assets,
+11 including Wyoming stable tokens as provided in this act
+12 chapter, and provide for matters related to the issuance of
+13 Wyoming stable tokens government-issued digital assets,
+14 including the types of Wyoming stable tokens government-
+15 issued digital assets to be issued, the supply
+16 characteristics for each type, the means used to issue,
+17 maintain and manage the Wyoming stable tokens government-
+18 issued digital assets and the manner of and requirements
+19 for redemption of government-issued digital assets. The
+20 authority shall deposit all funds received for the issuance
+21 of government-issued digital assets into one (1) or more
+22 separate trust accounts established under paragraph (x) of
+23 this subsection, except the funds received from the
+24 issuance of Wyoming stable tokens shall be deposited into
+19 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 the Wyoming stable token trust account in accordance with
+2 W.S. 40-31-106;
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 This paragraph authorizes the issuance of government-issued
+8 digital assets without specifying the purpose or additional
+9 requirements for those digital assets. The Select Committee
+10 may wish to clarify the scope and limits of any digital
+11 asset issued by the Authority.
+12 ***********************************************************
+13 *******************
+14
+15 (iii) Make and enter into any contracts,
+16 agreements or arrangements and retain, employ and contract
+17 for the services of financial institutions, financial
+18 service providers and research, technical and other
+19 services as necessary to conduct the authority's affairs
+20 and implement this act chapter;
+21
+22 (vi) Utilize the services of state agencies upon
+23 mutually agreeable terms and conditions, including the
+24 state treasurer's office in investing and managing trust
+25 accounts, including the Wyoming stable token trust account;
+26
+27 (v) Seek rulings and other guidance from the
+28 United States department of the treasury, the United States
+20 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 internal revenue service, the United States securities and
+2 exchange commission and any other relevant federal agency
+3 relating to this act chapter;
+4
+5 (vii) Employ a director and employees as it
+6 deems necessary for the performance of its duties. The
+7 commission authority shall prescribe the powers and duties
+8 and fix the compensation of the director and employees. The
+9 director shall be required to furnish fingerprints for
+10 submission to the federal bureau of investigation or any
+11 governmental agency or entity authorized to receive
+12 fingerprints for a state, national and international
+13 criminal history background check;.
+14
+15 (viii) Establish and maintain comprehensive
+16 management procedures governing the issuance, management,
+17 custody and disposition of government-issued digital
+18 assets;
+19
+20 ***********************************************************
+21 *******************
+22 STAFF COMMENT
+23 The Select Committee may wish to consider whether this
+24 paragraph, together with paragraph (i) of this subsection,
+25 raises a potential conflict of interest by allowing the
+21 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 Authority to both regulate government-issued digital assets
+2 and issue and profit from them.
+3 ***********************************************************
+4 *******************
+5
+6 (ix) Serve as a custodian of government-issued
+7 digital assets pursuant to a written custodial agreement
+8 and in accordance with W.S. 40-31-111 on behalf of a state
+9 agency, political subdivision or instrumentality of the
+10 state solely for administrative safekeeping, segregation
+11 and technical management of those digital assets;
+12
+13 (x) In consultation with the state auditor and
+14 the state treasurer, establish, maintain and administer
+15 digital asset accounts, including trust accounts,
+16 administrative accounts and asset management accounts. The
+17 Wyoming stable token accounts shall be established,
+18 maintained, and administered in accordance with W.S. 40-31-
+19 106;
+20
+21 (xi) Develop, implement and maintain
+22 cybersecurity policies and technical safeguards designed to
+23 protect digital assets, systems and data under the
+24 authority's control;
+25
+22 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 (xii) Coordinate, collaborate and enter into
+2 agreements with federal and state entities to promote the
+3 consistent, secure and interoperable use of digital
+4 identities and digital identifiers within this state;
+5
+6 ***********************************************************
+7 *******************
+8 STAFF COMMENT
+9 The Select Committee may wish to consider whether to define
+10 the terms "digital identities" and "digital identifiers."
+11 ***********************************************************
+12 *******************
+13
+14 (xiii) Receive by gift, grant, donation or
+15 otherwise, any sum of money, aid or assistance from the
+16 United States, any political subdivision or any other
+17 public or private person as permitted by law;
+18
+19 (xiv) Enter into agreements with other states
+20 solely for the purposes of consulting, coordinating and
+21 facilitating the use and management of digital assets
+22 issued by the authority under this chapter. No agreement
+23 entered into under this paragraph shall be construed to
+24 infringe upon, limit or supersede the governor's authority
+25 to enter into or approve interstate agreements on behalf of
+23 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 the state or any agreement that binds the state as a
+2 sovereign;
+3
+4 (xv) Acquire by lease or by purchase personal
+5 property, including computers, mechanical, electronic and
+6 online equipment and terminals and intangible property,
+7 including computer programs, systems and software;
+8
+9 (xvi) In coordination with the state treasurer,
+10 design, develop and implement payment technologies and
+11 infrastructure necessary to facilitate the secure use of
+12 digital assets for transactions within the state.
+13
+14 ***********************************************************
+15 *******************
+16 STAFF COMMENT
+17 The Select Committee may wish to consider whether the
+18 Authority's power to design and implement payment
+19 technologies and infrastructure should be coordinated with
+20 or limited by existing state payment systems and fiscal
+21 oversight structures.
+22 ***********************************************************
+23 *******************
+24
+25 (d) The commission authority shall:
+26
+27 (i) Notwithstanding W.S. 9-4-716, maintain,
+28 invest and reinvest the funds received for issuing Wyoming
+24 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 stable tokens government-issued digital assets and any
+2 earnings from those investments in accordance with
+3 investment policies established by rule and regulation of
+4 the commission authority in consultation with the treasurer
+5 and according to this act chapter;
+6
+7 (ii) Oversee the review and audit of the
+8 operations and transactions implemented pursuant to this
+9 act chapter to include the commissioning of independent
+10 audits as necessary. Costs incurred to perform independent
+11 audits and reviews of the implementation of this act
+12 chapter shall be deemed operational costs;.
+13
+14 (iii) Operate in a technology neutral manner,
+15 without preference for or discrimination against any
+16 particular blockchain, distributed ledger technology or
+17 distributed ledger protocol;
+18
+19 (iv) Maintain a multi-chain operational
+20 capability to enable the issuance and management of digital
+21 assets across multiple blockchain networks and
+22 interoperable systems;
+23
+25 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 (v) Serve as the central coordinating entity for
+2 the administrative coordination of state blockchain and
+3 digital asset activities within the state, including
+4 information sharing, interagency collaboration and
+5 implementation support;
+6
+7 (vi) Designate any digital asset as a Wyoming
+8 stable token if the digital asset is redeemable virtual
+9 currency issued by the authority and is subject to the
+10 requirements of this chapter governing the issuance,
+11 maintenance, management and redemption of Wyoming stable
+12 tokens.
+13
+14 (e) Before publicly issuing any fully reserved
+15 Wyoming stable tokens Not later than September 1, 2027 and
+16 each September 1 thereafter, the director shall provide a
+17 comprehensive report to the select committee on blockchain,
+18 financial technology and digital innovation technology and
+19 the joint minerals, business and economic development
+20 interim committee on all actions taken under this act
+21 chapter.
+22
+26 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 Subsection (e) is amended to require a broad annual report
+5 to the Select Committee on all actions taken under this
+6 chapter and removes the requirement to report before
+7 publicly issuing any fully reserved Wyoming stable tokens.
+8 The Select Committee may wish to consider whether to
+9 specify minimum reporting requirements.
+10 ***********************************************************
+11 *******************
+12
+13 40-31-106. Wyoming stable token accounts.
+14
+15 (a) The Wyoming stable token trust account is
+16 created. The commission authority shall deposit all funds
+17 received for the issuance of Wyoming stable tokens into the
+18 account. Funds within the account received from the sale of
+19 Wyoming stable tokens shall be held in trust to support the
+20 redemption of Wyoming stable tokens, and shall not be
+21 expended for any other purpose but shall be expended to
+22 redeem Wyoming stable tokens. The commission authority
+23 shall invest funds within the account exclusively in cash,
+24 United States treasury securities with a maturity of three
+25 hundred sixty-five (365) days or less, United States
+26 treasury security repurchase agreements with a term of
+27 thirty (30) days or less or in compliance with 17 C.F.R.
+28 part 270.2a-7. By creation of this trust, the state does
+27 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 not create any fiduciary duty to token holders. Investment
+2 earnings generated by the funds in the account may be
+3 deposited in the Wyoming stable token administration
+4 account as provided in subsection (b) of this section.
+5
+6 (c) The Wyoming stable token administration account
+7 is created. Funds received into the account from any source
+8 shall be retained, expended or transferred and are
+9 continuously appropriated for the following:
+10
+11 (i) To pay for the operational costs of this act
+12 chapter until all operational costs of this act chapter are
+13 fully paid;
+14
+15 (iii) From any funds remaining after the
+16 expenditures and transfers required by paragraphs (i) and
+17 (ii) of this subsection, funds in the administration
+18 account shall be retained in the administration account for
+19 savings in an amount consistent with rules set by the
+20 commission authority to provide for future expenditures
+21 under paragraph (i) of this subsection;
+22
+28 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 (d) The Wyoming stable token liquidity account is
+2 created. The commission authority shall maintain in the
+3 liquidity account an amount equal to two percent (2%) of
+4 the notional value of all outstanding issued Wyoming stable
+5 tokens as a reserve amount. Funds in the liquidity account
+6 are continuously appropriated to the commission authority
+7 for the purpose of maintaining a reserve amount as required
+8 by this subsection and for transferring funds to the
+9 Wyoming stable token trust account to mitigate losses
+10 incurred in the liquidation of assets held in the trust
+11 account and to support the redemption of Wyoming stable
+12 tokens as provided by this act chapter. Nothing in this
+13 subsection shall be construed to prohibit the commission
+14 authority from transferring funds from the liquidity
+15 account to the Wyoming stable token trust account for
+16 redemption support. For purposes of this act chapter, funds
+17 in the Wyoming stable token liquidity account shall not be
+18 treated as part of the Wyoming stable token trust account.
+19
+20 (e) The commission authority may, subject to rules
+21 promulgated by the commission authority, accept federal
+22 grants and other contributions, grants, gifts, transfers,
+23 bequests and donations from any source for deposit into any
+29 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 account created in this section by the authority, provided
+2 that funds deposited into an account under this section
+3 chapter shall be subject to the requirements of that
+4 account.
+5
+6 40-31-107. Redemption.
+7
+8 One (1) Wyoming stable token shall be redeemable for one
+9 (1) United States dollar upon demand as set forth by rule
+10 of the commission authority. The value of the Wyoming
+11 stable token upon redemption shall be one (1) United States
+12 dollar for each one (1) Wyoming stable token, unless the
+13 interest rate of United States treasury bills at the time
+14 of redemption is negative or the total assets available in
+15 the Wyoming stable token trust account divided by the
+16 number of outstanding Wyoming stable tokens is less than
+17 one (1) dollar, in which case the value of the Wyoming
+18 stable token upon redemption shall be the liquidated value
+19 of the United States treasury bill redeemed to pay the
+20 demand for the Wyoming stable token as determined by rule
+21 of the commission authority. In no case shall the
+22 redemption result in the state paying a higher amount than
+23 the total assets in the Wyoming stable token trust account
+30 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 divided by the number of outstanding Wyoming stable tokens
+2 after all expenses have been paid as determined by the
+3 commission authority and auditor as provided by rules and
+4 regulations of the commission authority.
+5
+6 40-31-108. Notice of limitations.
+7
+8 Under rules adopted by the commission authority, every
+9 contract, application or other similar document that may be
+10 used in connection with the purchase of Wyoming stable
+11 tokens shall clearly state that the Wyoming stable token is
+12 not insured by this state and the principal deposited is
+13 not guaranteed by the state beyond the notional value of
+14 the Wyoming stable token trust account.
+15
+16 40-31-109. Limitations on liability.
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21 This section expands immunity from liability for the state,
+22 board members, and employees to activities involving
+23 government-issued digital assets generally rather than only
+24 for Wyoming stable tokens. The Select Committee may wish to
+25 consider whether the scope of immunity is appropriately
+26 tailored to the expanded powers of the Authority.
+27 ***********************************************************
+28 *******************
+31 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1
+2 (a) The state shall not be liable to any person for
+3 any amount beyond the notional value of the fund maintained
+4 in the Wyoming stable token trust account. Any Wyoming
+5 stable tokens issued under this act chapter are payable and
+6 collectable solely out of the Wyoming stable token trust
+7 account. Token holders shall not look to any general or
+8 other state fund for redemption of any Wyoming stable
+9 tokens. The Government-issued digital assets, including
+10 Wyoming stable tokens, shall not constitute any
+11 indebtedness or a debt within the meaning of any
+12 constitutional or statutory provision or limitation. The
+13 tokens Government-issued digital assets shall not be
+14 considered or held to be general obligations of the state
+15 but shall constitute special obligations of the state and
+16 the commission authority shall not pledge the state's full
+17 faith and credit for redemption of any Wyoming stable token
+18 government-issued digital asset.
+19
+20 (b) The state, the board and employees of the Wyoming
+21 stable token commission authority shall be entitled to
+22 immunity from liability, including defense, in connection
+23 with any contract or transaction involving or related to
+32 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 Wyoming stable tokens government-issued digital assets
+2 under this act chapter. The state shall be entitled to
+3 reasonable attorney fees and costs from any party who
+4 brings an unsuccessful action on the notional value of a
+5 Wyoming stable token.
+6
+7 40-31-110. Bidding requirements; contract procedures.
+8
+9 (a) The commission authority shall enter into
+10 contracts for procurements by competitive bidding. The
+11 requirement for competitive bidding shall not apply in the
+12 case of a single vendor having exclusive rights to offer a
+13 particular service or product.
+14
+15 (b) Procedures adopted by the board shall be designed
+16 to allow the selection of proposals that provide the
+17 greatest long term benefit to the state, the greatest
+18 integrity for the commission authority and the best service
+19 and products for the public.
+20
+21 (c) In any bidding process, the commission authority
+22 may administer its own bidding and procurement or may
+23 utilize the services of the department of administration
+33 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 and information or other state agency or subdivision
+2 thereof.
+3
+4 Section 4. W.S. 40-31-101, 40-31-102(a)(i) and (x) and
+5 40-31-103(b)(i) through (iv) are repealed.
+6
+7 ***********************************************************
+8 *******************
+9 STAFF COMMENT
+10 The repealed provisions are provided below for the Select
+11 Committee's reference:
+12
+13 40-31-101. Short title.
+14
+15 This act shall be known and may be cited as the "Wyoming
+16 Stable Token Act."
+17
+18 40-31-102. Definitions.
+19
+20 (a) As used in this act:
+21
+22 (i) "Commission" means the Wyoming stable token
+23 commission created by W.S. 40-31-103;
+24
+25 40-31-103. Wyoming stable token commission.
+26
+27 (b) The commission shall be governed by a board
+28 composed of:
+29
+30 (i) The governor or the governor's designee;
+31
+32 (ii) The auditor or the auditor's designee;
+33
+34 (iii) The treasurer or the treasurer's designee;
+35
+36 (iv) Not more than four (4) subject matter
+37 experts in virtual currency and financial technology
+38 appointed by a majority vote of the members of the board
+39 designated in paragraphs (i) through (iii) of this
+34 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0010
+Working Draft
+0.9
+1 subsection, and serving at the discretion of those members.
+2 Only subject matter experts who are free from conflict of
+3 interest in performing the duties of the board shall be
+4 appointed to, or serve on, the board. Each subject matter
+5 expert shall be required to furnish fingerprints for
+6 submission to the federal bureau of investigation or any
+7 governmental agency or entity authorized to receive
+8 fingerprints for a state, national and international
+9 criminal history background check.
+10 ***********************************************************
+11 *******************
+12
+13 Section 5. This act is effective July 1, 2027.
+14
+15 (END)
+35 [Bill Number]

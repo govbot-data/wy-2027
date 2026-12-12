@@ -1,0 +1,114 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0047
+SENATE FILE NO. SF0014
+Homicide by vehicle-amendments.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; amending the
+2 offense of aggravated homicide by vehicle to specify
+3 additional qualifying actions for that offense; making
+4 conforming amendments; and providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 6-2-106(a), (b)(i), (ii) and by
+9 creating new paragraphs (iii) and (iv) is amended to read:
+10
+11 6-2-106. Homicide by vehicle; aggravated homicide by
+12 vehicle; penalties.
+13
+14 (a) Except as provided in subsection (b) of this
+15 section, a person is guilty of homicide by vehicle and
+16 shall be fined not more than two thousand dollars
+1 SF0014
+
+2027 STATE OF WYOMING 27LSO-0047
+1 ($2,000.00) or imprisoned in the county jail for not more
+2 than one (1) year, or both, if he operates or drives a
+3 vehicle in a criminally negligent manner, and his conduct
+4 is the proximate cause of the death of another person.
+5 Evidence of a violation of any state law or ordinance
+6 applying to the operation or use of a vehicle or to the
+7 regulation of traffic, except for evidence of a violation
+8 of W.S. 10-6-103, 31-5-225, 31-5-233, 31-5-237, 31-7-134
+9 and 41-13-206, is admissible in any prosecution under this
+10 subsection.
+11
+12 (b) A person is guilty of aggravated homicide by
+13 vehicle and shall be punished by imprisonment in the
+14 penitentiary for not more than twenty (20) years, if:
+15
+16 (i) While operating or driving a vehicle in
+17 violation of W.S. 10-6-103, 31-5-225, 31-5-233, 31-5-237,
+18 31-7-134 or 41-13-206, he causes the death of another
+19 person and the violation is the proximate cause of the
+20 death; or
+21
+2 SF0014
+
+2027 STATE OF WYOMING 27LSO-0047
+1 (ii) He operates or drives a vehicle in a
+2 reckless manner, and his conduct is the proximate cause of
+3 the death of another person;. or
+4
+5 (iii) The person operates or drives a vehicle in
+6 a criminally negligent manner, the person's conduct is the
+7 proximate cause of the death of another person and:
+8
+9 (A) The person operating or driving the
+10 vehicle was previously convicted under subsection (a) or
+11 (b) of this section or, if within the previous ten (10)
+12 years, the person was convicted of a violation of W.S.
+13 10-6-103, 31-5-229, 31-5-233, 41-13-206 or a similar law in
+14 another jurisdiction; or
+15
+16 (B) The person killed was lawfully:
+17
+18 (I) Within a crosswalk as defined by
+19 W.S. 31-5-102(a)(viii);
+20
+21 (II) On a sidewalk or shoulder of a
+22 roadway;
+23
+3 SF0014
+
+2027 STATE OF WYOMING 27LSO-0047
+1 (III) Present in an active school zone
+2 or construction zone; or
+3
+4 (IV) Exiting or crossing a roadway in
+5 connection with a stopped school bus displaying flashing
+6 red lights in accordance with W.S. 31-5-929.
+7
+8 (iv) The person operates or drives a vehicle in
+9 a criminally negligent manner, the person's conduct is the
+10 proximate cause of the death of another person and the
+11 person killed was stopped at or slowing for:
+12
+13 (A) A construction zone;
+14
+15 (B) A stopped school bus displaying
+16 flashing red lights in accordance with W.S. 31-5-929;
+17
+18 (C) An active accident scene with at least
+19 one (1) emergency vehicle present; or
+20
+21 (D) A school zone.
+22
+4 SF0014
+
+2027 STATE OF WYOMING 27LSO-0047
+1 Section 2. This act is effective July 1, 2027.
+2
+3 (END)
+5 SF0014

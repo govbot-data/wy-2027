@@ -1,0 +1,84 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0212
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Property tax relief-motor vehicles.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to motor vehicles; revising the formula to
+2 compute county vehicle registration fees by using property
+3 tax assessment rates; and providing for an effective date.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 31-3-101(a)(i) is amended to read:
+8
+9 31-3-101. Registration fees; exemptions.
+10
+11 (a) Except as otherwise provided, the following fees
+12 shall accompany each application for the registration of a
+13 vehicle:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0212
+Working Draft
+0.4
+1
+2 (i) A county registration fee computed as
+3 follows, or five dollars ($5.00), whichever is greater. The
+4 county registration fee shall be calculated by multiplying
+5 the number of mills applicable in the immediately preceding
+6 tax year at the address where the vehicle is registered by
+7 the assessed value of the vehicle as determined under this
+8 paragraph. The assessed value of the vehicle shall be nine
+9 and one-half percent (9.5%) of the applicable percentage of
+10 the factory price of the vehicle plus special equipment
+11 value, determined as follows:
+12
+13 (A) 3% of 60% of the factory price plus
+14 special equipment value Sixty percent (60%) for a vehicle
+15 in its first year of service;
+16
+17 (B) 3% of 50% of the factory price plus
+18 special equipment value Fifty percent (50%) for a vehicle
+19 in its second year of service;
+20
+21 (C) 3% of 40% of the factory price plus
+22 special equipment value Forty percent (40%) for a vehicle
+23 in its third year of service;
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0212
+Working Draft
+0.4
+1
+2 (D) 3% of 30% of the factory price plus
+3 special equipment value Thirty percent (30%) for a vehicle
+4 in its fourth year of service;
+5
+6 (E) 3% of 20% of the factory price plus
+7 special equipment value Twenty percent (20%) for a vehicle
+8 in its fifth year of service;
+9
+10 (F) 3% of 15% of the factory price plus
+11 special equipment value Fifteen percent (15%) for a vehicle
+12 in its sixth year of service and thereafter.
+13
+14 Section 2. This act is effective January 1, 2028.
+15
+16 (END)
+3 [Bill Number]

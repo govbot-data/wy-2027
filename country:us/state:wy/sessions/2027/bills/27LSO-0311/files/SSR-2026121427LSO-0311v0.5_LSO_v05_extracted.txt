@@ -1,0 +1,254 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0311
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+School food service reimbursement program.
+Sponsored by: Select Committee on School Finance
+Recalibration
+A BILL
+for
+1 AN ACT relating to school food service programs; creating a
+2 school food service reimbursement program administered by
+3 the department of family services; specifying qualifying
+4 expenditures; requiring applications; requiring rulemaking;
+5 providing an appropriation; and providing for effective
+6 dates.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 35-34-101 through 35-34-105 are
+11 created to read:
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0311
+Working Draft
+0.5
+1 CHAPTER 34
+2 SCHOOL FOOD SERVICE
+3
+4 ARTICLE 1
+5 SCHOOL FOOD SERVICE REIMBURSEMENT PROGRAM
+6
+7 35-34-101. School food service reimbursement program;
+8 administration; rulemaking authority.
+9
+10 (a) The school food service reimbursement program is
+11 created. The department of family services shall administer
+12 the program in accordance with this chapter and promulgate
+13 rules as necessary. As used in this chapter, "department"
+14 means the department of family services as created by W.S.
+15 9-2-2101(a).
+16
+17 (b) The department may coordinate with the department
+18 of education to obtain school district financial
+19 information reasonably necessary to verify expenditures
+20 reported under this chapter. To the extent practicable, the
+21 department shall use existing school district reporting
+22 systems for reporting of expenditures.
+23
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0311
+Working Draft
+0.5
+1 (c) Nothing in this chapter shall alter the
+2 administration or disbursement by the Wyoming department of
+3 education of federal funds under any federal child
+4 nutrition program.
+5
+6 35-34-102. Reimbursement amount; qualifying
+7 expenditures; proportional reduction.
+8
+9 (a) Subject to legislative appropriation, the
+10 department shall reimburse each school district an amount
+11 not to exceed one-third (1/3) of the district's qualifying
+12 school food service expenditures approved under W.S. 35-34-
+13 104 for the immediately preceding school year. Qualifying
+14 school food service expenditures paid or reimbursed with
+15 federal funds shall be included in calculating the amount
+16 under this subsection. If the amount necessary to provide
+17 reimbursements under this section exceeds the amount
+18 appropriated by the legislature, the department shall
+19 proportionately reduce each school district's reimbursement
+20 as calculated under this subsection.
+21
+22 (b) Qualifying school food service expenditures shall
+23 include expenditures incurred and paid by a school district
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0311
+Working Draft
+0.5
+1 for the operation of school food service programs for
+2 students enrolled in the school district. Qualifying school
+3 food service expenditures shall not include:
+4
+5 (i) Capital construction or major building
+6 improvements;
+7
+8 (ii) Expenditures for food or meals provided to
+9 persons other than students, except expenditures necessary
+10 for the operation of the school district's school food
+11 service program.
+12
+13 35-34-103. Applications; reporting requirements.
+14
+15 (a) On or before August 15 of each year, each school
+16 district seeking reimbursement under this chapter shall
+17 submit an application to the department for qualifying
+18 school food service expenditures incurred and paid during
+19 the immediately preceding school year. The application
+20 shall include, at minimum, the following:
+21
+22 (i) The name of the school district and the
+23 school year for which reimbursement is requested;
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0311
+Working Draft
+0.5
+1
+2 (ii) The total qualifying school food service
+3 expenditures incurred and paid by the school district
+4 during the immediately preceding school year;
+5
+6 (iii) The amount of qualifying school food
+7 service expenditures reported under paragraph (ii) of this
+8 subsection that were paid or reimbursed with federal funds;
+9
+10 (iv) Documentation sufficient to substantiate the
+11 expenditures reported by the school district, as prescribed
+12 by rule of the department;
+13
+14 (v) A certification by the district
+15 superintendent or other authorized school district official
+16 that the information contained in the application is true
+17 and accurate.
+18
+19 (b) Expenditures reported under this section shall be
+20 documented and accounted for in accordance with the uniform
+21 accounting standards and procedures applicable to school
+22 districts.
+23
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0311
+Working Draft
+0.5
+1 35-34-104. Review; determination; payment;
+2 reconciliation.
+3
+4 (a) The department shall review each application
+5 submitted pursuant to W.S. 35-34-103 and determine the
+6 amount of qualifying school food service expenditures
+7 eligible for reimbursement.
+8
+9 (b) The department may audit expenditures reported by
+10 a school district and may correct information reported by a
+11 school district as necessary to accurately determine
+12 expenditures eligible for reimbursement.
+13
+14 (c) On or before November 1 of each year, the
+15 department shall determine a preliminary amount approved
+16 for reimbursement, notify each school district in writing
+17 of the preliminary amount and pay each school district one-
+18 half (1/2) of the preliminary amount. On or before May 1 of
+19 the following year, the department shall determine the
+20 final amount approved for reimbursement and pay each school
+21 district the balance due. If the department disapproves any
+22 expenditure submitted by a school district, the notice
+23 shall state the reason for the disapproval.
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0311
+Working Draft
+0.5
+1
+2 35-34-105. Use of reimbursements; relationship to
+3 school finance.
+4
+5 (a) Amounts received by a school district under this
+6 chapter shall be expended only for the operation of the
+7 school district's school food service program.
+8
+9 (b) Amounts received under this chapter shall be in
+10 addition to and shall not be considered in determining the
+11 school foundation program amount calculated pursuant to
+12 W.S. 21-13-309 and 21-13-309.1.
+13
+14 Section 2. There is appropriated nineteen million six
+15 hundred thousand dollars ($19,600,000.00) from the general
+16 fund to the department of family services for the period
+17 beginning July 1, 2027 and ending June 30, 2028. This
+18 appropriation shall be used to fund the school food service
+19 reimbursement program created by section 1 of this act.
+20 This appropriation shall not be transferred or expended for
+21 any other purpose and any unexpended, unobligated funds
+22 remaining from this appropriation shall revert as provided
+23 by law on June 30, 2028. It is the intent of the
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0311
+Working Draft
+0.5
+1 legislature that this appropriation be doubled and included
+2 in the standard budget for the department of family
+3 services for the immediately succeeding biennium.
+4
+5 Section 3.
+6
+7 (a) Not later than July 1, 2027, the department of
+8 family services shall promulgate rules necessary to
+9 implement this act, including rules to:
+10
+11 (i) Establish application requirements, forms,
+12 required content and submission procedures for the school
+13 food service reimbursement program;
+14
+15 (ii) Specify required supporting documentation;
+16
+17 (iii) Define qualifying school food service
+18 expenditures;
+19
+20 (iv) Establish standards for reviewing
+21 applications and approving or disapproving reported
+22 expenditures;
+23
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0311
+Working Draft
+0.5
+1
+2 (v) Establish procedures for audits, corrections,
+3 recovery of overpayments and reconciliation;
+4
+5 (vi) Provide for proportional reductions when
+6 appropriations are insufficient.
+7
+8 Section 4.
+9
+10 (a) Except as provided in subsection (b) of this
+11 section, this act is effective July 1, 2027.
+12
+13 (b) Sections 3 and 4 of this act are effective
+14 immediately upon completion of all acts necessary for a
+15 bill to become law as provided by Article 4, Section 8 of
+16 the Wyoming Constitution.
+17
+18 (END)
+9 [Bill Number]

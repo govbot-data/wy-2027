@@ -1,0 +1,159 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0098
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+SENATE FILE NO.
+Online sweepstakes prohibited.
+Sponsored by: SDraft Committee
+A BILL
+for
+1 AN ACT relating to gambling; amending the definition of
+2 professional gambling to include operating online
+3 sweepstakes games and knowingly providing services related
+4 to those games; creating definitions; specifying
+5 construction of provisions related to the promotional
+6 advertising of prizes; and providing for an effective date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9 ***********************************************************
+10 *******************
+11 STAFF COMMENT
+12
+13 • The bill draft is intended to address questions
+14 concerning whether existing gambling law covers online
+15 sweepstakes games, including whether those games
+16 involve risking property ("anything of value whether
+17 tangible or intangible, real or personal, public or
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0098
+Working Draft
+0.4
+1 private") for gain ("the direct realization of
+2 winnings"), whether simulated games are covered, and
+3 whether the law clearly reaches operators and related
+4 service providers.
+5 • This bill draft addresses online sweepstakes games
+6 under Wyoming's existing professional gambling law.
+7 • Under current law, professional gambling includes
+8 operating an illegal gambling business by "aiding or
+9 inducing another person to engage in gambling, with
+10 the intent to derive a profit."
+11 • The bill draft adds operating an online sweepstakes
+12 game, and knowingly providing services to operate,
+13 offer or promote those games, to the definition of
+14 professional gambling.
+15 • Amending the definition of professional gambling makes
+16 related existing terms applicable, including "gambling
+17 device," "gambling record" and "gambling proceeds,"
+18 which are subject to seizure and disposition under
+19 existing law.
+20 • Because professional gambling is already a felony
+21 under W.S. 6-7-102, the conduct added by the bill
+22 would be subject to that existing felony penalty,
+23 copied below.
+24
+25 6-7-102. Gambling; professional gambling; penalties.
+26
+27 (b) A person who engages in professional gambling
+28 commits a felony punishable by imprisonment for not more
+29 than three (3) years, a fine of not more than three
+30 thousand dollars ($3,000.00), or both.
+31
+32 ***********************************************************
+33 *******************
+34
+35 Section 1. W.S. 40-12-210 is created to read:
+36
+37 40-12-210. Construction of article.
+38
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0098
+Working Draft
+0.4
+1 Nothing in this article shall be construed to authorize the
+2 operation, offering or promotion of an online sweepstakes
+3 game as defined in W.S. 6-7-101(a)(xv).
+4
+5 Section 2. W.S. 6-7-101(a)(viii) and by creating new
+6 paragraphs (xv) and (xvi) is amended to read:
+7
+8 6-7-101. Definitions.
+9
+10 (a) As used in this article:
+11
+12 (viii) "Professional gambling" means:
+13
+14 (A) Aiding or inducing another to engage in
+15 gambling, with the intent to derive a profit therefrom; or
+16
+17 (B) Participating in gambling and having,
+18 other than by virtue of skill or luck, a lesser chance of
+19 losing or a greater chance of winning than one (1) or more
+20 of the other participants.; or
+21
+22 (C) Operating an online sweepstakes game for
+23 play by another person, or knowingly providing services for
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0098
+Working Draft
+0.4
+1 the purpose of operating, offering or promoting an online
+2 sweepstakes game for play by another person, including
+3 geolocation services, payment processing, server hosting,
+4 platform services, gaming content, data services, promotion
+5 or advertising. This subparagraph shall not apply to a
+6 person's participation in an online sweepstakes game solely
+7 as a player.
+8
+9 (xv) "Online sweepstakes game" means any game,
+10 contest or promotion that:
+11
+12 (A) Is offered for play or conducted over
+13 the internet by use of a computer, digital platform or
+14 mobile application on a mobile device;
+15
+16 (B) Involves, directly or indirectly, the
+17 risking of property or a representative of value to obtain
+18 property or a chance to obtain property;
+19
+20 (C) Enables a person to participate in
+21 gambling or wagering activity, or simulates gambling or
+22 wagering activity; and
+23
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0098
+Working Draft
+0.4
+1 (D) Is not a game, contest, promotion or
+2 activity that, if conducted in accordance with applicable
+3 law, is excluded from the definition of gambling under
+4 paragraph (iii) of this subsection or otherwise expressly
+5 authorized by the laws of this state or federal law.
+6
+7 (xvi) "Representative of value" means any unit
+8 used as part of a virtual currency, dual currency, multi-
+9 currency, free play, promotional play, sweepstakes entry or
+10 similar system that may be awarded, exchanged, redeemed or
+11 used, directly or indirectly, to obtain property or a
+12 chance to obtain property.
+13
+14 Section 3. This act is effective July 1, 2027.
+15
+16 (END)
+5 [Bill Number]
