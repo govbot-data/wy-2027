@@ -111,6 +111,8 @@
     "division_id": "ocd-division/country:us/state:wy"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T03:08:10Z"
+    "logs_latest_update": "2026-12-12T03:08:10Z",
+    "text_extraction_latest_update": "2026-12-12T03:09:54.178976Z",
+    "text_extraction_from_logs_update": "2026-12-12T03:08:10Z"
   }
 }

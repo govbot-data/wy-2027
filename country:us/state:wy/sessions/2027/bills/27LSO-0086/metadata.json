@@ -58,5 +58,8 @@
     "classification": "state",
     "division_id": "ocd-division/country:us/state:wy"
   },
-  "_processing": {}
+  "_processing": {
+    "text_extraction_latest_update": "2026-12-12T03:11:16.927316Z",
+    "text_extraction_from_logs_update": ""
+  }
 }
