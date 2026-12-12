@@ -1,0 +1,2194 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Physician assistant licensure compact.
+Sponsored by: Joint Labor, Health & Social Services Interim
+Committee
+A BILL
+for
+1 AN ACT relating to professions and occupations; entering
+2 into a compact with other states to allow physician
+3 assistants licensed in one (1) compact state to practice
+4 medicine in other compact states; approving and specifying
+5 terms of the compact; making conforming amendments; and
+6 providing for an effective date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 33-26-801 and 33-26-802 are created
+11 to read:
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4
+5 There is a staff comment at the end of this bill draft that
+6 pertains to some of the provisions of the compact. There
+7 are also several staff comments placed throughout the bill
+8 draft for the Committee's review.
+9
+10 ***********************************************************
+11 *******************
+12
+13 ARTICLE 8
+14 PHYSICIAN ASSISTANT LICENSURE COMPACT
+15
+16 33-26-801. Short title.
+17
+18 This act shall be known and may be cited as the "Physician
+19 Assistant Licensure Compact."
+20
+21 33-26-802. Compact provisions generally.
+22
+23 SECTION 1
+24 PURPOSE
+25
+26 In order to strengthen access to medical services, and in
+27 recognition of the advances in the delivery of medical
+28 services, the participating states of the physician
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 assistant licensure compact have allied in common purpose
+2 to develop a comprehensive process that complements the
+3 existing authority of state licensing boards to license and
+4 discipline PAs and seeks to enhance the portability of a
+5 license to practice as a PA while safeguarding the safety
+6 of patients. This compact allows medical services to be
+7 provided by PAs via the mutual recognition of the
+8 licensee's qualifying license by other compact
+9 participating states. This compact also adopts the
+10 prevailing standard for PA licensure and affirms that the
+11 practice and delivery of medical services by a PA occurs
+12 where the patient is located at the time of the patient
+13 encounter, and therefore requires the PA to be under the
+14 jurisdiction of the state licensing board where the patient
+15 is located. State licensing boards that participate in this
+16 compact retain the jurisdiction to impose adverse action
+17 against a compact privilege in that state issued to a PA
+18 through the procedures of this compact. The PA licensure
+19 compact will alleviate burdens for military families by
+20 allowing active duty military personnel and their spouses
+21 to obtain a compact privilege based on having an
+22 unrestricted license in good standing from a participating
+23 state.
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 SECTION 2
+3 DEFINITIONS
+4
+5 In this compact:
+6
+7 A. "Adverse action" means any administrative, civil,
+8 equitable or criminal action permitted by a state's laws
+9 which is imposed by a licensing board or other authority
+10 against a PA license or license application or compact
+11 privilege such as license denial, censure, revocation,
+12 suspension, probation, monitoring of the licensee or
+13 restriction on the licensee's practice;
+14
+15 B. "Compact privilege" means the authorization
+16 granted by a remote state to allow a licensee from another
+17 participating state to practice as a PA to provide medical
+18 services and other licensed activity to a patient located
+19 in the remote state under the remote state's laws and
+20 regulations;
+21
+22 C. "Conviction" means a finding by a court that a
+23 person is guilty of a felony or misdemeanor offense through
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 adjudication or entry of a plea of guilt or no contest to
+2 the charge by the offender;
+3
+4 D. "Criminal background check" means the submission
+5 of fingerprints or other biometric-based information for a
+6 license applicant for the purpose of obtaining that
+7 applicant's criminal history record information, as defined
+8 in 28 C.F.R. § 20.3(d), from the state's criminal history
+9 record repository as defined in 28 C.F.R. § 20.3(f);
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14
+15 It may be problematic that the compact cites to the C.F.R.s
+16 (see above) because they are amended often and the
+17 citations might not remain accurate in the future.
+18
+19 ***********************************************************
+20 *******************
+21
+22 E. "Data system" means the repository of information
+23 about licensees, including but not limited to, license
+24 status and adverse actions, which is created and
+25 administered under the terms of this compact;
+26
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 F. "Executive committee" means a group of directors
+2 and ex-officio persons elected or appointed pursuant to
+3 section 7.F.2. of this compact;
+4
+5 G. "Impaired practitioner" means a PA whose practice
+6 is adversely affected by health-related conditions that
+7 impact their ability to practice;
+8
+9 ***********************************************************
+10 *******************
+11 STAFF COMMENT
+12
+13 The term "impaired practitioner" does not appear elsewhere
+14 in the compact. LSO's typical practice would be to omit the
+15 definition. It is retained because its omission might be
+16 seen as a substantive change to the compact.
+17
+18 ***********************************************************
+19 *******************
+20
+21 H. "Investigative information" means information,
+22 records or documents received or generated by a licensing
+23 board pursuant to an investigation;
+24
+25 I. "Jurisprudence requirement" means the assessment
+26 of a person's knowledge of the laws and rules governing the
+27 practice of a PA in a state;
+28
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 J. "License" means current authorization by a state,
+2 other than authorization pursuant to a compact privilege,
+3 for a PA to provide medical services, which would be
+4 unlawful without current authorization;
+5
+6 K. "Licensee" means a person who holds a license from
+7 a state to provide medical services as a PA;
+8
+9 L. "Licensing board" means any state entity
+10 authorized to license and otherwise regulate PAs;
+11
+12 M. "Medical services" means health care services
+13 provided for the diagnosis, prevention, treatment, cure or
+14 relief of a health condition, injury or disease, as defined
+15 by a state's laws and regulations;
+16
+17 N. "Model compact" means the model for the PA
+18 licensure compact on file with the council of state
+19 governments or other entity as designated by the
+20 commission;
+21
+22 O. "Participating state" means a state that has
+23 enacted this compact;
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 P. "PA" means a person who is licensed as a physician
+3 assistant in a state. For purposes of this compact, any
+4 other title or status adopted by a state to replace the
+5 term "physician assistant" shall be deemed synonymous with
+6 "physician assistant" and shall confer the same rights and
+7 responsibilities to the licensee under the provisions of
+8 this compact at the time of its enactment;
+9
+10 Q. "PA licensure compact commission," "compact
+11 commission" or "commission" mean the national
+12 administrative body created pursuant to section 7.A. of
+13 this compact;
+14
+15 R. "Qualifying license" means an unrestricted license
+16 issued by a participating state to provide medical services
+17 as a PA;
+18
+19 ***********************************************************
+20 *******************
+21 STAFF COMMENT
+22
+23 For the Committee's information, the definition of
+24 "qualifying license" above may or may not include a license
+25 under investigation.
+26
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3
+4 S. "Remote state" means a participating state where a
+5 licensee who is not licensed as a PA is exercising or
+6 seeking to exercise the compact privilege;
+7
+8 T. "Rule" means a regulation promulgated by an entity
+9 that has the force and effect of law;
+10
+11 U. "Significant investigative information" means
+12 investigative information that a licensing board, after an
+13 inquiry or investigation that includes notification and an
+14 opportunity for the PA to respond if required by state law,
+15 has reason to believe is not groundless and, if proven
+16 true, would indicate more than a minor infraction;
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21
+22 The definition above seems incomplete. It likely can't be
+23 amended because that may be seen as a substantive change,
+24 but the last line should probably read "if proven true,
+25 would indicate more than a minor infraction of licensing
+26 requirements".
+27
+28 ***********************************************************
+29 *******************
+30
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 V. "State" means any state, commonwealth, district or
+2 territory of the United States.
+3
+4 SECTION 3
+5 STATE PARTICIPATION IN THIS COMPACT
+6
+7 A. To participate in this compact, a participating
+8 state shall:
+9
+10 1. License PAs;
+11
+12 2. Participate in the compact commission's data
+13 system;
+14
+15 3. Have a mechanism in place for receiving and
+16 investigating complaints against licensees and license
+17 applicants;
+18
+19 4. Notify the commission, in compliance with the
+20 terms of this compact and commission rules, of any adverse
+21 action against a licensee or license applicant and the
+22 existence of significant investigative information
+23 regarding a licensee or license applicant;
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 5. Fully implement a criminal background check
+3 requirement, within a time frame established by commission
+4 rule, by its licensing board receiving the results of a
+5 criminal background check and reporting to the commission
+6 whether the license applicant has been granted a license;
+7
+8 6. Comply with the rules of the compact
+9 commission;
+10
+11 7. Utilize passage of a recognized national exam
+12 such as the NCCPA PANCE as a requirement for PA licensure;
+13
+14 ***********************************************************
+15 *******************
+16 STAFF COMMENT
+17
+18 The term "NCCPA PANCE" above should probably be spelled out
+19 or defined, but given that this might be considered a
+20 substantial change to the compact, LSO has not made this
+21 change.
+22 ***********************************************************
+23 *******************
+24
+25 8. Grant the compact privilege to a holder of a
+26 qualifying license in a participating state.
+27
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 B. Nothing in this compact prohibits a participating
+2 state from charging a fee for granting the compact
+3 privilege.
+4
+5 SECTION 4
+6 COMPACT PRIVILEGE
+7
+8 A. To exercise the compact privilege, a licensee
+9 shall:
+10
+11 1. Have graduated from a PA program accredited
+12 by the accreditation review commission on education for the
+13 physician assistant, Inc. or other programs authorized by
+14 commission rule;
+15
+16 2. Hold current NCCPA certification;
+17
+18 3. Have no felony or misdemeanor convictions;
+19
+20 ***********************************************************
+21 *******************
+22 STAFF COMMENT
+23
+24 For the Committee's information, the Wyoming Board of
+25 Medicine does not necessarily prohibit a person from being
+26 licensed as a PA within the state if they have a
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 misdemeanor conviction. This compact would prohibit a
+2 person from practicing in the compact states if they have a
+3 misdemeanor conviction.
+4
+5 ***********************************************************
+6 *******************
+7
+8 4. Have never had a controlled substance
+9 license, permit or registration suspended or revoked by a
+10 state or by the United States drug enforcement
+11 administration;
+12
+13 5. Have a unique identifier as determined by
+14 commission rule;
+15
+16 6. Hold a qualifying license;
+17
+18 7. Have had no revocation of a license or
+19 limitation or restriction on any license currently held due
+20 to an adverse action;
+21
+22 8. If a licensee has had a limitation or
+23 restriction on a license or compact privilege due to an
+24 adverse action, two (2) years shall have elapsed from the
+25 date on which the license or compact privilege is no longer
+26 limited or restricted due to the adverse action;
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 9. If a compact privilege has been revoked or is
+3 limited or restricted in a participating state for conduct
+4 that would not be a basis for disciplinary action in a
+5 participating state in which the licensee is practicing or
+6 applying to practice under a compact privilege, that
+7 participating state shall have the discretion not to
+8 consider such action as an adverse action requiring the
+9 denial or removal of a compact privilege in that state;
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14
+15 The introduction language doesn't match with paragraphs 8.
+16 and 9. above.
+17
+18 ***********************************************************
+19 *******************
+20
+21 10. Notify the compact commission that the
+22 licensee is seeking the compact privilege in a remote
+23 state;
+24
+25 11. Meet any jurisprudence requirement of a
+26 remote state in which the licensee is seeking to practice
+27 under the compact privilege and pay any fees applicable to
+28 satisfying the jurisprudence requirement;
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 12. Report to the commission any adverse action
+3 taken by a non-participating state within thirty (30) days
+4 after the action is taken.
+5
+6 B. The compact privilege is valid until the
+7 expiration or revocation of the qualifying license unless
+8 terminated pursuant to an adverse action. The licensee
+9 shall also comply with all of the requirements of
+10 subsection A. of this section to maintain the compact
+11 privilege in a remote state. If the participating state
+12 takes adverse action against a qualifying license, the
+13 licensee shall lose the compact privilege in any remote
+14 state in which the licensee has a compact privilege until
+15 all of the following occur:
+16
+17 1. The license is no longer limited or
+18 restricted; and
+19
+20 2. Two (2) years have elapsed from the date on
+21 which the license is no longer limited or restricted due to
+22 the adverse action.
+23
+15 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 C. Once a restricted or limited license satisfies the
+2 requirements of paragraphs B.1. and 2. of this section, the
+3 licensee shall meet the requirements of subsection A. of
+4 this section to obtain a compact privilege in any remote
+5 state.
+6
+7 D. For each remote state in which a PA seeks
+8 authority to prescribe controlled substances, the PA shall
+9 satisfy all requirements imposed by such state in granting
+10 or renewing such authority.
+11
+12 SECTION 5
+13 DESIGNATION OF THE STATE FROM WHICH LICENSEE IS APPLYING
+14 FOR A COMPACT PRIVILEGE
+15
+16 A. Upon a licensee's application for a compact
+17 privilege, the licensee shall identify to the commission
+18 the participating state from which the licensee is
+19 applying, in accordance with applicable rules adopted by
+20 the commission, and subject to the following requirements:
+21
+22 1. When applying for a compact privilege, the
+23 licensee shall provide the commission with the address of
+16 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 the licensee's primary residence and thereafter shall
+2 immediately report to the commission any change in the
+3 address of the licensees primary residence;
+4
+5 2. When applying for a compact privilege, the
+6 licensee is required to consent to accept service of
+7 process by mail at the licensee's primary residence on file
+8 with the commission with respect to any action brought
+9 against the licensee by the commission or a participating
+10 state, including a subpoena, with respect to any action
+11 brought or investigation conducted by the commission or a
+12 participating state.
+13
+14 SECTION 6
+15 ADVERSE ACTIONS
+16
+17 A. A participating state in which a licensee is
+18 licensed shall have exclusive power to impose adverse
+19 action against the qualifying license issued by that
+20 participating state.
+21
+22 B. In addition to the other powers conferred by state
+23 law, a remote state shall have the authority, in accordance
+17 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 with existing state due process law, to do all of the
+2 following:
+3
+4 1. Take adverse action against a PA's compact
+5 privilege within that state to remove a licensee's compact
+6 privilege or take other action necessary under applicable
+7 law to protect the health and safety of its citizens;
+8
+9 2. Issue subpoenas for both hearings and
+10 investigations that require the attendance and testimony of
+11 witnesses as well as the production of evidence. Subpoenas
+12 issued by a licensing board in a participating state for
+13 the attendance and testimony of witnesses or the production
+14 of evidence from another participating state shall be
+15 enforced in the latter state by any court of competent
+16 jurisdiction, according to the practice and procedure of
+17 that court applicable to subpoenas issued in proceedings
+18 pending before it. The issuing authority shall pay any
+19 witness fees, travel expenses, mileage and other fees
+20 required by the service statutes of the state in which the
+21 witnesses or evidence are located;
+22
+18 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 3. Notwithstanding paragraph 2. of this
+2 subsection, subpoenas shall not be issued by a
+3 participating state to gather evidence of conduct in
+4 another state that is lawful in that other state for the
+5 purpose of taking adverse action against a licensee's
+6 compact privilege or application for a compact privilege in
+7 that participating state;
+8
+9 4. Nothing in this compact shall authorize a
+10 participating state to impose discipline against a PA's
+11 compact privilege or to deny an application for a compact
+12 privilege in that participating state for the person's
+13 otherwise lawful practice in another state.
+14
+15 ***********************************************************
+16 *******************
+17 STAFF COMMENT
+18
+19 The above paragraph would prohibit a compact state from
+20 imposing discipline on a compact privilege for breaking
+21 laws within that state that are not illegal elsewhere. For
+22 instance, an example of this would be marijuana laws across
+23 states.
+24
+25 ***********************************************************
+26 *******************
+27 C. For purposes of taking adverse action, the
+28 participating state which issued the qualifying license
+29 shall give the same priority and effect to reported conduct
+19 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 received from any other participating state as it would if
+2 the conduct had occurred within the participating state
+3 which issued the qualifying license. In so doing, that
+4 participating state shall apply its own state laws to
+5 determine appropriate action.
+6
+7 D. A participating state, if otherwise permitted by
+8 state law, may recover from the affected PA the costs of
+9 investigations and disposition of cases resulting from any
+10 adverse action taken against that PA.
+11
+12 E. A participating state may take adverse action
+13 based on the factual findings of a remote state, provided
+14 that the participating state follows its own procedures for
+15 taking the adverse action.
+16
+17 F. Joint investigations:
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21
+22 There are many instances throughout the compact where the
+23 introduction language in a subsection/paragraph is
+24 incorrect or doesn't match up with the corresponding
+25 language. For instance, intro language will simply state a
+26 few words rather than outlining what the following language
+27 is about. The language above is just one example of this.
+28 This probably shouldn't be amended because it may be seen
+20 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 as a substantial change to the compact, but it's something
+2 to be aware of.
+3
+4 ***********************************************************
+5 *******************
+6
+7 1. In addition to the authority granted to a
+8 participating state by its respective state PA laws and
+9 regulations or other applicable state law, any
+10 participating state may participate with other
+11 participating states in joint investigations of licensees;
+12
+13 2. Participating states shall share any
+14 investigative, litigation or compliance materials in
+15 furtherance of any joint or individual investigation
+16 initiated under this compact.
+17
+18 G. If an adverse action is taken against a PA's
+19 qualifying license, the PA's compact privilege in all
+20 remote states shall be deactivated until two (2) years have
+21 elapsed after all restrictions have been removed from the
+22 qualifying license. All disciplinary orders by the
+23 participating state which issued the qualifying license
+24 that impose adverse action against a PA's license shall
+25 include a statement that the PA's compact privilege is
+21 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 deactivated in all participating states during the pendency
+2 of the order.
+3
+4 H. If any participating state takes adverse action,
+5 it promptly shall notify the administrator of the data
+6 system.
+7
+8 SECTION 7
+9 ESTABLISHMENT OF THE PA LICENSURE COMPACT COMMISSION
+10
+11 A. The participating states hereby create and
+12 establish a joint government agency and national
+13 administrative body known as the PA licensure compact
+14 commission. The commission is an instrumentality of the
+15 compact states acting jointly and not an instrumentality of
+16 any one (1) state. The commission shall come into existence
+17 on or after the effective date of the compact as set forth
+18 in section 11.A. of this compact.
+19
+20 B. Membership, voting and meetings:
+21
+22 1. Each participating state shall have and be
+23 limited to one (1) delegate selected by that participating
+22 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 state's licensing board or, if the state has more than one
+2 (1) licensing board, selected collectively by the
+3 participating state's licensing boards;
+4
+5 2. The delegate shall be either:
+6
+7 a. A current PA, physician or public member
+8 of a licensing board or PA council or committee; or
+9
+10 b. An administrator of a licensing board.
+11
+12 3. Any delegate may be removed or suspended from
+13 office as provided by the laws of the state from which the
+14 delegate is appointed;
+15
+16 4. The participating state licensing board shall
+17 fill any vacancy occurring in the commission within sixty
+18 (60) days;
+19
+20 5. Each delegate shall be entitled to one (1)
+21 vote on all matters voted on by the commission and shall
+22 otherwise have an opportunity to participate in the
+23 business and affairs of the commission. A delegate shall
+23 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 vote in person or by such other means as provided in the
+2 bylaws. The bylaws may provide for delegates' participation
+3 in meetings by telecommunications, video conference or
+4 other means of communication;
+5
+6 6. The commission shall meet at least one (1)
+7 time during each calendar year. Additional meetings shall
+8 be held as set forth in this compact and the bylaws;
+9
+10 7. The commission shall establish by rule a term
+11 of office for delegates.
+12
+13 C. The commission shall have the following powers and
+14 duties:
+15
+16 1. Establish a code of ethics for the
+17 commission;
+18
+19 2. Establish the fiscal year of the commission;
+20
+21 3. Establish fees;
+22
+23 4. Establish bylaws;
+24 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 5. Maintain its financial records in accordance
+3 with the bylaws;
+4
+5 6. Meet and take such actions as are consistent
+6 with the provisions of this compact and the bylaws;
+7
+8 7. Promulgate rules to facilitate and coordinate
+9 implementation and administration of this compact. The
+10 rules shall have the force and effect of law and shall be
+11 binding in all participating states;
+12
+13 8. Bring and prosecute legal proceedings or
+14 actions in the name of the commission, provided that the
+15 standing of any state licensing board to sue or be sued
+16 under applicable law shall not be affected;
+17
+18 9. Purchase and maintain insurance and bonds;
+19
+20 10. Borrow, accept or contract for services of
+21 personnel, including, but not limited to, employees of a
+22 participating state;
+23
+25 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 11. Hire employees and engage contractors, elect
+2 or appoint officers, fix compensation, define duties, grant
+3 such persons appropriate authority to carry out the
+4 purposes of this compact and establish the commission's
+5 personnel policies and programs relating to conflicts of
+6 interest, qualifications of personnel and other related
+7 personnel matters;
+8
+9 12. Accept any and all appropriate donations and
+10 grants of money, equipment, supplies, materials and
+11 services, and receive, utilize and dispose of the same,
+12 provided that at all times the commission shall avoid any
+13 appearance of impropriety or conflict of interest;
+14
+15 13. Lease, purchase, accept appropriate gifts or
+16 donations of, or otherwise own, hold, improve or use any
+17 property, real, personal or mixed, provided that at all
+18 times the commission shall avoid any appearance of
+19 impropriety;
+20
+21 14. Sell, convey, mortgage, pledge, lease,
+22 exchange, abandon or otherwise dispose of any property
+23 real, personal or mixed;
+26 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 15. Establish a budget and make expenditures;
+3
+4 16. Borrow money;
+5
+6 17. Appoint committees, including standing
+7 committees composed of members, state regulators, state
+8 legislators or their representatives, and consumer
+9 representatives, and such other interested persons as may
+10 be designated in this compact and the bylaws;
+11
+12 18. Provide and receive information from, and
+13 cooperate with, law enforcement agencies;
+14
+15 19. Elect a chair, vice chair, secretary and
+16 treasurer and such other officers of the commission as
+17 provided in the commission's bylaws;
+18
+19 20. Reserve for itself, in addition to those
+20 reserved exclusively to the commission under the compact,
+21 powers that the executive committee may not exercise;
+22
+27 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 21. Approve or disapprove a state's
+2 participation in the compact based upon its determination
+3 as to whether the state's compact legislation departs in a
+4 material manner from the model compact language;
+5
+6 22. Prepare and provide to the participating
+7 states an annual report; and
+8
+9 23. Perform such other functions as may be
+10 necessary or appropriate to achieve the purposes of this
+11 compact consistent with the state regulation of PA
+12 licensure and practice.
+13
+14 D. Meetings of the commission:
+15
+16 1. All meetings of the commission that are not
+17 closed pursuant to this subsection shall be open to the
+18 public. Notice of public meetings shall be posted on the
+19 commission's website at least thirty (30) days prior to the
+20 public meeting;
+21
+22 2. Notwithstanding subsection D.1. of this
+23 section, the commission may convene a public meeting by
+28 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 providing at least twenty-four (24) hours' prior notice on
+2 the commission's website, and any other means as provided
+3 in the commission's rules, for any of the reasons it may
+4 dispense with notice of proposed rulemaking under section
+5 9.L. of this compact;
+6
+7 3. The commission may convene in a closed, non-
+8 public meeting or non-public part of a public meeting to
+9 receive legal advice or to discuss:
+10
+11 a. Non-compliance of a participating state
+12 with its obligations under this compact;
+13
+14 b. The employment, compensation, discipline
+15 or other matters, practices or procedures related to
+16 specific employees or other matters related to the
+17 commission's internal personnel practices and procedures;
+18
+19 c. Current, threatened or reasonably
+20 anticipated litigation;
+21
+22 d. Negotiation of contracts for the
+23 purchase, lease or sale of goods, services or real estate;
+29 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 e. Accusing any person of a crime or
+3 formally censuring any person;
+4
+5 f. Disclosure of trade secrets or
+6 commercial or financial information that is privileged or
+7 confidential;
+8
+9 g. Disclosure of information of a personal
+10 nature where disclosure would constitute a clearly
+11 unwarranted invasion of personal privacy;
+12
+13 h. Disclosure of investigative records
+14 compiled for law enforcement purposes;
+15
+16 i. Disclosure of information related to any
+17 investigative reports prepared by or on behalf of or for
+18 use of the commission or other committee charged with
+19 responsibility of investigation or determination of
+20 compliance issues pursuant to this compact;
+21
+22 j. Legal advice; or
+23
+30 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 k. Matters specifically exempted from
+2 disclosure by federal or participating states'
+3 statutes.
+4
+5 4. If a meeting, or portion of a meeting, is
+6 closed pursuant to this provision, the chair of the meeting
+7 or the chair's designee shall certify that the meeting or
+8 portion of the meeting may be closed and shall reference
+9 each relevant exempting provision;
+10
+11 5. The commission shall keep minutes that fully
+12 and clearly describe all matters discussed in a meeting and
+13 shall provide a full and accurate summary of actions taken,
+14 including a description of the views expressed. All
+15 documents considered in connection with an action shall be
+16 identified in such minutes. All minutes and documents of a
+17 closed meeting shall remain under seal, subject to release
+18 by a majority vote of the commission or order of a court of
+19 competent jurisdiction.
+20
+21 E. Financing of the commission:
+22
+31 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 1. The commission shall pay, or provide for the
+2 payment of, the reasonable expenses of its establishment,
+3 organization and ongoing activities;
+4
+5 2. The commission may accept any and all
+6 appropriate revenue sources, donations and grants of money,
+7 equipment, supplies, materials and services;
+8
+9 3. The commission may levy on and collect an
+10 annual assessment from each participating state and may
+11 impose compact privilege fees on licensees of participating
+12 states to whom a compact privilege is granted to cover the
+13 cost of the operations and activities of the commission and
+14 its staff, which shall be in a total amount sufficient to
+15 cover its annual budget as approved by the commission each
+16 year for which revenue is not provided by other sources.
+17 The aggregate annual assessment amount levied on
+18 participating states shall be allocated based upon a
+19 formula to be determined by commission rule:
+20
+21 a. A compact privilege expires when the
+22 licensee's qualifying license in the participating state
+32 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 from which the licensee applied for the compact privilege
+2 expires;
+3
+4 b. If the licensee terminates the
+5 qualifying license through which the licensee applied for
+6 the compact privilege before its scheduled expiration, and
+7 the licensee has a qualifying license in another
+8 participating state, the licensee shall inform the
+9 commission that it is changing to that participating state
+10 the participating state through which it applies for a
+11 compact privilege and pay to the commission any compact
+12 privilege fee required by commission rule.
+13
+14 ***********************************************************
+15 *******************
+16 STAFF COMMENT
+17
+18 Lines 4 through 6 above are badly worded and it is unclear
+19 what exactly the provision is meant to say. Due to a lack
+20 of context regarding the meaning of the above paragraph,
+21 LSO will not amend it.
+22
+23 Furthermore, the above language is very broad and may be
+24 difficult to implement.
+25 ***********************************************************
+26 *******************
+27
+28 4. The commission shall not incur obligations of
+29 any kind prior to securing the funds adequate to meet the
+33 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 same; nor shall the commission pledge the credit of any of
+2 the participating states, except by and with the authority
+3 of the participating state;
+4
+5 5. The commission shall keep accurate accounts
+6 of all receipts and disbursements. The receipts and
+7 disbursements of the commission shall be subject to the
+8 financial review and accounting procedures established
+9 under its bylaws. All receipts and disbursements of funds
+10 handled by the commission shall be subject to an annual
+11 financial review by a certified or licensed public
+12 accountant, and the report of the financial review shall be
+13 included in and become part of the annual report of the
+14 commission.
+15
+16 F. The executive committee:
+17
+18 1. The executive committee shall have the power
+19 to act on behalf of the commission according to the terms
+20 of this compact and commission rules;
+21
+22 2. The executive committee shall be composed of
+23 nine (9) members:
+34 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 a. Seven (7) voting members who are elected
+3 by the commission from the current membership of the
+4 commission;
+5
+6 b. One (1) ex-officio, nonvoting member
+7 from a recognized national PA professional association; and
+8
+9 c. One (1) ex-officio, nonvoting member
+10 from a recognized national PA certification organization.
+11
+12 3. The ex-officio members will be selected by
+13 their respective organizations;
+14
+15 4. The commission may remove any member of the
+16 executive committee as provided in its bylaws;
+17
+18 5. The executive committee shall meet at least
+19 annually;
+20
+21 6. The executive committee shall have the
+22 following duties and responsibilities:
+23
+35 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 a. Recommend to the commission changes to
+2 the commission's rules or bylaws, changes to this compact
+3 legislation, fees to be paid by compact participating
+4 states such as annual dues and any commission compact fee
+5 charged to licensees for the compact privilege;
+6
+7 b. Ensure compact administration services
+8 are appropriately provided, contractual or otherwise;
+9
+10 c. Prepare and recommend the budget;
+11
+12 ***********************************************************
+13 *******************
+14 STAFF COMMENT
+15
+16 It is unclear what the term "budget" above is referring to.
+17
+18 ***********************************************************
+19 *******************
+20
+21 d. Maintain financial records on behalf of
+22 the commission;
+23
+24 e. Monitor compact compliance of
+25 participating states and provide compliance reports to the
+26 commission;
+27
+36 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 f. Establish additional committees as
+2 necessary;
+3
+4 g. Exercise the powers and duties of the
+5 commission during the interim between commission meetings,
+6 except for issuing proposed rulemaking or adopting
+7 commission rules or bylaws, or exercising any other powers
+8 and duties exclusively reserved to the commission by the
+9 commission's rules; and
+10
+11 h. Perform other duties as provided in the
+12 commission's rules or bylaws.
+13
+14 7. All meetings of the executive committee at
+15 which it votes or plans to vote on matters in exercising
+16 the powers and duties of the commission shall be open to
+17 the public and public notice of such meetings shall be
+18 given as public meetings of the commission are given;
+19
+20 8. The executive committee may convene in a
+21 closed, non-public meeting for the same reasons that the
+22 commission may convene in a non-public meeting as set forth
+23 in section 7.D.3. of this compact and shall announce the
+37 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 closed meeting as the commission is required to under
+2 section 7.D.4. of this compact and keep minutes of the
+3 closed meeting as the commission is required to under
+4 section 7.D.5. of this compact.
+5
+6 G. Qualified immunity, defense and indemnification:
+7
+8 1. The members, officers, executive director,
+9 employees and representatives of the commission shall be
+10 immune from suit and liability, both personally and in
+11 their official capacity, for any claim for damage to or
+12 loss of property or personal injury or other civil
+13 liability caused by or arising out of any actual or alleged
+14 act, error or omission that occurred, or that the person
+15 against whom the claim is made had a reasonable basis for
+16 believing occurred within the scope of commission
+17 employment, duties or responsibilities; provided that
+18 nothing in this paragraph shall be construed to protect any
+19 such person from suit or liability for any damage, loss,
+20 injury or liability caused by the intentional or willful or
+21 wanton misconduct of that person. The procurement of
+22 insurance of any type by the commission shall not in any
+23 way compromise or limit the immunity granted hereunder;
+38 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 2. The commission shall defend any member,
+3 officer, executive director, employee and representative of
+4 the commission in any civil action seeking to impose
+5 liability arising out of any actual or alleged act, error
+6 or omission that occurred within the scope of commission
+7 employment, duties or responsibilities, or as determined by
+8 the commission that the person against whom the claim is
+9 made had a reasonable basis for believing occurred within
+10 the scope of commission employment, duties or
+11 responsibilities; provided that nothing herein shall be
+12 construed to prohibit that person from retaining their own
+13 counsel at their own expense; and provided further, that
+14 the actual or alleged act, error or omission did not result
+15 from that person's intentional or willful or wanton
+16 misconduct;
+17
+18 3. The commission shall indemnify and hold
+19 harmless any member, officer, executive director, employee
+20 and representative of the commission for the amount of any
+21 settlement or judgment obtained against that person arising
+22 out of any actual or alleged act, error or omission that
+23 occurred within the scope of commission employment, duties
+39 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 or responsibilities, or that such person had a reasonable
+2 basis for believing occurred within the scope of commission
+3 employment, duties or responsibilities, provided that the
+4 actual or alleged act, error or omission did not result
+5 from the intentional or willful or wanton misconduct of
+6 that person;
+7
+8 4. Venue is proper and judicial proceedings by
+9 or against the commission shall be brought solely and
+10 exclusively in a court of competent jurisdiction where the
+11 principal office of the commission is located. The
+12 commission may waive venue and jurisdictional defenses in
+13 any proceedings as authorized by commission rules;
+14
+15 5. Nothing herein shall be construed as a
+16 limitation on the liability of any licensee for
+17 professional malpractice or misconduct, which shall be
+18 governed solely by any other applicable state laws;
+19
+20 6. Nothing herein shall be construed to
+21 designate the venue or jurisdiction to bring actions for
+22 alleged acts of malpractice, professional misconduct,
+23 negligence or other such civil action pertaining to the
+40 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 practice of a PA. All such matters shall be determined
+2 exclusively by state law other than this compact;
+3
+4 7. Nothing in this compact shall be interpreted
+5 to waive or otherwise abrogate a participating state's
+6 state action immunity or state action affirmative defense
+7 with respect to antitrust claims under the Sherman Act,
+8 Clayton Act or any other state or federal antitrust or
+9 anticompetitive law or regulation;
+10
+11 8. Nothing in this compact shall be construed to
+12 be a waiver of sovereign immunity by the participating
+13 states or by the commission.
+14
+15 SECTION 8
+16 DATA SYSTEM
+17
+18 A. The commission shall provide for the development,
+19 maintenance, operation and utilization of a coordinated
+20 data and reporting system containing licensure, adverse
+21 action and the reporting of the existence of significant
+22 investigative information on all licensed PAs and
+23 applicants denied a license in participating states.
+41 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4
+5 Just as a point of clarification, it is unclear whether a
+6 sending state would be able to send "confidential"
+7 materials to a receiving state if that receiving state's
+8 confidentiality rules are less strict than the sending
+9 state's.
+10
+11 Furthermore, the data system described by this section
+12 would require the inclusion of information about ALL
+13 licensed PAs in a state, not just those practicing through
+14 a compact privilege. Then, in B. below, the compact seems
+15 to double back on itself and state that it only applies to
+16 PAs with compact privileges. The inconsistent language may
+17 be problematic when implementing the compact.
+18
+19 ***********************************************************
+20 *******************
+21
+22 B. Notwithstanding any other state law to the
+23 contrary, a participating state shall submit a uniform data
+24 set to the data system on all PAs to whom this compact is
+25 applicable, utilizing a unique identifier, as required by
+26 the rules of the commission, including:
+27
+28 1. Identifying information;
+29
+30 2. Licensure data;
+31
+32 3. Adverse actions against a license or compact
+33 privilege;
+42 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 4. Any denial of application for licensure, and
+3 the reasons for such denial, excluding the reporting of any
+4 criminal history record information where prohibited by
+5 law;
+6
+7 5. The existence of significant investigative
+8 information; and
+9
+10 6. Other information that may facilitate the
+11 administration of this compact, as determined by the rules
+12 of the commission.
+13
+14 C. Significant investigative information pertaining
+15 to a licensee in any participating state shall only be
+16 available to other participating states.
+17
+18 D. The commission shall promptly notify all
+19 participating states of any adverse action taken against a
+20 licensee or a person applying for a license that has been
+21 reported to it. This adverse action information shall be
+22 available to any other participating state.
+23
+43 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 E. Participating states contributing information to
+2 the data system may, in accordance with state or federal
+3 law, designate information that shall not be shared with
+4 the public without the express permission of the
+5 contributing state. Notwithstanding any such designation,
+6 such information shall be reported to the commission
+7 through the data system.
+8
+9 F. Any information submitted to the data system that
+10 is subsequently expunged pursuant to federal law or the
+11 laws of the participating state contributing the
+12 information shall be removed from the data system upon
+13 reporting of such by the participating state to the
+14 commission.
+15
+16 G. The records and information provided to a
+17 participating state pursuant to this compact or through the
+18 data system, when certified by the commission or an agent
+19 thereof, shall constitute the authenticated business
+20 records of the commission, and shall be entitled to any
+21 associated hearsay exception in any relevant judicial,
+22 quasi-judicial or administrative proceedings in a
+23 participating state.
+44 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 SECTION 9
+3 RULEMAKING
+4
+5 A. The commission shall exercise its rulemaking
+6 powers pursuant to the criteria set forth in this section
+7 and the rules adopted thereunder. Commission rules shall
+8 become binding as of the date specified by the commission
+9 for each rule.
+10
+11 B. The commission shall promulgate reasonable rules
+12 in order to effectively and efficiently implement and
+13 administer this compact and achieve its purposes. A
+14 commission rule shall be invalid and have not force or
+15 effect only if a court of competent jurisdiction holds that
+16 the rule is invalid because the commission exercised its
+17 rulemaking authority in a manner that is beyond the scope
+18 of the purposes of this compact, or the powers granted
+19 hereunder, or based upon another applicable standard of
+20 review.
+21
+22 ***********************************************************
+23 *******************
+24 STAFF COMMENT
+45 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 This subsection does not allow for a situation where, for
+3 example, the rule(s) are unconstitutional in a compact
+4 state.
+5
+6 ***********************************************************
+7 *******************
+8
+9 C. The rules of the commission shall have the force
+10 of law in each participating state, provided however that
+11 where the rules of the commission conflict with the laws of
+12 the participating state that establish the medical services
+13 a PA may perform in the participating state, as held by a
+14 court of competent jurisdiction, the rules of the
+15 commission shall be ineffective in that state to the extent
+16 of the conflict.
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21
+22 The above subsection requires that a court determine that a
+23 conflict with state law exists, rather than simply relying
+24 on the state's statutes.
+25 ***********************************************************
+26 *******************
+27
+28 D. If a majority of the legislatures of the
+29 participating states rejects a commission rule, by
+30 enactment of a statute or resolution in the same manner
+31 used to adopt this compact within four (4) years of the
+46 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 date of adoption of the rule, then such rule shall have no
+2 further force and effect in any participating state or to
+3 any state applying to participate in the compact.
+4
+5 E. Commission rules shall be adopted at a regular or
+6 special meeting of the commission.
+7
+8 F. Prior to promulgation and adoption of a final rule
+9 or rules by the commission, and at least thirty (30) days
+10 in advance of the meeting at which the rule will be
+11 considered and voted upon, the commission shall file a
+12 notice of proposed rulemaking:
+13
+14 1. On the website of the commission or other
+15 publicly accessible platform;
+16
+17 2. To persons who have requested notice of the
+18 Commission's notices of proposed rulemaking; and
+19
+20 3. In such other ways as the commission may by
+21 rule specify.
+22
+23 G. The notice of proposed rulemaking shall include:
+47 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 1. The time, date and location of the public
+3 hearing on the proposed rule and the proposed time, date
+4 and location of the meeting in which the proposed rule will
+5 be considered and voted upon;
+6
+7 2. The text of the proposed rule and the reason
+8 for the proposed rule;
+9
+10 3. A request for comments on the proposed rule
+11 from any interested person and the date by which written
+12 comments must be received; and
+13
+14 4. The manner in which interested persons may
+15 submit notice to the commission of their intention to
+16 attend the public hearing or provide any written comments.
+17
+18 H. Prior to adoption of a proposed rule, the
+19 commission shall allow persons to submit written data,
+20 facts, opinions and arguments, which shall be made
+21 available to the public.
+22
+48 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 I. If the hearing is to be held via electronic means,
+2 the commission shall publish the mechanism for access to
+3 the electronic hearing:
+4
+5 1. All persons wishing to be heard at the
+6 hearing shall as directed in the notice of proposed
+7 rulemaking, not less than five (5) business days before the
+8 scheduled date of the hearing, notify the commission of
+9 their desire to appear and testify at the hearing;
+10
+11 2. Hearings shall be conducted in a manner
+12 providing each person who wishes to comment a fair and
+13 reasonable opportunity to comment orally or in writing;
+14
+15 3. All hearings shall be recorded. A copy of the
+16 recording and the written comments, data, facts, opinions
+17 and arguments received in response to the proposed
+18 rulemaking shall be made available to a person upon
+19 request;
+20
+21 4. Nothing in this section shall be construed as
+22 requiring a separate hearing on each proposed rule.
+49 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 Proposed rules may be grouped for the convenience of the
+2 commission at hearings required by this section.
+3
+4 J. Following the public hearing the commission shall
+5 consider all written and oral comments timely received.
+6
+7 K. The commission shall, by majority vote of all
+8 delegates, take final action on the proposed rule and shall
+9 determine the effective date of the rule, if adopted, based
+10 on the rulemaking record and the full text of the rule:
+11
+12 1. If adopted, the rule shall be posted on the
+13 commission's website;
+14
+15 2. The commission may adopt changes to the
+16 proposed rule provided the changes do not enlarge the
+17 original purpose of the proposed rule;
+18
+19 ***********************************************************
+20 *******************
+21 STAFF COMMENT
+22
+23 By allowing for substantive changes to the rules without
+24 stakeholder notice and participation, the above paragraph
+25 may not meet due process standards.
+26
+50 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3
+4 3. The commission shall provide on its website
+5 an explanation of the reasons for substantive changes made
+6 to the proposed rule as well as reasons for substantive
+7 changes not made that were recommended by commenters;
+8
+9 4. The commission shall determine a reasonable
+10 effective date for the rule. Except for an emergency as
+11 provided in subsection L. of this section, the effective
+12 date of the rule shall be no sooner than thirty (30) days
+13 after the commission issued the notice that it adopted the
+14 rule.
+15
+16 L. Upon determination that an emergency exists, the
+17 commission may consider and adopt an emergency rule with
+18 twenty-four (24) hours prior notice, without the
+19 opportunity for comment or hearing, provided that the usual
+20 rulemaking procedures provided in this compact and in this
+21 section shall be retroactively applied to the rule as soon
+22 as reasonably possible, in no event later than ninety (90)
+23 days after the effective date of the rule. For the purposes
+51 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 of this provision, an emergency rule is one (1) that must
+2 be adopted immediately by the commission in order to:
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7
+8 The above subsection does not provide a timeline for how
+9 long emergency rules can be in effect.
+10 ***********************************************************
+11 *******************
+12
+13 1. Meet an imminent threat to public health,
+14 safety or welfare;
+15
+16 2. Prevent a loss of commission or participating
+17 state funds;
+18
+19 3. Meet a deadline for the promulgation of a
+20 commission rule that is established by federal law or rule;
+21 or
+22
+23 4. Protect public health and safety.
+24
+25 M. The commission or an authorized committee of the
+26 commission may direct revisions to a previously adopted
+27 commission rule for purposes of correcting typographical
+52 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 errors, errors in format, errors in consistency or
+2 grammatical errors. Public notice of any revisions shall be
+3 posted on the website of the commission. The revision shall
+4 be subject to challenge by any person for a period of
+5 thirty (30) days after posting. The revision may be
+6 challenged only on grounds that the revision results in a
+7 material change to a rule. A challenge shall be made as set
+8 forth in the notice of revisions and delivered to the
+9 commission prior to the end of the notice period. If no
+10 challenge is made, the revision will take effect without
+11 further action. If the revision is challenged, the revision
+12 shall not take effect without the approval of the
+13 commission.
+14
+15 N. No participating state's rulemaking requirements
+16 shall apply under this compact.
+17
+18 SECTION 10
+19 OVERSIGHT, DISPUTE RESOLUTION AND ENFORCEMENT
+20
+21 A. Oversight:
+22
+53 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 1. The executive and judicial branches of state
+2 government in each participating state shall enforce this
+3 compact and take all actions necessary and appropriate to
+4 implement the compact;
+5
+6 2. Venue is proper and judicial proceedings by
+7 or against the commission shall be brought solely and
+8 exclusively in a court of competent jurisdiction where the
+9 principal office of the commission is located. The
+10 commission may waive venue and jurisdictional defenses to
+11 the extent it adopts or consents to participate in
+12 alternative dispute resolution proceedings. Nothing herein
+13 shall affect or limit the selection or propriety of venue
+14 in any action against a licensee for professional
+15 malpractice, misconduct or any such similar matter;
+16
+17 3. The commission shall be entitled to receive
+18 service of process in any proceeding regarding the
+19 enforcement or interpretation of the compact or the
+20 commission's rules and shall have standing to intervene in
+21 such a proceeding for all purposes. Failure to provide the
+22 commission with service of process shall render a judgment
+54 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 or order in such proceeding void as to the commission, this
+2 compact or commission rules.
+3
+4 B. Default, technical assistance and termination:
+5
+6 1. If the commission determines that a
+7 participating state has defaulted in the performance of its
+8 obligations or responsibilities under this compact or the
+9 commission rules, the commission shall provide written
+10 notice to the defaulting State and other participating
+11 states. The notice shall describe the default, the proposed
+12 means of curing the default and any other action that the
+13 commission may take and shall offer remedial training and
+14 specific technical assistance regarding the default;
+15
+16 2. If a state in default fails to cure the
+17 default, the defaulting state may be terminated from this
+18 compact upon an affirmative vote of a majority of the
+19 delegates of the participating states, and all rights,
+20 privileges and benefits conferred by this compact upon such
+21 state may be terminated on the effective date of
+22 termination. A cure of the default shall not relieve the
+55 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 offending State of obligations or liabilities incurred
+2 during the period of default;
+3
+4 3. Termination of participation in this compact
+5 shall be imposed only after all other means of securing
+6 compliance have been exhausted. Notice of intent to
+7 suspend or terminate shall be given by the commission to
+8 the governor, the majority and minority leaders of the
+9 defaulting state's legislature and to the licensing boards
+10 of each of the participating states;
+11
+12 4. A state that has been terminated is
+13 responsible for all assessments, obligations and
+14 liabilities incurred through the effective date of
+15 termination, including obligations that extend beyond the
+16 effective date of termination;
+17
+18 5. The commission shall not bear any costs
+19 related to a state that is found to be in default or that
+20 has been terminated from this compact, unless agreed upon
+21 in writing between the commission and the defaulting state;
+22
+56 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 6. The defaulting state may appeal its
+2 termination from the compact by the commission by
+3 petitioning the U.S. District Court for the District of
+4 Columbia or the federal district where the commission has
+5 its principal offices. The prevailing member shall be
+6 awarded all costs of such litigation, including reasonable
+7 attorney's fees;
+8
+9 7. Upon the termination of a state's
+10 participation in the compact, the state shall immediately
+11 provide notice to all licensees within that state of such
+12 termination:
+13
+14 a. Licensees who have been granted a
+15 compact privilege in that state shall retain the compact
+16 privilege for one hundred eighty (180) days following the
+17 effective date of such termination;
+18
+19 b. Licensees who are licensed in that state
+20 who have been granted a compact privilege in a
+21 participating state shall retain the compact privilege for
+22 one hundred eighty (180) days unless the licensee also has
+23 a qualifying license in a participating state or obtains a
+57 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 qualifying license in a participating state before the one
+2 hundred eighty (180) day period ends, in which case the
+3 compact privilege shall continue.
+4
+5 C. Dispute resolution:
+6
+7 1. Upon request by a participating state, the
+8 commission shall attempt to resolve disputes related to
+9 this compact that arise among participating states and
+10 between participating and non-participating states;
+11
+12 2. The commission shall promulgate a rule
+13 providing for both mediation and binding dispute resolution
+14 for disputes as appropriate.
+15
+16 D. Enforcement:
+17
+18 1. The commission, in the reasonable exercise of
+19 its discretion, shall enforce the provisions of this
+20 compact and rules of the commission;
+21
+22 2. If compliance is not secured after all means
+23 to secure compliance have been exhausted, by majority vote,
+58 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 the commission may initiate legal action in the United
+2 States District Court for the District of Columbia or the
+3 federal district where the commission has its principal
+4 offices, against a participating state in default to
+5 enforce compliance with the provisions of this compact and
+6 the commission's promulgated rules and bylaws. The relief
+7 sought may include both injunctive relief and damages. In
+8 the event judicial enforcement is necessary, the prevailing
+9 party shall be awarded all costs of such litigation,
+10 including reasonable attorney's fees;
+11
+12 3. The remedies herein shall not be the
+13 exclusive remedies of the commission. The commission may
+14 pursue any other remedies available under federal or state
+15 law.
+16
+17 E. Legal action against the commission:
+18
+19 1. A participating state may initiate legal
+20 action against the commission in the U.S. District Court
+21 for the District of Columbia or the federal district where
+22 the commission has its principal offices to enforce
+23 compliance with the provisions of the compact and its
+59 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 rules. The relief sought may include both injunctive relief
+2 and damages. In the event judicial enforcement is
+3 necessary, the prevailing party shall be awarded all costs
+4 of such litigation, including reasonable attorney's fees;
+5
+6 2. No person other than a participating state
+7 shall enforce this compact against the commission.
+8
+9 ***********************************************************
+10 *******************
+11 STAFF COMMENT
+12
+13 The above paragraph is likely unenforceable.
+14 ***********************************************************
+15 *******************
+16
+17 SECTION 11
+18 DATE OF IMPLEMENTATION OF THE PA LICENSURE COMPACT
+19 COMMISSION
+20
+21 A. This compact shall come into effect on the date on
+22 which this compact statute is enacted into law in the
+23 seventh participating state:
+24
+25 1. On or after the effective date of the
+26 compact, the commission shall convene and review the
+60 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 enactment of each of the states that enacted the compact
+2 prior to the commission convening ("charter participating
+3 states") to determine if the statute enacted by each such
+4 charter participating state is materially different than
+5 the model compact:
+6
+7 a. A charter participating state whose
+8 enactment is found to be materially different from the
+9 model compact shall be entitled to the default process set
+10 forth in section 10.B. of this compact;
+11
+12 b. If any participating state later
+13 withdraws from the compact or its participation is
+14 terminated, the commission shall remain in existence and
+15 the compact shall remain in effect even if the number of
+16 participating states should be less than seven (7).
+17 Participating states enacting the compact subsequent to the
+18 commission convening shall be subject to the process set
+19 forth in section 7.C.21. of this compact to determine if
+20 their enactments are materially different from the model
+21 compact and whether they qualify for participation in the
+22 compact.
+23
+61 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 2. Participating states enacting the compact
+2 subsequent to the seven (7) initial charter participating
+3 states shall be subject to the process set forth in section
+4 7.C.21. of this compact to determine if their enactments
+5 are materially different from the model compact and whether
+6 they qualify for participation in the compact;
+7
+8 3. All actions taken for the benefit of the
+9 commission or in furtherance of the purposes of the
+10 administration of the compact prior to the effective date
+11 of the compact or the commission coming into existence
+12 shall be considered to be actions of the commission unless
+13 specifically repudiated by the commission.
+14 ***********************************************************
+15 *******************
+16 STAFF COMMENT
+17
+18 It is unclear whether actions taken before the Commission
+19 comes into existence could legally be enforced. The above
+20 paragraph may be inaccurate.
+21
+22 ***********************************************************
+23 *******************
+24
+25 B. Any state that joins this compact shall be subject
+26 to the commission's rules and bylaws as they exist on the
+27 date on which this compact becomes law in that state. Any
+28 rule that has been previously adopted by the commission
+62 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 shall have the full force and effect of law on the day this
+2 compact becomes law in that state.
+3
+4 C. Any participating state may withdraw from this
+5 compact by enacting a statute repealing the same:
+6
+7 1. A participating state's withdrawal shall not
+8 take effect until one hundred eighty (180) days after
+9 enactment of the repealing statute. During this one hundred
+10 eighty (180) day period, all compact privileges that were
+11 in effect in the withdrawing state and were granted to
+12 licensees licensed in the withdrawing state shall remain in
+13 effect. If any licensee licensed in the withdrawing state
+14 is also licensed in another participating state or obtains
+15 a license in another participating state within the one
+16 hundred eighty (180) days, the licensee's compact
+17 privileges in other participating states shall not be
+18 affected by the passage of the one hundred eighty (180)
+19 days.
+20
+21 2. Withdrawal shall not affect the continuing
+22 requirement of the state licensing boards of the
+23 withdrawing state to comply with the investigative and
+63 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 adverse action reporting requirements of this compact prior
+2 to the effective date of withdrawal;
+3
+4 3. Upon the enactment of a statute withdrawing a
+5 state from this compact, the state shall immediately
+6 provide notice of such withdrawal to all licensees within
+7 that state. Such withdrawing state shall continue to
+8 recognize all licenses granted pursuant to this compact for
+9 a minimum of one hundred eighty (180) days after the date
+10 of such notice of withdrawal.
+11
+12 D. Nothing contained in this compact shall be
+13 construed to invalidate or prevent any PA licensure
+14 agreement or other cooperative arrangement between
+15 participating states and between a participating state and
+16 non-participating state that does not conflict with the
+17 provisions of this compact.
+18
+19 E. This compact may be amended by the participating
+20 states. No amendment to this compact shall become effective
+21 and binding upon any participating state until it is
+22 enacted materially in the same manner into the laws of all
+23 participating states as determined by the commission.
+64 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 SECTION 12
+3 CONSTRUCTION AND SEVERABILITY
+4
+5 A. This compact and the commission's rulemaking
+6 authority shall be liberally construed so as to effectuate
+7 the purposes and the implementation and administration of
+8 the compact. Provisions of the compact expressly
+9 authorizing or requiring the promulgation of rules shall
+10 not be construed to limit the commission's rulemaking
+11 authority solely for those purposes.
+12
+13 B. The provisions of this compact shall be severable
+14 and if any phrase, clause, sentence or provision of this
+15 compact is held by a court of competent jurisdiction to be
+16 contrary to the constitution of any participating state, a
+17 state seeking participation in the compact, or of the
+18 United States, or the applicability thereof to any
+19 government, agency, person or circumstance is held to be
+20 unconstitutional by a court of competent jurisdiction, the
+21 validity of the remainder of this compact and the
+22 applicability thereof to any other government, agency,
+23 person or circumstance shall not be affected thereby.
+65 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 C. Notwithstanding subsection B. of this section, the
+3 commission may deny a state's participation in the compact
+4 or, in accordance with the requirements of section 10.B. of
+5 this compact, terminate a participating state's
+6 participation in the compact, if it determines that a
+7 constitutional requirement of a participating state is, or
+8 would be with respect to a state seeking to participate in
+9 the compact, a material departure from the compact.
+10 Otherwise, if this compact shall be held to be contrary to
+11 the constitution of any participating state, the compact
+12 shall remain in full force and effect as to the remaining
+13 participating states and in full force and effect as to the
+14 participating state affected as to all severable matters.
+15
+16 SECTION 13
+17 BINDING EFFECT OF COMPACT
+18
+19 A. Nothing herein prevents the enforcement of any
+20 other law of a participating state that is not inconsistent
+21 with this compact.
+22
+66 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 B. Any laws in a participating state in conflict with
+2 this compact are superseded to the extent of the conflict.
+3
+4 C. All agreements between the commission and the
+5 participating states are binding in accordance with their
+6 terms.
+7
+8 Section 2. W.S. 7-19-106(a)(xxiii), 7-19-
+9 201(a)(xvii), 33-26-102(a)(ix) and (x), 33-26-501(a)(ii),
+10 33-26-503(b) by creating a new paragraph (viii), 33-26-504
+11 by creating a new subsection (h), 33-26-506(a) and 33-26-
+12 507(a) are amended to read:
+13
+14 7-19-106. Access to, and dissemination of,
+15 information.
+16
+17 (a) Criminal history record information shall be
+18 disseminated by criminal justice agencies in this state,
+19 whether directly or through any intermediary, only to:
+20
+21 (xxiii) The board of medicine for purposes of
+22 obtaining background information on applicants for
+23 licensure, compact privileges under W.S. 33-26-801 and 33-
+67 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 26-802 or certification by the board whose application or
+2 other information received by the board indicates the
+3 applicant has or may have been convicted of a crime, and
+4 for purposes of investigation of complaints and
+5 disciplinary action against licensees of the board;
+6
+7 7-19-201. State or national criminal history record
+8 information.
+9
+10 (a) The following persons shall be required to submit
+11 to fingerprinting in order to obtain state and national
+12 criminal history record information:
+13
+14 (xvii) All persons applying for licensure,
+15 compact privileges under W.S. 33-26-801 and 33-26-802 or
+16 certification to the Wyoming board of medicine on or after
+17 July 1, 2009, whose application or other information
+18 received by the board indicates that the applicant has or
+19 may have been convicted of a crime, and any licensee of the
+20 board of medicine upon written request from the board of
+21 medicine as part of an ongoing investigation of or
+22 disciplinary action against the licensee;
+23
+68 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 33-26-102. Definitions.
+2
+3 (a) As used in this chapter:
+4
+5 (ix) "License" means a license to practice
+6 medicine in this state issued by the board pursuant to this
+7 chapter, including a compact privilege granted pursuant to
+8 the physician assistant licensure compact under W.S. 33-26-
+9 801 and 33-26-802;
+10
+11 (x) "Licensee" means any person licensed by the
+12 board under this chapter, including a person granted a
+13 compact privilege pursuant to the physician assistant
+14 licensure compact under W.S. 33-26-801 and 33-26-802;
+15
+16 33-26-501. Definitions.
+17
+18 (a) As used in this article:
+19
+20 (ii) "License" means a license to practice
+21 medicine as a physician assistant in this state. "License"
+22 shall include a compact privilege granted pursuant to the
+69 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 physician assistant licensure compact under W.S. 33-26-801
+2 and 33-26-802;
+3
+4 33-26-503. Board powers and duties.
+5
+6 (b) The board shall:
+7
+8 (viii) Grant or refuse to grant a compact
+9 privilege to practice as a physician assistant in the state
+10 to a holder of a qualifying license pursuant to
+11 requirements of the physician assistant licensure compact
+12 under W.S. 33-26-801 and 33-26-802.
+13
+14 33-26-504. License required; application;
+15 qualifications; consideration of applications.
+16
+17 (h) The board may grant a compact privilege to
+18 practice as a physician assistant in the state to a holder
+19 of a qualifying license pursuant to the requirements of the
+20 physician assistant licensure compact under W.S. 33-26-801
+21 and 33-26-802.
+22
+23 33-26-506. Term of license; renewal; duplicates.
+70 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1
+2 (a) All licenses, including compact privileges issued
+3 pursuant to the physician assistant licensure compact under
+4 W.S. 33-26-801 and 33-26-802, other than temporary licenses
+5 expire annually on December 31. A physician assistant may
+6 renew his license by completing and submitting a renewal
+7 application form published by the board and renewal fee to
+8 the board prior to expiration of his current license.
+9
+10 33-26-507. License fees.
+11
+12 (a) The board shall, by regulation set appropriate
+13 license application, renewal and reactivation fees,
+14 examination fees, fees related to compact privileges issued
+15 pursuant to the physician assistant licensure compact under
+16 W.S. 33-26-801 and 33-26-802 and fees for information
+17 verification or document production and other services of
+18 the board to be charged under this chapter.
+19
+20 Section 3. This act is effective July 1, 2027.
+21 ***********************************************************
+22 *******************
+23 STAFF COMMENT
+24
+71 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 LSO notes that the compact outlined in 27LSO-0246 Physician
+2 Assistant Licensure Compact contains many provisions that
+3 are substantially similar to existing licensure compacts,
+4 including Wyoming's Nurse Licensure Compact and Advanced
+5 Practice Registered Nurse Compact, W.S. 33-21-201 and 33-
+6 21-301.
+7
+8 While similar law has been enacted in Wyoming, LSO
+9 encourages the Committee to carefully consider the terms of
+10 the compact and its various requirements. While not a
+11 thorough analysis of this compact, there are a number of
+12 provisions that deserve attention. Among other things, the
+13 compact:
+14
+15 (1) The compact states that the compact commission is
+16 entitled to receive service of process in any proceeding
+17 regarding the enforcement or interpretation of the compact
+18 and has standing to intervene in such proceedings for all
+19 purposes. The compact states that failure to provide
+20 service of process will render a judgment or order void as
+21 to the commission, this compact or its promulgated rules.
+22 This provision of the compact is likely unenforceable under
+23 Wyoming law. See Sec. 10.A.3.
+24
+25 (2) Gives rules adopted by the compact's commission the
+26 force and effect of Wyoming statutory law and requires
+27 Wyoming's compliance with the rules and with the
+28 commission's bylaws. The commission's rules and bylaws are
+29 adopted with only one Wyoming vote (by Wyoming's compact
+30 delegate). This may be contrary to Wyoming law that
+31 mandates that the passage of laws require a majority vote
+32 of the legislature and the governor's signature. See Sec.
+33 7.B.1., 7.C.7. and 11.B.
+34
+35 (3) Establishes that the venue of any dispute is in the
+36 jurisdiction where the principal office of the commission
+37 is located or a specified federal district court. Disputes
+38 regarding Wyoming's removal from the compact must be
+39 brought where the commission's principal office is located
+40 or in the U.S. District Court for the District of Columbia.
+41 Additionally, the Commission may initiate legal action
+42 against a member state only in the venue stated above. See
+43 Sec. 7.G.4. and 10.D.2.
+44
+72 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 (4) The compact obligates the commission to expend its
+2 resources defending and indemnifying its members, officers,
+3 etc., against claims and liabilities arising out of
+4 commission-related activities, unless the conduct was
+5 willful or wanton. The compact also extends immunity to all
+6 commission employees. See Sec. 7.G.
+7
+8 (5) The compact establishes that there will be an annual
+9 financial assessment charged to each member state and also
+10 states that the commission may impose compact privilege
+11 fees on licensees in addition to what individual states
+12 require. See Sec. 7.E.3.
+13
+14 (6) Wyoming can withdraw from the compact, but any
+15 withdrawal will not take effect until six months after
+16 enactment of a repealing statute, during which time Wyoming
+17 must comply with the compact and be responsible for all
+18 financial obligations of the compact. Furthermore, a
+19 defaulting state would be responsible for bearing any costs
+20 related to the default. See Sec. 11.C. Wyoming could
+21 essentially be giving away future legislative authority.
+22 Legislation takes effect on a specified effective date
+23 after the Governor signs laws, but this section of the
+24 compact seems to conflict with that.
+25
+26 (7) Wyoming may move to withdraw or repeal a rule up to
+27 four years after its passage. This may be problematic
+28 because Wyoming often amends or invalidates rules more than
+29 four years after their adoption. See Sec. 9.D.
+30
+31 (8) Wyoming must provide files and information regarding
+32 the investigation and discipline, if any, of physician
+33 assistants in Wyoming and other member states upon request.
+34 See Sec. 8.A.
+35
+36 (9) While the compact may be amended, no amendment will
+37 become effective and binding until it is enacted into the
+38 laws of all member states. See Sec. 11.E.
+39
+40 (10) The compact states that any state law in conflict
+41 with the compact's provisions will be superseded by the
+42 compact. This may be unenforceable under Wyoming law.
+43 Wyoming likely cannot give up and assign its authority to
+44 out-of-state entities. See Sec. 13.B.
+45
+73 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0246
+Working Draft
+0.5
+1 (11) There are many instances throughout the compact where
+2 there are typographical and spelling errors, as well as
+3 provisions that do not make sense or seem to contradict
+4 each other. However, these errors could not necessarily be
+5 amended because that may be seen as a substantive change to
+6 the compact.
+7
+8 ***********************************************************
+9 *******************
+10
+11 (END)
+74 [Bill Number]

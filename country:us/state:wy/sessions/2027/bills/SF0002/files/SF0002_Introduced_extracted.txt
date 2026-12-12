@@ -1,0 +1,121 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0031
+SENATE FILE NO. SF0002
+Firefighter survivor pension benefits-amendments.
+Sponsored by: Joint Transportation, Highways & Military
+Affairs Interim Committee
+A BILL
+for
+1 AN ACT relating to retirement; amending death benefits for
+2 firefighter members in the guard firefighter pension plan
+3 and the Firemen's Pension Account Reform Act of 1981;
+4 providing a survivor's pension to eligible surviving
+5 spouses and dependent children for firefighter members in
+6 the guard firefighter pension plan; providing definitions;
+7 repealing a marriage requirement for a surviving spouse to
+8 qualify for a survivor's pension under the Firemen's
+9 Pension Account Reform Act of 1981; specifying
+10 applicability; and providing for an effective date.
+11
+12 Be It Enacted by the Legislature of the State of Wyoming:
+13
+14 Section 1. W.S. 9-3-431 by creating a new subsection
+15 (j) is amended to read:
+1 SF0002
+
+2027 STATE OF WYOMING 27LSO-0031
+1
+2 9-3-431. Firefighter members; contributions; benefit
+3 eligibility; service and disability retirement benefits;
+4 death benefits; termination of benefits upon failure to
+5 make timely contribution payments.
+6
+7 (j) In lieu of the death benefit provided under W.S.
+8 9-3-421, any eligible surviving spouse or dependent
+9 children of a firefighter member who dies from any cause
+10 while in service before retirement shall be entitled to a
+11 survivor's pension in accordance with the following:
+12
+13 (i) The monthly survivor's pension payable to a
+14 firefighter member's eligible surviving spouse or, if there
+15 is no eligible surviving spouse, then to the firefighter's
+16 eligible surviving dependent children, divided equally
+17 among all eligible dependent children, shall be equal to
+18 the greater of:
+19
+20 (A) Fifty percent (50%) of the firefighter
+21 member's final average salary; or
+22
+2 SF0002
+
+2027 STATE OF WYOMING 27LSO-0031
+1 (B) The account based on service credit
+2 accrued to the date of the firefighter member's death.
+3
+4 (ii) A survivor's pension shall begin the month
+5 following the month in which the firefighter member dies.
+6 If the pension is payable to a surviving spouse who
+7 subsequently dies, it is then payable in the following
+8 month to any dependent children. In the absence of any
+9 dependent children, the survivor's pension shall cease the
+10 month in which the surviving spouse dies;
+11
+12 (iii) Upon the death of the last eligible person
+13 receiving a survivor's pension under this subsection, there
+14 shall be paid to any other designated beneficiary or in the
+15 absence of a designated beneficiary, to the estate of the
+16 firefighter member, a lump sum equal to the remainder of
+17 the firefighter member's account that may exist at the time
+18 of the firefighter member's death;
+19
+20 (iv) In the absence of a person eligible to
+21 receive a survivor's pension under this subsection, death
+22 benefits shall be paid in accordance with W.S. 9-3-421;
+23
+3 SF0002
+
+2027 STATE OF WYOMING 27LSO-0031
+1 (v) For purposes of this subsection:
+2
+3 (A) "Dependent child" means a person who is
+4 unmarried and:
+5
+6 (I) Is less than eighteen (18) years
+7 of age;
+8
+9 (II) Is at least eighteen (18) years
+10 of age but less than twenty-three (23) years of age and is
+11 attending school on a full-time basis; or
+12
+13 (III) Is eighteen (18) years of age or
+14 older and is permanently disabled as the result of a
+15 disability that began before the person attained age
+16 eighteen (18).
+17
+18 (B) "Final average salary" means one
+19 thirty-sixth (1/36) of the salary paid to an employee
+20 during any period of thirty-six (36) consecutive months in
+21 the employee's years of service credit in which the
+22 employee's salary was highest.
+23
+4 SF0002
+
+2027 STATE OF WYOMING 27LSO-0031
+1 Section 2. W.S. 15-5-412(b) is repealed.
+2
+3 Section 3. This act shall apply to firefighter
+4 members whose deaths occur on and after July 1, 2027.
+5
+6 Section 4. This act is effective July 1, 2027.
+7
+8 (END)
+5 SF0002

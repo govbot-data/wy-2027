@@ -1,0 +1,258 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0059
+SENATE FILE NO. SF0004
+Industrial siting-upfront impact assistance payments.
+Sponsored by: Joint Minerals, Business & Economic
+Development Interim Committee
+A BILL
+for
+1 AN ACT relating to industrial development and siting;
+2 authorizing advance impact assistance payments for impacted
+3 local governments as specified; specifying conditions and
+4 requirements for the advance payments; providing for the
+5 transfer of funds; clarifying language related to impact
+6 assistance; specifying applicability; and providing for an
+7 effective date.
+8
+9 Be It Enacted by the Legislature of the State of Wyoming:
+10
+11 Section 1. W.S. 39-15-111(c), (d)(intro) and by
+12 creating a new subsection (t) is amended to read:
+13
+14 39-15-111. Distribution.
+15
+1 SF0004
+
+2027 STATE OF WYOMING 27LSO-0059
+1 (c) If any person commences after the effective date
+2 of this act to construct an industrial facility, as that
+3 term is defined in W.S. 35-12-102, under a permit issued
+4 pursuant to W.S. 35-12-106, or if the federal or state
+5 government commences to construct any project within this
+6 state with an estimated construction cost as specified in
+7 the definition of industrial facility in W.S. 35-12-102 the
+8 department of revenue shall thereafter pay to the county
+9 treasurer and the county treasurer will distribute to the
+10 county, cities and towns of that county in which the
+11 industrial facility or project is located, impact
+12 assistance payments from the monies available under
+13 paragraph (b)(i) of this section. Each payment to the
+14 county treasurer shall be equal to an amount determined by
+15 the industrial siting council under this subsection and
+16 shall continue during the period of construction except
+17 that in the case of an industrial facility or a federal or
+18 state government project which is expected to continue in
+19 phases for an indefinite period of time, the department of
+20 revenue shall discontinue payments under this section when
+21 construction of any phase has ceased or been substantially
+22 completed for twelve (12) consecutive months. The person
+23 constructing the industrial facility and the counties
+2 SF0004
+
+2027 STATE OF WYOMING 27LSO-0059
+1 affected by the construction of the industrial facility
+2 shall provide evidence at the public hearing held pursuant
+3 to W.S. 35-12-110(f)(i) of the mitigated and unmitigated
+4 impacts that the construction will have on the counties,
+5 cities and towns determined by the industrial siting
+6 council to be affected by the construction of the
+7 industrial facility. The industrial siting council shall
+8 review the evidence of the impacts and determine, applying
+9 a preponderance of evidence standard, the dollar amount of
+10 the unmitigated impacts. The council shall state, in the
+11 order issued under W.S. 35-12-113(a), the total dollar
+12 amount of the impact assistance payment and include
+13 specific findings of fact detailing the basis for the total
+14 dollar amount determination and if requested by the
+15 affected county, city or town, its justification for
+16 rejecting, in whole or in part, an application for an
+17 impact assistance payment. The impact assistance payment
+18 shall be distributed by the department of revenue in an
+19 amount and on a schedule determined by the council, based
+20 on evidence presented at the hearing. Under no
+21 circumstances shall the total dollar amount of the impact
+22 assistance payment exceed the maximum allowable percentage
+23 specified in this subsection of the total estimated
+3 SF0004
+
+2027 STATE OF WYOMING 27LSO-0059
+1 material costs of the facility, as those costs are
+2 determined by the council. The maximum allowable percentage
+3 shall be two and twenty-five hundredths percent (2.25%) for
+4 facilities with total estimated materials costs of three
+5 hundred fifty million dollars ($350,000,000.00) or less
+6 except as otherwise provided in this subsection, two
+7 percent (2%) for facilities with total estimated materials
+8 costs in excess of three hundred fifty million dollars
+9 ($350,000,000.00) but less than eight hundred fifty million
+10 dollars ($850,000,000.00) and one and one-half percent
+11 (1.50%) for facilities with total estimated materials costs
+12 of eight hundred fifty million dollars ($850,000,000.00) or
+13 more. For facilities with total estimated materials costs
+14 of three hundred fifty million dollars ($350,000,000.00) or
+15 less, the council may increase the maximum allowable
+16 percentage to not more than two and seventy-six hundredths
+17 percent (2.76%) if the council includes in the specific
+18 findings required under this subsection that the maximum
+19 allowable percentage of two and twenty-five hundredths
+20 percent (2.25%) is insufficient to mitigate the identified
+21 impacts. The council shall submit a report to the joint
+22 appropriations committee and the joint minerals, business
+23 and economic development interim committee not later than
+4 SF0004
+
+2027 STATE OF WYOMING 27LSO-0059
+1 ten (10) business days after increasing the maximum
+2 allowable percentage as specified in this subsection,
+3 including data to support the increase. The impact
+4 assistance payments shall be distributed to the county
+5 treasurer and the county treasurer will distribute to the
+6 county and to the cities and towns therein based on a ratio
+7 an amount of impact assistance established by the
+8 industrial siting council during a public hearing held in
+9 accordance with W.S. 35-12-110(f)(i). In determining the
+10 distribution ratio amount of impact assistance, the
+11 industrial siting council may consider the extent and
+12 location of the unmitigated impacts, the populations of the
+13 affected counties, cities and towns, including any
+14 disproportionate impacts on smaller communities, and any
+15 other equitable factor. The industrial siting council shall
+16 review the distribution ratio amount of impact assistance
+17 for construction projects on a regular basis and make
+18 appropriate adjustments. A governing body which is
+19 primarily affected by the facility, or any person issued a
+20 permit pursuant to W.S. 35-12-106, may petition the
+21 industrial siting council for review and adjustment of the
+22 distribution ratio or the amount of the impact assistance
+23 payment upon a showing of good cause. The impact assistance
+5 SF0004
+
+2027 STATE OF WYOMING 27LSO-0059
+1 payment shall be in addition to all other distributions
+2 under this section, but no impact assistance payment shall
+3 be made for any period in which the county or counties are
+4 not imposing at least a one percent (1%) tax authorized by
+5 W.S. 39-15-204(a)(i) or at least a total of a two percent
+6 (2%) tax authorized under W.S. 39-15-204(a)(i), (iii) and
+7 (vi). A city, town or county entitled to receive an impact
+8 assistance payment under this subsection may apply to the
+9 industrial siting council for an advance payment in
+10 accordance with subsection (t) of this section. The impact
+11 assistance payments for any city, town or county shall be
+12 reduced in an amount equal to any amount the city, town or
+13 county received under subsection (t) of this section. For
+14 purposes of this subsection, the industrial facility or
+15 federal or state government project will be deemed to be
+16 located in the county in which a majority of the
+17 construction costs will be expended, provided that upon a
+18 request from the county commissioners of any adjoining
+19 county to the industrial siting council, the council may
+20 determine that the social and economic impacts from
+21 construction of the industrial facility or federal or state
+22 government project upon the adjoining county are
+23 significant and establish the ratio of impacts between the
+6 SF0004
+
+2027 STATE OF WYOMING 27LSO-0059
+1 counties and certify that ratio to the department of
+2 revenue who will thereafter distribute the impact
+3 assistance payment to the counties pursuant to that ratio.
+4 Each county, city and town that receives a distribution
+5 under this subsection shall provide an annual report to the
+6 industrial siting council describing how the impact
+7 assistance payment was expended. The report shall first be
+8 submitted not later than one (1) year after the impact
+9 assistance payment is approved and annually each year
+10 thereafter for the duration in which distributions are made
+11 and until all distributions are expended. The industrial
+12 siting council shall adopt rules as necessary to implement
+13 this subsection and subsection (t) of this section.
+14
+15 (d) As used in subsection subsections (c) and (t) of
+16 this section:
+17
+18 (t) A city, town or county entitled to receive an
+19 impact assistance payment under subsection (c) of this
+20 section may request an advance impact assistance payment,
+21 in accordance with all of the following:
+22
+7 SF0004
+
+2027 STATE OF WYOMING 27LSO-0059
+1 (i) A city, town or county seeking an advance
+2 payment shall make a request to the industrial siting
+3 council for an advance payment. As part of the request, the
+4 local government shall identify specific infrastructure,
+5 projects and equipment necessary to address unmitigated
+6 impacts for which funds from an advance payment would be
+7 expended. Upon receiving a request under this paragraph,
+8 the industrial siting council shall:
+9
+10 (A) Consider the request as part of the
+11 initial permit hearing or at another time as determined by
+12 the council;
+13
+14 (B) Approve the request if the council
+15 finds that there is a necessity for an advance payment for
+16 the infrastructure, project or equipment specified by the
+17 city, town or county in its request;
+18
+19 (C) Provide a copy of any decision or order
+20 approving an advance payment and authorizing distribution
+21 of the advance payment to the department not later than
+22 fourteen (14) days after issuance of the decision or order;
+23
+8 SF0004
+
+2027 STATE OF WYOMING 27LSO-0059
+1 (D) In any order or decision authorizing an
+2 impact assistance payment under subsection (c) of this
+3 section, include in the order the amount of any advance
+4 payment made under this subsection to ensure that a city,
+5 town or county does not receive a duplicate impact
+6 assistance payment for addressing unmitigated impacts that
+7 were addressed with funds from the advance payment.
+8
+9 (ii) No advance payment shall be issued under
+10 this subsection before the industrial siting council
+11 calculates the impact assistance payment for the applicant
+12 city, town or county under subsection (c) of this section;
+13
+14 (iii) Advance payments made to a city, town or
+15 county under this subsection shall be made as authorized
+16 under this subsection and distributed in accordance with
+17 subsection (c) of this section;
+18
+19 (iv) Advance payments authorized under this
+20 subsection shall not exceed fifty percent (50%) of the
+21 total amount of the impact assistance payment to a city,
+22 town or county authorized by the industrial siting council;
+23
+9 SF0004
+
+2027 STATE OF WYOMING 27LSO-0059
+1 (v) Advance payments provided under this
+2 subsection shall only be expended on the infrastructure,
+3 projects and equipment specified by the city, town or
+4 county in the request for an advance payment under this
+5 subsection and that are necessary to address unmitigated
+6 impacts.
+7
+8 Section 2. This act shall apply only to impact
+9 assistance payments for industrial facility permit
+10 applications submitted on and after the effective date of
+11 this act.
+12
+13 Section 3. This act is effective July 1, 2027.
+14
+15 (END)
+10 SF0004

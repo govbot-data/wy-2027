@@ -1,0 +1,76 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0116
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Guardianship of minors-applicability of laws.
+Sponsored by: Representative(s) Styvar
+A BILL
+for
+1 AN ACT relating to guardianships; clarifying the
+2 applicability of specified guardianship statutes to minors
+3 and adults; and providing for an effective date.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 3-1-112 through 3-1-114 are created to
+8 read:
+9
+10 3-1-112. Guardianships of minors.
+11
+12 For purposes of guardianships established under this title,
+13 W.S. 3-1-102, 3-2-110, 3-2-301 through 3-2-303 and 3-6-106
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0116
+Working Draft
+0.5
+1 shall apply only to guardianships for minors except as
+2 otherwise expressly provided in any of these sections.
+3
+4 3-1-113. Guardianships of adults.
+5
+6 For purposes of guardianships established under this title,
+7 W.S. 3-6-107 and chapter 8 of this title shall apply only
+8 to guardianships for adults except as otherwise expressly
+9 provided in any of these sections.
+10
+11 3-1-114. Applicability.
+12
+13 Unless otherwise provided in W.S. 3-1-112 and 3-1-113, the
+14 guardianship statutes in this title shall apply to both
+15 adults and minors.
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19 Representative Styvar, the structure of this bill draft
+20 represents an option that may provide greater clarity for
+21 when specified guardianship statutes apply only to minors
+22 or only to adults. If you prefer the original approach of
+23 removing and reorganizing the statutes into their own
+24 chapter, please let me know. When I attempted that
+25 approach, I found it to create considerable confusion.
+26 ***********************************************************
+27 *******************
+28
+29 Section 2. This act is effective July 1, 2027.
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0116
+Working Draft
+0.5
+1
+2 (END)
+3 [Bill Number]

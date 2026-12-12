@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0275
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Public utility definition.
+Sponsored by: Joint Corporations, Elections & Political
+Subdivisions Interim Committee
+A BILL
+for
+1 AN ACT relating to public utilities; clarifying an
+2 exception to the definition of public utility; requiring
+3 rulemaking; and providing for effective dates.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 37-1-101(a)(vi)(H)(VI) is amended to
+8 read:
+9
+10 37-1-101. Definitions.
+11
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0275
+Working Draft
+0.4
+1 (a) As used in chapters 1, 2, 3, 12, 17 and 18 of
+2 this title:
+3
+4 (vi) "Public utility" means and includes every
+5 person that owns, operates, leases, controls or has power
+6 to operate, lease or control:
+7
+8 (H) None of the provisions of this chapter
+9 shall apply to:
+10
+11 (VI) To the generation, transmission
+12 or distribution of electricity, or to the manufacture or
+13 distribution of gas, or to the furnishing or distribution
+14 of water, nor to the production, delivery or furnishing of
+15 steam or any other substance, by a producer or other
+16 person, for the sole use of a producer or other that person
+17 or one (1) other person and not for retail sale to any
+18 other person, or by a person for the use of tenants of a
+19 producer or other that person and not for retail sale to
+20 others any other person. Such exemptions shall not apply to
+21 metered or other direct sales of a utility commodity by a
+22 producer or other person to his residential tenants;
+23
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0275
+Working Draft
+0.4
+1 Section 2. The public service commission shall
+2 promulgate all rules necessary to implement this act.
+3
+4 Section 3.
+5
+6 (a) Except as provided in subsection (b) of this
+7 section, this act is effective immediately upon completion
+8 of all acts necessary for a bill to become law as provided
+9 by Article 4, Section 8 of the Wyoming Constitution.
+10
+11 (b) Section 1 of this act is effective July 1, 2027.
+12
+13 (END)
+3 [Bill Number]

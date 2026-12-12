@@ -1,0 +1,270 @@
+Title: 
+Official Title: 
+Source: versions - LSO v1.0
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Supplemental K-12 school facilities appropriations.
+Sponsored by: Select Committee on School Facilities
+A BILL
+for
+1 AN ACT relating to school building and facility projects;
+2 providing for appropriations for the remainder of the
+3 fiscal biennium commencing July 1, 2026 and ending June 30,
+4 2028; specifying conditions for expenditures; requiring
+5 reporting; and providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. 2026 Wyoming Session Laws, Chapter 39,
+10 Section 1(d), (f), (j)(i), (v) through (viii) and by
+11 creating new paragraphs (x) and (xi) is amended to read:
+12
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+1 Section 1.
+2
+3 (d) The amounts appropriated from the
+4 public school foundation program account under
+5 paragraphs (j)(ii), and (iv) and (x) of this
+6 section are for the period beginning July 1, 2026
+7 and ending June 30, 2028. Any unexpended,
+8 unobligated funds remaining from any of these
+9 appropriations shall revert to the public school
+10 foundation program account on June 30, 2028,
+11 unless otherwise provided by law.
+12
+13 (f) An estimated schedule for deploying
+14 projects funded by amounts appropriated under
+15 subsection (j) of this section, as adopted by the
+16 school facilities commission and as contained
+17 within the 2027-2028 biennial budget, inclusive
+18 of the supplemental budget request, submitted by
+19 the commission under W.S. 21-15-119, shall be
+20 used by the state construction department to the
+21 extent practicable to guide expenditure of
+22 appropriated funds. The estimated schedule shall
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+1 be based upon information, processes, events and
+2 expenditures and shall not be binding upon the
+3 state construction department or the school
+4 facilities commission.
+5
+6 (j) For K-12 school facility projects, the
+7 following amounts are appropriated from the
+8 public school foundation program account to the
+9 school facilities commission for the following
+10 purposes:
+11
+12 (i) For component level major
+13 maintenance projects, thirty-one million six
+14 hundred sixty-one thousand three hundred
+15 twenty-two dollars ($31,661,322.00) sixty million
+16 forty-eight thousand one hundred two dollars
+17 ($60,048,102.00). The school facilities
+18 commission may modify prioritization of projects
+19 contained in this paragraph to optimize
+20 efficiency or based on project readiness.
+21 Expenditure of funds appropriated by this
+22 paragraph shall be subject to the following
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+1 prescribed maximum amounts:
+2
+3 School Maximum
+4 Priority District Project Amount
+5
+6 04-01 Big Horn #3 High School $828,878*
+7 04-02 Johnson #1 High School $3,137,677*
+8 04-03 Sheridan #2 Junior High School $2,593,497*
+9 04-04 Laramie #2 Administration Building $114,196*
+10 04-05 Fremont #14 Middle School $1,456,696*
+11 04-06 Hot Springs #1 Elementary School $948,168*
+12 04-07 Converse #2 Junior High/High School $1,756,228*
+13 04-08 Big Horn #1 Elementary School $173,963*
+14 04-09 Crook #1 K-12 School $610,461*
+15 04-10 Carbon #1 Middle School $1,880,657*
+16 04-11 Sublette #1 High School $1,878,241*
+17 04-12 Weston #7 High School $833,192*
+18 04-13 Washakie #1 Middle School $1,799,497*
+19 04-14 Lincoln #1 Elementary School $3,296,500*
+20 04-15 Weston #1 High School $4,703,382*
+21 04-16 Big Horn #2 High School $1,988,099*
+22 04-17 Carbon #2 Junior High/High School $808,866*
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+1 04-18 Fremont #6 Middle School $244,378*
+2 04-19 Park #16 K-12 School $2,608,746*
+3 04-20 Big Horn #3 Elementary School $ 531,164*
+4 04-21 Johnson #1 K-12 School $ 1,428,703*
+5 04-22 Fremont #14 Middle School $ 1,287,903*
+6 04-23 Fremont #6 Elementary School $225,147.00*
+7 04-24 Weston #7 High School $2,541,446.00*
+8 04-25 Sublette #9 High School $3,407,478.00*
+9 04-26 Converse #2 Elementary School $7,135,564.00*
+10 04-27 Big Horn #3 Elementary School $623,250.00*
+11 04-28 Sheridan #2 High School $4,251,291.00*
+12 04-29 Lincoln #2 High School $3,362,500.00*
+13 04-30 Johnson #1 Elementary School $1,458,496.00*
+14 04-31 Fremont #1 Elementary School $886,719.00*
+15 04-32 Uinta #1 Elementary School $3,228,000.00*
+16 04-33 Washakie #1 Elementary School $1,266,889.00*
+17 04-34 Converse #1 High School $5,918,000.00*
+18 04-35 Crook #1 Secondary School $701,500.00*
+19 04-36 Fremont #25 Elementary School $1,266,889.00*
+20
+21 (v) For design of school building and
+22 facility projects, fifteen million seven hundred
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+1 thirty-nine thousand eight hundred fifty-five
+2 dollars ($15,739,855.00) twenty-three million
+3 three hundred four thousand one hundred
+4 sixty-eight dollars ($23,304,168.00), subject to
+5 the following prescribed maximum amounts:
+6
+7 School Maximum
+8 Priority District Project Amount
+9
+10 09-01 Teton #1 High School $2,809,810*
+11 09-02 Crook #1 Secondary School $1,710,957
+12 09-03 Laramie #1 High School $4,346,602
+13 09-04 Laramie #1 Elementary School $3,675,736
+14 09-05 Fremont #25 Elementary School $3,196,750
+15 09-06 Fremont #25 Alternative School $1,419,962*
+16 09-07 Niobrara #1 Elementary School $1,173,401*
+17 09-08 Converse #1 Elementary School $4,970,950*
+18 Total $15,739,855
+19 $23,304,168
+20
+21 (vi) For construction of school
+22 building and facility projects, seventy-seven
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+1 million three hundred fifty-nine thousand seven
+2 hundred thirty-one dollars ($77,359,731.00)
+3 ninety-nine million three hundred twenty thousand
+4 five hundred sixty-eight dollars
+5 ($99,320,568.00), subject to the following
+6 prescribed maximum amounts:
+7
+8 School Maximum
+9 Priority District Project Amount
+10
+11 10-01 Crook #1 Secondary School $12,632,827
+12 10-02 Laramie #1 Elementary School $1,494,000
+13 10-03 Laramie #1 Elementary School $33,298,901
+14 10-04 Fremont #25 Elementary School $29,934,003
+15 10-05 Carbon #1 Elementary School $2,415,887*
+16 10-06 Fremont #25 Alternative School $9,886,125*
+17 10-07 Niobrara #1 Elementary School $9,658,825*
+18 Total $77,359,731
+19 $99,320,568
+20
+21 (vii) For demolition projects, two
+22 million six hundred twenty thousand six hundred
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+1 seventy dollars ($2,620,670.00) nine million six
+2 hundred twenty-three thousand three hundred
+3 seventy dollars ($9,623,370.00), subject to the
+4 following prescribed maximum amounts:
+5
+6 School Maximum
+7 Priority District Project Amount
+8
+9 11-01 Laramie #1 Elementary School $1,286,510*
+10 11-02 Albany #1 Elementary School $500,000
+11 11-03 Laramie #1 Elementary School $834,160
+12 11-04 Fremont #25 Elementary School $2,824,428*
+13 11-05 Albany #1 Athletic Stadium $1,382,253*
+14 11-06 Fremont+ #1 Elementary School $2,796,019*
+15 Total $2,620,670
+16 $9,623,370
+17
+18 (viii) For unanticipated costs
+19 associated with the projects funded under
+20 paragraphs (j)(i), and (v) through (vii), and (x)
+21 of this section, (priority 12-01), seven million
+22 six hundred forty-two thousand eight hundred
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+1 ninety-five dollars ($7,642,895.00) eleven
+2 million five hundred ninety-seven thousand seven
+3 hundred seventy-three dollars ($11,597,773.00).
+4
+5 (x) For professional consulting
+6 expertise and other administrative costs to
+7 conduct most cost effective remedy studies, one
+8 million dollars ($1,000,000.00):
+9
+10 (xi) For the acquisition of land for
+11 future K-12 school building and facility needs,
+12 two hundred ninety-five thousand dollars
+13 ($295,000.00). Notwithstanding any other
+14 provision of the law, the funds appropriated
+15 under this paragraph shall be separately
+16 accounted for and the appropriation shall remain
+17 in effect and shall not lapse or revert at the
+18 end of the fiscal period except upon further
+19 legislative action.
+20
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0169
+Committee Formal
+Draft
+1.0
+1 Section 2. This act is effective immediately
+2 upon completion of all acts necessary for a bill to
+3 become law as provided by Article 4, Section 8 of the
+4 Wyoming Constitution.
+5
+6 (END)
+10 [Bill Number]

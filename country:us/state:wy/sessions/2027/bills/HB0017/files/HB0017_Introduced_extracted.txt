@@ -1,0 +1,887 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0162
+HOUSE BILL NO. HB0017
+Misdemeanor criminal offenses-fine amount.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; amending the fine
+2 amount for specified misdemeanor offenses in the Wyoming
+3 Criminal Code; amending the fine amount for misdemeanor
+4 offenses for which a penalty is not prescribed by law; and
+5 providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 6-2-319(c), 6-2-320(c), 6-2-501(c),
+10 (d) and (h), 6-2-506(d), 6-2-508(c), 6-2-510(b)(i) and
+11 (ii)(intro), 6-2-511(b)(i), 6-3-104(b), 6-3-105(a)(intro),
+12 6-3-106, 6-3-107, 6-3-201(b)(i), 6-3-202(b), 6-3-204(c),
+13 6-3-302(c), 6-3-303(b), 6-3-306, 6-3-503(a)(i),
+14 6-3-506(b)(i), 6-3-602(c)(intro), 6-3-605(a)(intro) and
+15 (b), 6-3-607(b)(iii), 6-3-608(a), 6-3-610, 6-3-611,
+16 6-3-614(c)(i) and (ii), 6-3-702(b)(i), 6-3-802(b)(i),
+1 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 6-3-901(c)(i), 6-3-1004(a), 6-4-101(b), 6-4-102,
+2 6-4-201(c), 6-4-304(a)(intro), 6-4-305(f)(ii), 6-4-402(e),
+3 6-4-403(h), 6-4-404(a), 6-4-406(c), 6-4-501(a), 6-5-105(d),
+4 6-5-107(b), 6-5-114, 6-5-118(b), 6-5-202(b)(ii)(intro),
+5 6-5-205, 6-5-210(a)(i), 6-5-212(a), 6-5-306(a)(intro),
+6 6-5-307, 6-5-309(a), 6-6-101, 6-6-102(b), 6-6-104(c),
+7 6-6-105, 6-6-209, 6-6-305, 6-7-102(a), 6-8-102(c),
+8 6-8-104(a)(intro), 6-9-101(b), 6-9-102(b), 6-9-202,
+9 6-9-203(d) and 6-10-103 are amended to read:
+10
+11 6-2-319. Names not to be released; restrictions on
+12 disclosures or publication of information; violations;
+13 penalties.
+14
+15 (c) Any person who willfully violates subsection (a)
+16 of this section is guilty of a misdemeanor and upon
+17 conviction shall be fined not more than seven hundred fifty
+18 dollars ($750.00) one thousand dollars ($1,000.00) or be
+19 imprisoned in the county jail not more than ninety (90)
+20 days, or both.
+21
+2 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 6-2-320. Prohibited access to school facilities and
+2 child care facilities by adult sex offenders; exceptions;
+3 penalties; definitions.
+4
+5 (c) Any person who violates the provisions of
+6 subsection (a) of this section is guilty of a misdemeanor
+7 and upon conviction, shall be punished by imprisonment for
+8 not more than six (6) months, a fine of not more than seven
+9 hundred fifty dollars ($750.00) one thousand dollars
+10 ($1,000.00), or both.
+11
+12 6-2-501. Simple assault; battery; penalties.
+13
+14 (c) Simple assault is a misdemeanor punishable by a
+15 fine of not more than seven hundred fifty dollars ($750.00)
+16 one thousand dollars ($1,000.00).
+17
+18 (d) Battery is a misdemeanor punishable by
+19 imprisonment for not more than six (6) months, a fine of
+20 not more than seven hundred fifty dollars ($750.00) one
+21 thousand dollars ($1,000.00), or both. Notwithstanding any
+22 other provision of law, the term of probation imposed by a
+23 judge under this subsection may exceed the maximum term of
+3 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 imprisonment established for the offense under this
+2 subsection provided the term of probation, together with
+3 any extension thereof, shall in no case exceed one (1)
+4 year.
+5
+6 (h) An unlawful contact under subsection (g) of this
+7 section is a misdemeanor punishable by imprisonment for not
+8 more than six (6) months, a fine of not more than seven
+9 hundred fifty dollars ($750.00) one thousand dollars
+10 ($1,000.00), or both.
+11
+12 6-2-506. Stalking; penalty.
+13
+14 (d) Except as provided under subsection (e) of this
+15 section, stalking is a misdemeanor punishable by
+16 imprisonment for not more than one (1) year, a fine of not
+17 more than seven hundred fifty dollars ($750.00) one
+18 thousand dollars ($1,000.00), or both. If a person
+19 sentenced under this subsection is placed on probation, the
+20 court may, notwithstanding any other provision of law,
+21 impose a term of probation exceeding the maximum one (1)
+22 year imprisonment, provided the term of probation,
+23 including extensions, shall not exceed three (3) years.
+4 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1
+2 6-2-508. Assault and battery on corrections or
+3 detention officer; penalties; definitions.
+4
+5 (c) A violation of subsection (a) of this section is
+6 a misdemeanor punishable by a fine of not more than seven
+7 hundred fifty dollars ($750.00) one thousand dollars
+8 ($1,000.00), imprisonment for not more than six (6) months,
+9 or both.
+10
+11 6-2-510. Domestic assault.
+12
+13 (b) Domestic assault is punishable as follows:
+14
+15 (i) By imprisonment for not more than six (6)
+16 months, a fine of not more than seven hundred fifty dollars
+17 ($750.00) one thousand dollars ($1,000.00), or both;
+18
+19 (ii) By imprisonment for not more than one (1)
+20 year, a fine of not more than seven hundred fifty dollars
+21 ($750.00) one thousand dollars ($1,000.00), or both, if the
+22 person has previously been convicted of domestic assault or
+23 if the person has previously been convicted of the
+5 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 following or similar offense against another household
+2 member:
+3
+4 6-2-511. Domestic battery.
+5
+6 (b) Domestic battery is punishable as follows:
+7
+8 (i) By imprisonment for not more than six (6)
+9 months, a fine of not more than seven hundred fifty dollars
+10 ($750.00) one thousand dollars ($1,000.00), or both;
+11
+12 6-3-104. Arson; fourth degree; penalties.
+13
+14 (b) Fourth-degree arson is a misdemeanor punishable
+15 by imprisonment for not more than one (1) year, a fine of
+16 not more than seven hundred fifty dollars ($750.00) one
+17 thousand dollars ($1,000.00), or both.
+18
+19 6-3-105. Negligently burning grounds; penalties.
+20
+21 (a) A person is guilty of a misdemeanor punishable by
+22 imprisonment for not more than six (6) months, a fine of
+23 not more than seven hundred fifty dollars ($750.00) one
+6 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 thousand dollars ($1,000.00), or both, if he, without
+2 permission of the owner and acting with criminal
+3 negligence:
+4
+5 6-3-106. Failure to extinguish or contain fire
+6 outside; penalty.
+7
+8 A person is guilty of a misdemeanor punishable by a fine of
+9 not more than seven hundred fifty dollars ($750.00) one
+10 thousand dollars ($1,000.00) if he, outside of normal
+11 agronomic or forestry practices, lights a fire outdoors and
+12 leaves the vicinity of the fire without extinguishing it or
+13 containing it so it does not spread or conditions are such
+14 that the fire is not reasonably likely to spread.
+15
+16 6-3-107. Throwing burning substance from vehicle;
+17 penalties.
+18
+19 A person who throws a burning substance from a vehicle is
+20 guilty of a misdemeanor punishable by imprisonment for not
+21 more than six (6) months, a fine of not more than seven
+22 hundred fifty dollars ($750.00) one thousand dollars
+23 ($1,000.00), or both.
+7 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1
+2 6-3-201. Property destruction and defacement;
+3 grading; penalties; aggregated costs or values.
+4
+5 (b) Property destruction and defacement is:
+6
+7 (i) Except as provided in paragraph (iv) of this
+8 subsection, a misdemeanor punishable by imprisonment for
+9 not more than six (6) months, a fine of not more than seven
+10 hundred fifty dollars ($750.00) one thousand dollars
+11 ($1,000.00), or both, if the cost of restoring injured
+12 property or the value of the property if destroyed is less
+13 than one thousand dollars ($1,000.00);
+14
+15 6-3-202. Altering landmarks; penalties.
+16
+17 (b) Altering landmarks is a misdemeanor punishable by
+18 imprisonment for not more than six (6) months, a fine of
+19 not more than seven hundred fifty dollars ($750.00) one
+20 thousand dollars ($1,000.00), or both.
+21
+22 6-3-204. Littering; penalties.
+23
+8 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 (c) Littering is a misdemeanor punishable by
+2 imprisonment for not more than six (6) months, a fine of
+3 not more than seven hundred fifty dollars ($750.00) one
+4 thousand dollars ($1,000.00), or both. Littering, involving
+5 the disposal of a container with body fluids along a
+6 highway right of way, is a misdemeanor punishable by
+7 imprisonment for not more than nine (9) months, a fine of
+8 not more than one thousand dollars ($1,000.00), or both.
+9 The court may suspend all or a part of a sentence imposed
+10 under this section and require the person convicted of
+11 littering to perform up to forty (40) hours of labor in the
+12 form of cleaning litter debris from public roads, parks or
+13 other public areas or facilities.
+14
+15 6-3-302. Criminal entry; penalties; affirmative
+16 defenses.
+17
+18 (c) Criminal entry is a misdemeanor punishable by
+19 imprisonment for not more than six (6) months, a fine of
+20 not more than seven hundred fifty dollars ($750.00) one
+21 thousand dollars ($1,000.00), or both.
+22
+23 6-3-303. Criminal trespass; penalties.
+9 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1
+2 (b) Criminal trespass is a misdemeanor punishable by
+3 imprisonment for not more than six (6) months, a fine of
+4 not more than seven hundred fifty dollars ($750.00) one
+5 thousand dollars ($1,000.00), or both.
+6
+7 6-3-306. Forcible entry or detainer; penalty.
+8
+9 A person is guilty of a misdemeanor punishable by a fine of
+10 not more than seven hundred fifty dollars ($750.00) one
+11 thousand dollars ($1,000.00), if he violently takes or
+12 keeps possession of land without authority of law.
+13
+14 6-3-503. Crimes against computer equipment or
+15 supplies; interruption or impairment of governmental
+16 operations or public services; penalties.
+17
+18 (a) A person commits a crime against computer
+19 equipment or supplies if he knowingly and without
+20 authorization, modifies equipment or supplies used or
+21 intended to be used in a computer, computer system or
+22 computer network. A crime against computer equipment or
+23 supplies is:
+10 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1
+2 (i) A misdemeanor punishable by imprisonment for
+3 not more than six (6) months, a fine of not more than seven
+4 hundred fifty dollars ($750.00) one thousand dollars
+5 ($1,000.00), or both, except as provided in paragraph (ii)
+6 of this subsection;
+7
+8 6-3-506. Computer trespass; penalties.
+9
+10 (b) A computer trespass is:
+11
+12 (i) A misdemeanor punishable by imprisonment for
+13 not more than six (6) months, a fine of not more than seven
+14 hundred fifty dollars ($750.00) one thousand dollars
+15 ($1,000.00), or both, if the resulting damages are less
+16 than ten thousand dollars ($10,000.00);
+17
+18 6-3-602. Forgery; penalties.
+19
+20 (c) Forgery is a misdemeanor punishable by
+21 imprisonment for not more than six (6) months, a fine of
+22 not more than seven hundred fifty dollars ($750.00) one
+23 thousand dollars ($1,000.00), or both, if the writing is a:
+11 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1
+2 6-3-605. Operation of coin machine by slug or without
+3 required legal tender; manufacture or distribution of
+4 slugs; penalties; "slug" defined.
+5
+6 (a) A person is guilty of a misdemeanor punishable by
+7 imprisonment for not more than six (6) months, a fine of
+8 not more than seven hundred fifty dollars ($750.00) one
+9 thousand dollars ($1,000.00), or both, if knowingly and
+10 without authorization, he:
+11
+12 (b) A person is guilty of a misdemeanor punishable by
+13 imprisonment for not more than six (6) months, a fine of
+14 not more than seven hundred fifty dollars ($750.00) one
+15 thousand dollars ($1,000.00), or both, if he manufactures
+16 or distributes slugs knowing or reasonably believing they
+17 will be used for fraudulent or unlawful purposes.
+18
+19 6-3-607. Defrauding creditors; penalties.
+20
+21 (b) Defrauding creditors is:
+22
+12 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 (iii) A misdemeanor punishable by imprisonment
+2 for not more than six (6) months, a fine of not more than
+3 seven hundred fifty dollars ($750.00) one thousand dollars
+4 ($1,000.00), or both, if the mortgagee's or secured party's
+5 interest is of a value of less than one thousand dollars
+6 ($1,000.00).
+7
+8 6-3-608. Fraudulent use of materials; fraudulent
+9 obtaining of money by contractor; penalties.
+10
+11 (a) A contractor or subcontractor who purchases
+12 materials on credit and represents that they will be used
+13 in a designated building or improvement and who knowingly
+14 and with intent to defraud the seller uses the materials or
+15 allows them to be used in a building or improvement other
+16 than the one designated is guilty of a misdemeanor
+17 punishable by imprisonment for not more than six (6)
+18 months, a fine of not more than seven hundred fifty dollars
+19 ($750.00) one thousand dollars ($1,000.00), or both.
+20
+21 6-3-610. Mislabeling merchandise; penalty.
+22
+13 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 A person commits a misdemeanor punishable by a fine of not
+2 more than seven hundred fifty dollars ($750.00) one
+3 thousand dollars ($1,000.00) if, with intent to promote the
+4 purchase or sale of a commodity, he knowingly brands,
+5 labels, stamps or marks the commodity in a false,
+6 misleading or deceptive manner.
+7
+8 6-3-611. False, misleading or deceptive advertising;
+9 penalty.
+10
+11 A person who disseminates to the public an advertisement
+12 which he knows is false, misleading or deceptive, with
+13 intent to promote the purchase or sale of property or the
+14 acceptance of employment, is guilty of a misdemeanor
+15 punishable by a fine of not more than seven hundred fifty
+16 dollars ($750.00) one thousand dollars ($1,000.00).
+17
+18 6-3-614. Defrauding drug and alcohol screening tests;
+19 penalties.
+20
+21 (c) A person who violates any provision of subsection
+22 (a) of this section is guilty of:
+23
+14 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 (i) A misdemeanor for a first offense and, upon
+2 conviction, shall be subject to imprisonment for not more
+3 than six (6) months, a fine of not more than seven hundred
+4 fifty dollars ($750.00) one thousand dollars ($1,000.00),
+5 or both;
+6
+7 (ii) A misdemeanor for a second or subsequent
+8 offense and, upon conviction, shall be subject to
+9 imprisonment for not less than seven (7) days nor more than
+10 six (6) months, a fine of not more than seven hundred fifty
+11 dollars ($750.00) one thousand dollars ($1,000.00), or
+12 both.
+13
+14 6-3-702. Fraud by check; penalties.
+15
+16 (b) Fraud by check is:
+17
+18 (i) A misdemeanor punishable by imprisonment for
+19 not more than six (6) months, a fine of not more than seven
+20 hundred fifty dollars ($750.00) one thousand dollars
+21 ($1,000.00), or both, if the fraudulent check was for a sum
+22 of less than one thousand dollars ($1,000.00); or
+23
+15 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 6-3-802. Unlawful use of credit card, charge card or
+2 debit card; penalties.
+3
+4 (b) Unlawful use of a credit card, charge card or
+5 debit card is:
+6
+7 (i) A misdemeanor punishable by imprisonment for
+8 not more than six (6) months, a fine of not more than seven
+9 hundred fifty dollars ($750.00) one thousand dollars
+10 ($1,000.00), or both, if the value of the property or
+11 services purchased or obtained is less than one thousand
+12 dollars ($1,000.00); or
+13
+14 6-3-901. Unauthorized use of personal identifying
+15 information; penalties; restitution.
+16
+17 (c) Theft of identity is:
+18
+19 (i) A misdemeanor punishable by imprisonment for
+20 not more than six (6) months, a fine of not more than seven
+21 hundred fifty dollars ($750.00) one thousand dollars
+22 ($1,000.00), or both, if no economic benefit was gained or
+23 was attempted to be gained, or if an economic benefit of
+16 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 less than one thousand dollars ($1,000.00) was gained or
+2 was attempted to be gained by the defendant; or
+3
+4 6-3-1004. Penalties; misdemeanor offenses.
+5
+6 (a) A first offense of cruelty to animals or of a
+7 violation of W.S. 6-3-1003 is a misdemeanor punishable by
+8 imprisonment for not more than six (6) months, a fine of
+9 not more than seven hundred fifty dollars ($750.00) one
+10 thousand dollars ($1,000.00), or both.
+11
+12 6-4-101. Prostitution; definitions; penalties.
+13
+14 (b) Except as provided in W.S. 6-2-701 through
+15 6-2-710, a person who knowingly or intentionally performs
+16 or permits, or offers or agrees to perform or permit an act
+17 of sexual intrusion, as defined by W.S. 6-2-301(a)(vii), or
+18 an act of sexual contact, as defined by paragraph (a)(ii)
+19 of this section, for money or other property commits
+20 prostitution which is a misdemeanor punishable by
+21 imprisonment for not more than six (6) months, a fine of
+22 not more than seven hundred fifty dollars ($750.00) one
+23 thousand dollars ($1,000.00), or both.
+17 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1
+2 6-4-102. Soliciting an act of prostitution;
+3 penalties.
+4
+5 Except as provided in W.S. 6-2-701 through 6-2-710, a
+6 person is guilty of soliciting an act of prostitution if,
+7 with the intent that an act of sexual intrusion as defined
+8 by W.S. 6-2-301(a)(vii) or an act of sexual contact as
+9 defined by W.S. 6-4-101(a)(ii) be committed, that person
+10 knowingly or intentionally pays, or offers or agrees to pay
+11 money or other property to another person under
+12 circumstances strongly corroborative of the intention that
+13 an act of prostitution be committed. Soliciting an act of
+14 prostitution is a misdemeanor punishable by imprisonment
+15 for not more than six (6) months, a fine of not more than
+16 seven hundred fifty dollars ($750.00) one thousand dollars
+17 ($1,000.00), or both.
+18
+19 6-4-201. Public indecency; exception; penalties.
+20
+21 (c) Public indecency is a misdemeanor punishable by
+22 imprisonment for not more than six (6) months, a fine of
+18 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 not more than seven hundred fifty dollars ($750.00) one
+2 thousand dollars ($1,000.00), or both.
+3
+4 6-4-304. Voyeurism; penalties.
+5
+6 (a) Except as otherwise provided in this section, a
+7 person is guilty of a misdemeanor punishable by
+8 imprisonment for not more than six (6) months, a fine of
+9 not more than seven hundred fifty dollars ($750.00) one
+10 thousand dollars ($1,000.00), or both, if he, without the
+11 consent of the person being viewed, commits the crime of
+12 voyeurism by looking or viewing in a clandestine,
+13 surreptitious, prying or secretive nature into or within an
+14 area where the person being viewed has a reasonable
+15 expectation of privacy, including, but not limited to:
+16
+17 6-4-305. Dissemination or possession of a nude image
+18 of a minor by a minor; definitions; penalties.
+19
+20 (f) A minor convicted of violating subsection (c) or
+21 (d) of this section is guilty of a misdemeanor punishable
+22 by:
+23
+19 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 (ii) For a violation of subsection (d) of this
+2 section, a fine of not more than seven hundred fifty
+3 dollars ($750.00) one thousand dollars ($1,000.00),
+4 imprisonment in a juvenile detention facility for not more
+5 than six (6) months, or both.
+6
+7 6-4-402. Incest; penalties; disclosure or publication
+8 of identifying information; "minor victim".
+9
+10 (e) Any person who willfully violates subsection (c)
+11 or (d) of this section or who willfully neglects or refuses
+12 to obey any court order made pursuant thereto is guilty of
+13 contempt and, upon conviction, shall be fined not more than
+14 seven hundred fifty dollars ($750.00) one thousand dollars
+15 ($1,000.00) or be imprisoned in the county jail not more
+16 than ninety (90) days, or both.
+17
+18 6-4-403. Abandoning or endangering children;
+19 penalties; "child"; disclosure or publication of
+20 identifying information; "minor victim".
+21
+22 (h) Any person who willfully violates subsection (f)
+23 or (g) of this section or who willfully neglects or refuses
+20 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 to obey any court order made pursuant thereto is guilty of
+2 contempt and, upon conviction, shall be fined not more than
+3 seven hundred fifty dollars ($750.00) one thousand dollars
+4 ($1,000.00) or be imprisoned in the county jail not more
+5 than ninety (90) days, or both.
+6
+7 6-4-404. Violation of domestic violence order of
+8 protection; penalty.
+9
+10 (a) Any person who willfully violates a protection
+11 order issued pursuant to W.S. 35-21-104 or 35-21-105 or
+12 valid injunction or order for protection against domestic
+13 violence as defined in W.S. 35-21-109(a), is guilty of a
+14 misdemeanor punishable by imprisonment for not more than
+15 six (6) months, a fine of not more than seven hundred fifty
+16 dollars ($750.00) one thousand dollars ($1,000.00), or
+17 both.
+18
+19 6-4-406. Permitting house parties where minors are
+20 present; exceptions; penalties.
+21
+22 (c) Any person violating any provision of this
+23 section is guilty of a misdemeanor and, upon conviction,
+21 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 shall be punished by imprisonment for not more than six (6)
+2 months, a fine of not more than seven hundred fifty dollars
+3 ($750.00) one thousand dollars ($1,000.00), or both.
+4
+5 6-4-501. Opening graves and removing bodies; penalty;
+6 exception.
+7
+8 (a) A person who opens a grave or tomb and removes a
+9 body or remains of a deceased person for any purpose
+10 without the knowledge and consent of near relations of the
+11 deceased commits a misdemeanor punishable by a fine of not
+12 more than seven hundred fifty dollars ($750.00) one
+13 thousand dollars ($1,000.00).
+14
+15 6-5-105. Unlawful designation of provider of services
+16 or goods; penalties; affirmative defense.
+17
+18 (d) A violation of this section is a misdemeanor
+19 punishable by imprisonment for not more than six (6)
+20 months, a fine of not more than seven hundred fifty dollars
+21 ($750.00) one thousand dollars ($1,000.00), or both.
+22
+23 6-5-107. Official misconduct; penalties.
+22 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1
+2 (b) A public officer commits a misdemeanor punishable
+3 by a fine of not more than seven hundred fifty dollars
+4 ($750.00) one thousand dollars ($1,000.00) if he
+5 intentionally fails to perform a duty in the manner and
+6 within the time prescribed by law.
+7
+8 6-5-114. Notarial officers; issuance of certificate
+9 without proper acknowledgment; penalties.
+10
+11 A notarial officer commits a misdemeanor punishable by
+12 imprisonment for not more than six (6) months, a fine of
+13 not more than seven hundred fifty dollars ($750.00) one
+14 thousand dollars ($1,000.00), or both, if he signs and
+15 affixes his stamp to a certificate of acknowledgment when
+16 the party executing the instrument has not first
+17 acknowledged the execution of the instrument in the
+18 presence of, as defined in W.S. 32-3-102(a)(iii), the
+19 notarial officer, if by law the instrument is required to
+20 be recorded or filed and cannot be filed without a
+21 certificate of acknowledgment signed and sealed by a
+22 notarial officer.
+23
+23 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 6-5-118. Conflict of interest; public investments;
+2 disclosure required; penalty; definitions.
+3
+4 (b) A violation of subsection (a) of this section is
+5 a misdemeanor punishable by imprisonment for not more than
+6 six (6) months, a fine of not more than seven hundred fifty
+7 dollars ($750.00) one thousand dollars ($1,000.00), or
+8 both.
+9
+10 6-5-202. Accessory after the fact; penalties.
+11
+12 (b) An accessory after the fact commits:
+13
+14 (ii) A misdemeanor punishable by imprisonment
+15 for not more than six (6) months, a fine of not more than
+16 seven hundred fifty dollars ($750.00) one thousand dollars
+17 ($1,000.00), or both, if:
+18
+19 6-5-205. Running manned roadblock; penalties.
+20
+21 A person commits a misdemeanor punishable by imprisonment
+22 for not more than six (6) months, a fine of not more than
+23 seven hundred fifty dollars ($750.00) one thousand dollars
+24 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 ($1,000.00), or both, if he proceeds or travels through a
+2 roadblock which is supervised by a uniformed peace officer
+3 without stopping and obeying the instructions of the peace
+4 officer.
+5
+6 6-5-210. False reporting to authorities; penalties.
+7
+8 (a) A person who knowingly reports falsely to a 911
+9 emergency reporting system, law enforcement agency or a
+10 fire department that:
+11
+12 (i) A crime has been committed is guilty of a
+13 misdemeanor punishable by imprisonment for not more than
+14 six (6) months, a fine of not more than seven hundred fifty
+15 dollars ($750.00) one thousand dollars ($1,000.00), or
+16 both;
+17
+18 6-5-212. Interference with emergency calls;
+19 interference with emergency reporting system.
+20
+21 (a) A person commits a misdemeanor punishable by
+22 imprisonment for not more than six (6) months, a fine of
+23 not more than seven hundred fifty dollars ($750.00) one
+25 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 thousand dollars ($1,000.00), or both, if he knowingly
+2 obstructs, prevents, hinders or otherwise interferes with
+3 the making or completion of a telephone call to a 911
+4 emergency reporting system or other telephone or radio
+5 communication by another person to any law enforcement
+6 agency to request protection or other assistance from the
+7 law enforcement agency or to report the commission of a
+8 crime.
+9
+10 6-5-306. Refusal to appear or testify; avoidance of
+11 service; penalties; summary proceedings for contempt.
+12
+13 (a) A person is guilty of a misdemeanor punishable by
+14 imprisonment for not more than six (6) months, a fine of
+15 not more than seven hundred fifty dollars ($750.00) one
+16 thousand dollars ($1,000.00), or both, if he:
+17
+18 6-5-307. Usurpation; penalties.
+19
+20 A person is guilty of usurpation if he falsely represents
+21 himself to be a public servant with the intent to induce
+22 anyone to submit to the pretended official authority or to
+23 act in reliance upon the pretense to his detriment.
+26 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 Usurpation is a misdemeanor punishable by imprisonment for
+2 not to exceed six (6) months, a fine of not more than seven
+3 hundred fifty dollars ($750.00) one thousand dollars
+4 ($1,000.00), or both.
+5
+6 6-5-309. Unlawful advertising or providing false
+7 documents for fraudulently conveying or leasing real
+8 property; penalties.
+9
+10 (a) Any person who, with the intent to detain or
+11 remain on real property or in a residential dwelling,
+12 knowingly presents to another person a false document
+13 purporting to be a valid lease agreement, deed or other
+14 instrument conveying real property rights shall be guilty
+15 of a misdemeanor punishable by imprisonment for not more
+16 than six (6) months, a fine not to exceed seven hundred
+17 fifty dollars ($750.00) one thousand dollars ($1,000.00),
+18 or both.
+19
+20 6-6-101. Fighting in public; penalties.
+21
+22 A person commits a misdemeanor punishable by imprisonment
+23 for not more than six (6) months, a fine of not more than
+27 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 seven hundred fifty dollars ($750.00) one thousand dollars
+2 ($1,000.00), or both, if, by agreement, he fights with one
+3 (1) or more persons in public.
+4
+5 6-6-102. Breach of the peace; penalties.
+6
+7 (b) Breach of the peace is a misdemeanor punishable
+8 by imprisonment for not more than six (6) months, a fine of
+9 not more than seven hundred fifty dollars ($750.00) one
+10 thousand dollars ($1,000.00), or both.
+11
+12 6-6-104. Unlawful automated telephone solicitation;
+13 exceptions; penalties.
+14
+15 (c) Any person violating subsection (a) of this
+16 section is guilty of a misdemeanor punishable by
+17 imprisonment for not more than six (6) months, a fine of
+18 not more than seven hundred fifty dollars ($750.00) one
+19 thousand dollars ($1,000.00), or both.
+20
+21 6-6-105. Unlawful protesting at a funeral; penalties.
+22
+28 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 A person commits a misdemeanor punishable by imprisonment
+2 for not more than six (6) months, a fine of not more than
+3 seven hundred fifty dollars ($750.00) one thousand dollars
+4 ($1,000.00), or both, if he protests, pickets, or otherwise
+5 causes a breach of the peace within nine hundred (900) feet
+6 of a cemetery, church, building or other facility at which
+7 a funeral or memorial service is being conducted, and if
+8 the protest, picket or other action occurs within one (1)
+9 hour prior to, during or within one (1) hour after the
+10 funeral or memorial service and the protest, picket, or
+11 breach of the peace is directed at the funeral or memorial
+12 service.
+13
+14 6-6-209. "Public nuisance" defined; maintenance
+15 thereof; penalty.
+16
+17 Every structure, boat or vehicle used and occupied as a
+18 house of ill fame, or for purposes of prostitution or
+19 gambling, or for the purpose of manufacture, possession,
+20 sale or disposition of intoxicating liquor or any
+21 controlled substance in violation of law shall be held and
+22 deemed a public nuisance. Any person owning, or having the
+23 control of the property, and knowingly leasing or
+29 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 subletting the property, in whole or in part, for the
+2 purpose of keeping a house or place of ill fame,
+3 prostitution or gambling, or for the purpose of
+4 manufacture, possession, sale or disposition of
+5 intoxicating liquor or any controlled substance in
+6 violation of law, or knowingly permitting the property to
+7 be used or occupied for that purpose, or using or occupying
+8 the property for that purpose, shall for every offense be
+9 fined not exceeding seven hundred fifty dollars ($750.00)
+10 one thousand dollars ($1,000.00) or be imprisoned in the
+11 county jail not to exceed six (6) months.
+12
+13 6-6-305. Penalties for violations of article.
+14
+15 Any person violating any provision of W.S. 6-6-301 through
+16 6-6-307 is guilty of a misdemeanor, and, upon conviction
+17 thereof, shall be punished by a fine of not more than seven
+18 hundred fifty dollars ($750.00) one thousand dollars
+19 ($1,000.00), or by imprisonment in the county jail for a
+20 period not to exceed sixty (60) days, or both.
+21
+22 6-7-102. Gambling; professional gambling; penalties.
+23
+30 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 (a) A person who engages in gambling commits a
+2 misdemeanor punishable by imprisonment for not more than
+3 six (6) months, a fine of not more than seven hundred fifty
+4 dollars ($750.00) one thousand dollars ($1,000.00), or
+5 both.
+6
+7 6-8-102. Use or possession of firearm by person
+8 convicted of certain felony and misdemeanor offenses;
+9 penalties; exception.
+10
+11 (c) Any person who has previously pleaded guilty to
+12 or been convicted of committing or attempting to commit a
+13 felony that is not a violent felony and has not been
+14 pardoned or has not had the person's rights restored
+15 pursuant to W.S. 7-13-105(a) or (f) or the laws of the
+16 jurisdiction in which the conviction was entered and who
+17 uses or knowingly possesses any firearm is guilty of a
+18 misdemeanor punishable by imprisonment for not more than
+19 six (6) months, a fine of not more than seven hundred fifty
+20 dollars ($750.00) one thousand dollars ($1,000.00), or
+21 both.
+22
+31 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 6-8-104. Wearing or carrying concealed weapons;
+2 penalties; exceptions; permits.
+3
+4 (a) A person who wears or carries a concealed deadly
+5 weapon is guilty of a misdemeanor punishable by a fine of
+6 not more than seven hundred fifty dollars ($750.00) one
+7 thousand dollars ($1,000.00), imprisonment in the county
+8 jail for not more than six (6) months, or both for a first
+9 offense, or a felony punishable by a fine of not more than
+10 two thousand dollars ($2,000.00), imprisonment for not more
+11 than two (2) years, or both, for a second or subsequent
+12 offense, unless:
+13
+14 6-9-101. Equal enjoyment of public accommodations and
+15 facilities; penalties.
+16
+17 (b) A person who intentionally violates this section
+18 commits a misdemeanor punishable by imprisonment for not
+19 more than six (6) months, a fine of not more than seven
+20 hundred fifty dollars ($750.00) one thousand dollars
+21 ($1,000.00), or both.
+22
+23 6-9-102. Discrimination prohibited; penalties.
+32 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1
+2 (b) A person who violates this section commits a
+3 misdemeanor punishable by imprisonment for not more than
+4 six (6) months, a fine of not more than seven hundred fifty
+5 dollars ($750.00) one thousand dollars ($1,000.00), or
+6 both.
+7
+8 6-9-202. Neglect to close fences; penalty.
+9
+10 A person is guilty of a misdemeanor punishable by a fine of
+11 not more than seven hundred fifty dollars ($750.00) one
+12 thousand dollars ($1,000.00) if he opens and neglects to
+13 close a gate or replace bars in a fence which crosses a
+14 private road or a river, stream or ditch.
+15
+16 6-9-203. Unlawful use of toxic substances; penalty.
+17
+18 (d) A violation of this section is punishable by
+19 imprisonment for not more than six (6) months, a fine of
+20 not more than seven hundred fifty dollars ($750.00) one
+21 thousand dollars ($1,000.00), or both.
+22
+33 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 6-10-103. Penalties for misdemeanors where not
+2 prescribed by statute; court automation fee; indigent civil
+3 legal services fee.
+4
+5 Unless a different penalty is prescribed by law, every
+6 crime declared to be a misdemeanor is punishable by
+7 imprisonment in the county jail for not more than six (6)
+8 months, a fine of not more than seven hundred fifty dollars
+9 ($750.00) one thousand dollars ($1,000.00), or both. The
+10 court shall impose a court automation fee of forty dollars
+11 ($40.00) in every criminal case wherein the defendant is
+12 found guilty, enters a plea of guilty or no contest or is
+13 placed on probation under W.S. 7-13-301. The fee shall be
+14 remitted as provided by W.S. 5-3-205. In addition to the
+15 court automation fee the court shall impose an indigent
+16 civil legal services fee of ten dollars ($10.00) in every
+17 criminal case wherein the defendant is found guilty, enters
+18 a plea of guilty or no contest or is placed on probation
+19 under W.S. 7-13-301. The indigent civil legal services fee
+20 shall be remitted as provided in W.S. 5-3-205(a)(ii).
+21
+34 HB0017
+
+2027 STATE OF WYOMING 27LSO-0162
+1 Section 2. This act is effective July 1, 2027.
+2
+3 (END)
+35 HB0017

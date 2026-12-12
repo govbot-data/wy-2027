@@ -1,0 +1,422 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.8
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+SENATE FILE NO.
+Utilities-electricity service exemptions.
+Sponsored by: Senator(s) Rothfuss
+A BILL
+for
+1 AN ACT relating to public utilities; excluding specified
+2 electricity generators from regulation as a public utility;
+3 specifying conditions and requirements to qualify for the
+4 exemptions; requiring customers of specified and exempted
+5 electricity generators to first offer a right of refusal to
+6 electric utilities as specified; making conforming
+7 amendments; specifying applicability; authorizing
+8 rulemaking; and providing for an effective date.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 Section 1. W.S. 37-1-108 is created to read:
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1 37-1-108. Exemptions from regulation as a public
+2 utility; requirements and conditions.
+3
+4 (a) Notwithstanding W.S. 37-2-205, the sale or
+5 provision of electricity by an electricity producer to one
+6 (1) or more nonresidential electricity customers shall be
+7 exempt from regulation as a public utility, subject to all
+8 of the following:
+9
+10 (i) The sale or provision of electricity shall be
+11 made pursuant to a contract or other agreement between the
+12 electricity producer and nonresidential electricity
+13 customer;
+14
+15 (ii) The electricity sold or provided under the
+16 contract or agreement shall be delivered without the use of
+17 the transmission, distribution or delivery facilities or
+18 any other services of a public utility for the delivery of
+19 that electricity;
+20
+21 (iii) The aggregate electric demand of all
+22 customers served under the contract or agreement shall be
+23 not less than five (5) megawatts;
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1
+2 (iv) The electricity sold or provided under the
+3 contract or agreement shall not be offered to the public
+4 and shall not be resold to or for the public;
+5
+6 (v) Costs incurred as a result of the sale or
+7 provision of electricity shall not be recovered from
+8 customers that are not parties to the contract or
+9 agreement;
+10
+11 (vi) The exemption specified in this subsection
+12 shall apply only to the sale or provision of electricity
+13 specified in this subsection and shall not alter the
+14 regulation of any separate service, facility, rate, tariff
+15 or cost recovery of a public utility;
+16
+17 (vii) No electricity producer shall lose the
+18 exemption specified in this subsection solely because:
+19
+20 (A) The electricity producer sells
+21 electricity, electric capacity, ancillary services,
+22 environmental attributes, excess generation or other
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1 related products or services to a public utility, wholesale
+2 purchaser, market participant or other lawful purchaser; or
+3
+4 (B) The electricity producer, nonresidential
+5 electricity customer or another party to the contract or
+6 agreement takes or has the ability or option to take
+7 backup, standby, supplemental or other electric service
+8 pursuant to a tariff, contract or other agreement. Any
+9 electric service specified in this subparagraph shall
+10 remain subject to regulation by the commission.
+11
+12 (viii) No public utility or electricity producer
+13 shall be obligated to hold electricity or electric capacity
+14 in reserve or to furnish standby, backup, supplemental or
+15 replacement electric service with respect to electricity
+16 sold or provided under a contract or agreement under this
+17 subsection, except subject to a tariff, contract or other
+18 agreement. Nothing in this paragraph shall be construed to
+19 alter any obligation of a public utility to provide
+20 electric service to a nonresidential electricity customer
+21 for electric load that is not served under the contract or
+22 agreement;
+23
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1 (ix) Nothing in this subsection shall be
+2 construed to limit or prohibit an electricity producer
+3 utilizing the exemption under this subsection from any
+4 other sales of electricity made pursuant to this title and
+5 the rules of the commission, including separate
+6 interconnections for the sale of surplus electricity or
+7 electric capacity;
+8
+9 (x) For purposes of this subsection, references
+10 to "public utility" shall include cooperative electric
+11 utilities as defined by W.S. 37-17-101(a)(i).
+12
+13 (b) As a separate exemption from the exemption in
+14 subsection (a) of this section and notwithstanding W.S. 37-
+15 2-205, the sale or provision of electricity by any person,
+16 including a public utility or electricity producer, to one
+17 (1) or more nonresidential electricity customers shall be
+18 exempt from regulation as a public utility, subject to all
+19 of the following:
+20
+21 (i) The sale or provision of electricity under
+22 this subsection shall be made pursuant to a contract or
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1 other agreement between the person and the nonresidential
+2 electricity customer;
+3
+4 (ii) Before electricity is sold or provided under
+5 a contract or agreement under this subsection, the public
+6 utility, or all relevant public utilities if the service
+7 area is served by more than one (1) public utility, shall
+8 be provided with a right of first refusal to sell or
+9 provide the electricity subject to the contract or
+10 agreement entered into under this subsection, in accordance
+11 with all of the following:
+12
+13 (A) Not less than six (6) months before
+14 entering into a contract or agreement for the sale or
+15 provision of electricity under this subsection, the
+16 nonresidential electricity customer shall provide notice in
+17 writing to the public utility holding a certificate of
+18 public convenience and necessity for the location at which
+19 electricity under the contract will be sold or provided.
+20 The notice shall include, at a minimum, the location of the
+21 proposed service, the requested electric demand, the
+22 requested date for commencing service and any other
+23 material terms of the electric service requested, including
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1 whether the service may be interruptible, curtailment
+2 rights and term length. The notice shall offer the public
+3 utility the option of providing the proposed electricity
+4 service to the nonresidential electricity customer;
+5
+6 (B) Not later than six (6) months after
+7 notice is provided to the public utility under subparagraph
+8 (A) of this paragraph, the public utility may exercise a
+9 right of first refusal by providing the nonresidential
+10 electricity customer a binding written offer to provide the
+11 requested electric service. The binding offer shall be made
+12 under any applicable tariff, large load service program,
+13 special contract, service agreement under W.S. 37-3-116,
+14 any other lawful rate mechanism of the public utility or,
+15 for public utilities not subject to commission rate
+16 regulation, a rate that is of general applicability to
+17 similarly situated customers approved by the board of
+18 directors. For purposes of this subparagraph, an offer from
+19 a public utility is a binding written offer if the offer is
+20 in writing, binds the public utility to providing the
+21 requested service by the date requested subject to
+22 subparagraph (C) of this paragraph, states the cost of the
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1 service to be provided and does not require recovery of
+2 costs from customers that are not parties to the agreement;
+3
+4 (C) A public utility providing a binding
+5 offer in writing under subparagraph (B) of this paragraph
+6 shall not be required to commit to providing electric
+7 service proposed under an agreement entered into under this
+8 subsection before one (1) year after receiving notice under
+9 subparagraph (A) of this paragraph;
+10
+11 (D) If the public utility does not provide a
+12 binding offer in writing under subparagraph (B) of this
+13 paragraph within six (6) months of receiving notice under
+14 subparagraph (A) of this paragraph, the public utility
+15 shall be deemed to have declined to exercise the right of
+16 first refusal, and the nonresidential electricity customer
+17 may take electric service in accordance with the contract
+18 or agreement entered into under this subsection;
+19
+20 (E) Not later than thirty (30) days after
+21 the end of the time specified in subparagraph (D) of this
+22 paragraph, the public utility may petition the commission
+23 for a determination that the provision of electricity under
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1 an agreement or contract entered into under this subsection
+2 is not exempt from regulation as a public utility because
+3 the public utility provided a binding written offer in
+4 accordance with this paragraph. The following shall apply
+5 to petitions specified in this subparagraph:
+6
+7 (I) Any petition filed under this
+8 subparagraph shall only request a determination as to
+9 whether the provision of service under this subsection is
+10 exempt from commission regulation and whether a binding
+11 written offer submitted by a public utility is valid under
+12 this paragraph. Nothing in this subparagraph shall be
+13 construed to authorize the commission to analyze or
+14 determine the viability of a public utility or, for public
+15 utilities not subject to commission rate regulation, the
+16 reasonableness of rates established by the board of
+17 directors;
+18
+19 (II) The commission shall render a
+20 decision on any petition filed under this subparagraph not
+21 later than ninety (90) days after the petition is filed. If
+22 the commission does not issue a determination within ninety
+23 (90) days, the exemption under this subsection shall apply;
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1
+2 (III) The nonresidential electricity
+3 customer may proceed with receiving electric service under
+4 this subsection during the pendency of a petition filed
+5 under this subparagraph, unless the commission orders
+6 otherwise;
+7
+8 (IV) The nonresidential electric
+9 customer, the electricity producer or the public utility
+10 may appeal a determination of the commission made under
+11 this subparagraph to the district court. The nonresidential
+12 electricity customer may proceed with receiving electric
+13 service under this subsection during the pendency of an
+14 appeal filed under this subdivision, unless the court
+15 orders otherwise;
+16
+17 (V) If no petition is filed within the
+18 time specified in this subparagraph, the provision of
+19 electricity under this subsection shall be deemed exempt
+20 from regulation and shall not be further challenged before
+21 the commission or any court of competent jurisdiction.
+22
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1 (F) If a person and nonresidential
+2 electricity customer enter into an agreement or contract
+3 after the public utility does not provide a binding offer
+4 in writing under subparagraph (B) of this paragraph, the
+5 public utility shall provide to the person selling or
+6 providing electricity under this subsection distribution
+7 delivery service, subject to any technical, safety, and
+8 reliability requirements established by the commission. The
+9 provision of any transmission service by a public utility
+10 under this subparagraph shall be subject to all applicable
+11 federal and state law and regulations. The rates charged
+12 for delivery under this subparagraph shall be based on a
+13 tariff or rate approved by the commission, a service
+14 agreement entered into under W.S. 37-3-116 or, for a public
+15 utility not subject to commission rate regulation, a rate
+16 that is of general applicability to similarly situated
+17 customers approved by the board of directors. For public
+18 utilities subject to regulation by the commission, the
+19 commission may set rates under a delivery tariff under this
+20 subsection in an amount sufficient for the public utility
+21 to recover the full cost of the distribution delivery
+22 service provided, including an appropriate contribution to
+23 account for shared system costs;
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1
+2 (G) For purposes of this paragraph:
+3
+4 (I) An indicative letter, nonbinding
+5 estimate or statement that service may be available subject
+6 to future approvals shall not constitute a binding written
+7 offer under this paragraph;
+8
+9 (II) If the electricity sold or
+10 provided under this subsection is in the service areas of
+11 more than one (1) public utility, the person seeking to
+12 sell or provide the electricity shall complete the process
+13 in this paragraph for each public utility.
+14
+15 (iii) The sale or provision of electricity under
+16 a contract or agreement entered into under this subsection
+17 shall be for not more than one (1) customer with electric
+18 demand of not less than five (5) megawatts;
+19
+20 (iv) The electricity sold or provided under the
+21 contract or agreement entered into under this subsection
+22 shall not be offered to the public and shall not be resold
+23 to or for the public;
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1
+2 (v) Costs incurred by the sale or provision of
+3 electricity shall not be recovered from customers that are
+4 not parties to the contract or agreement entered into in
+5 accordance with this subsection;
+6
+7 (vi) The exemption specified in this subsection
+8 shall apply only to the sale or provision of electricity
+9 specified in this subsection and shall not alter the
+10 regulation of any separate service, facility, rate, tariff
+11 or cost recovery of a public utility;
+12
+13 (vii) The public utility with the right of first
+14 refusal and the certificate of public convenience and
+15 necessity for the service area for which the sale or
+16 provision of electricity is proposed under this subsection
+17 shall not qualify for or use the exemption provided under
+18 this subsection;
+19
+20 (viii) No public utility or electricity producer
+21 shall be obligated to hold electricity or electric capacity
+22 in reserve or to furnish standby, backup, supplemental or
+23 replacement electric service with respect to electricity
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1 sold or provided under a contract or agreement under this
+2 subsection, except subject to a tariff, contract or other
+3 agreement. Nothing in this paragraph shall be construed to
+4 alter any obligation of a public utility to provide
+5 electric service to a nonresidential electricity customer
+6 for electric load that is not served under the contract or
+7 agreement;
+8
+9 (ix) For purposes of this subsection, references
+10 to "public utility" shall include cooperative electric
+11 utilities as defined by W.S. 37-17-101(a)(i).
+12
+13 Section 2. W.S. 37-1-101(a)(vi)(H) by creating new
+14 subdivisions (XI) and (XII) is amended to read:
+15
+16 37-1-101. Definitions.
+17
+18 (a) As used in chapters 1, 2, 3, 12, 17 and 18 of this
+19 title:
+20
+21 (vi) "Public utility" means and includes every
+22 person that owns, operates, leases, controls or has power
+23 to operate, lease or control:
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0181
+Working Draft
+0.8
+1
+2 (H) None of the provisions of this chapter
+3 shall apply to:
+4
+5 (XI) The sale or provision of
+6 electricity under a contract or agreement in accordance
+7 with W.S. 37-1-108(a);
+8
+9 (XII) The sale or provision of
+10 electricity under a contract or agreement in accordance
+11 with W.S. 37-1-108(b).
+12
+13 Section 3. Nothing in this act shall be construed to
+14 alter, amend or impair any contract or agreement entered
+15 into before the effective date of this section.
+16
+17 Section 4. The public service commission may
+18 promulgate all rules necessary to implement this act.
+19
+20 Section 5. This act is effective July 1, 2027.
+21
+22 (END)
+15 [Bill Number]

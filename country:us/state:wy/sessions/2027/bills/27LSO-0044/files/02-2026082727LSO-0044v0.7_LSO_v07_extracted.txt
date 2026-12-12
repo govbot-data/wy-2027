@@ -1,0 +1,347 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.7
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Wyoming business council and programs-amendments.
+Sponsored by: Joint Appropriations Committee
+A BILL
+for
+1 AN ACT relating to the administration of government;
+2 providing legislative liaisons to the Wyoming business
+3 council; authorizing legislative liaisons to participate in
+4 specified matters; amending the Wyoming business ready
+5 community program as specified; amending the reversion of
+6 appropriations to the business ready community account;
+7 creating definitions; conforming provisions; specifying
+8 applicability; providing an appropriation; and providing
+9 for an effective date.
+10
+11 Be It Enacted by the Legislature of the State of Wyoming:
+12
+13 Section 1. W.S. 9-12-604 is created to read:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1
+2 9-12-604. Wyoming business ready community program;
+3 legislative liaisons.
+4
+5 (a) The legislative liaisons appointed under W.S. 9-
+6 12-103(j) shall serve as liaisons to the council for
+7 purposes of the Wyoming business ready community program.
+8
+9 (b) In carrying out subsection (a) of this section,
+10 the legislative liaisons may:
+11
+12 (i) Attend any public or executive session
+13 meeting of the council or the state loan and investment
+14 board at which the Wyoming business ready community
+15 program, applications submitted under the program or
+16 recommendations for grants or loans under the program are
+17 considered;
+18
+19 (ii) Review applications and materials provided
+20 to the council for the Wyoming business ready community
+21 program;
+22
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1 (iii) Provide comments to the council and, when
+2 applicable, the state loan and investment board concerning
+3 the Wyoming business ready community program and
+4 applications for grants or loans under the program.
+5
+6 Section 2. W.S. 9-12-103 by creating a new subsection
+7 (j), 9-12-601(b), (d), (k) by creating new paragraphs (iii)
+8 and (iv) and (n), 9-12-602 and 9-12-603 are amended to
+9 read:
+10
+11 9-12-103. Wyoming business council; creation;
+12 composition; compensation; termination; meetings; surety
+13 bonds; fiscal control; legislative liaisons.
+14
+15 (j) One (1) senator appointed by the president of the
+16 senate and one (1) representative appointed by the speaker
+17 of the house shall serve as nonvoting legislative liaisons
+18 to the council. Legislative liaisons may attend council
+19 meetings and participate in council activities as the
+20 legislative liaisons determine to be necessary or
+21 appropriate. For purposes of attending executive sessions
+22 held pursuant to W.S. 16-4-405(a) only, legislative
+23 liaisons shall be considered members of the governing body
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1 of the council. The legislative liaisons shall serve two
+2 (2) year terms but are eligible for reappointment and may
+3 be removed by the officer appointing the member.
+4 Legislative liaisons shall be paid salary, per diem and
+5 mileage as provided in W.S. 28-5-101 when attending
+6 meetings of the council or when attending meetings of the
+7 state loan and investment board pursuant to W.S. 9-12-
+8 604(b)(i).
+9
+10 9-12-601. Wyoming business ready community program;
+11 purpose; creation; rulemaking.
+12
+13 (b) The council shall establish and administer a
+14 Wyoming business ready community program as provided by
+15 this article. Any city, town, county or the Eastern
+16 Shoshone or Northern Arapaho tribe, or the cooperative
+17 tribal governing body, may submit an application to the
+18 council for a grant or loan under the program on forms
+19 prescribed by and subject to rules promulgated by the
+20 council. Grants or loans may be applied for by a joint
+21 powers board with the approval of all participating
+22 agencies to the joint powers agreement. Grants and loans
+23 may be made by the council for planning projects and hard
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1 infrastructure projects specified in this article that
+2 promote economic or educational development, planning or
+3 infrastructure projects, including. Expenditures on
+4 eligible projects shall be limited to the purchase of land,
+5 buildings, facilities, telecommunications infrastructure,
+6 rights of way, airports, sewer and water projects, roads,
+7 landscaping, recreational and convention facilities or
+8 other infrastructure determined by the council to be
+9 consistent with the purposes of this article and for other
+10 related costs specifically authorized in this article.
+11 Eligible projects shall not include recreational facilities
+12 or convention facilities. No grant or loan shall be awarded
+13 for the purchase, construction, improvement or funding of
+14 any land, building, facility, infrastructure or other asset
+15 unless the applicant owns or will own the asset. The
+16 applicant shall operate the asset, if applicable, and shall
+17 not lease the asset to or permit the asset to be operated
+18 by any other person. In adopting rules and making grants
+19 and loans under this article the council shall require all
+20 projects to be related to economic or educational
+21 development, planning or infrastructure, which shall not
+22 include rehabilitation or expansion of existing
+23 infrastructure unless the council determines the
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1 rehabilitation or expansion is necessary to meet the
+2 purposes of this article. Planning grants and loans shall
+3 be limited as provided in subsection (m) of this section.
+4 All grants or loans made under this article shall first be
+5 submitted to the legislative liaisons for review and
+6 comment and then referred by the council to the state loan
+7 and investment board for final approval or disapproval. The
+8 state loan and investment board may adopt rules as
+9 necessary to implement its duties under this article.
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14 The Working Group requested consideration of the term
+15 "convention facilities" and whether the restriction should
+16 be clarified to ensure that otherwise eligible facilities
+17 would not be excluded merely because they may also be used
+18 to host a community meeting or group. The relevant
+19 sentence could be revised to read, "Eligible projects shall
+20 not include recreational facilities or facilities designed
+21 or used primarily to host conventions."
+22 ***********************************************************
+23 *******************
+24
+25 (d) Grants or loans shall be made under this article,
+26 only if the applicant demonstrates that upon receipt of the
+27 grant or loan, all projected project costs will be funded.
+28 Grants or loans for one (1) project may not exceed a
+29 maximum annual amount established by rule of the council.
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1 Multi-year projects may be awarded up to the maximum annual
+2 amount each year, for a period not to exceed three (3) four
+3 (4) years, as approved by the state loan and investment
+4 board. The application shall identify the source of all
+5 funds to be used for the project.
+6
+7 (n) Grant and loan recipients shall report the
+8 expenditures and progress related to a loan or a grant to
+9 the council and the legislative liaisons at least annually
+10 and more frequently if deemed necessary by the council. At
+11 the end of the term of the grant or loan, the recipient
+12 shall furnish a comprehensive report to the council and the
+13 legislative liaisons that shall, at a minimum, include a
+14 cumulative financial audit and a list of the
+15 accomplishments as a result of the grant or loan.
+16
+17 (k) As used in this article:
+18
+19 (iii) "Hard infrastructure project" means a
+20 project for the purchase, construction, improvement or
+21 funding of land, a building, facility, infrastructure or
+22 other physical asset. "Hard infrastructure project" shall
+23 not include a soft infrastructure project;
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1
+2 (iv) "Soft infrastructure project" means a
+3 project consisting of programs, services or operations
+4 related to education, workforce development, business
+5 assistance, health or social services, legal or financial
+6 services or general governmental administration.
+7
+8 ***********************************************************
+9 *******************
+10 STAFF COMMENT
+11 The WBC Working Group requested that the restrictions
+12 applicable to Business Ready Community planning grants be
+13 brought before the Committee for discussion. The relevant
+14 subsection of W.S. 9-12-601 is set forth below with draft
+15 language reflecting possible approaches discussed by the
+16 Working Group for the Committee's consideration.
+17
+18 (m) Planning grants and loans shall:
+19 (i) Not exceed two percent (2%) five percent
+20 (5%) of the total amount appropriated to the business ready
+21 community program in any fiscal year;
+22 (ii) Not exceed one hundred thousand dollars
+23 ($100,000.00) one hundred fifty thousand dollars
+24 ($150,000.00) per project. Beginning July 1, 2028, and on
+25 July 1 of each year thereafter, the maximum amount
+26 specified in this paragraph shall be increased by the
+27 percentage increase in the consumer price index for all
+28 urban consumers as published by the United States
+29 department of labor, bureau of labor statistics for the
+30 preceding calendar year;
+31 (iii) Be subject to a twenty-five percent (25%)
+32 match requirement, which match shall not be met through
+33 funds received from a community development block grant.
+34
+35 ***********************************************************
+36 *******************
+37
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1 9-12-602. Wyoming business ready community program
+2 account.
+3
+4 There is created the business ready community account.
+5 Funds shall be credited to the account as provided by law.
+6 Subject to this section, funds in the account are
+7 continuously appropriated to the council to be used only
+8 for grants or loans authorized to be made under this
+9 article. Any unexpended, unobligated funds appropriated to
+10 the account on or after July 1, 2027 shall remain in effect
+11 and shall not lapse or revert until June 30 of the fourth
+12 fiscal year following the fiscal year in which the funds
+13 are appropriated to the account. On that date, the funds
+14 shall revert to the account from which they were
+15 appropriated, except as otherwise authorized by law.
+16
+17 9-12-603. Council duties; actions on grant and loan
+18 applications.
+19
+20 All complete applications to participate in the grant and
+21 loan program established under this article which conform
+22 with the criteria established by law and rules promulgated
+23 under this article which are submitted to the council shall
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1 be considered by the council and reviewed by the
+2 legislative liaisons. The council shall approve or
+3 disapprove each application it considers in accordance with
+4 this article and rules of the council.
+5
+6 9-12-1509. Advisory council; broadband coordinator.
+7
+8 (a) The business council shall, in consultation with
+9 the economically needed diversity options for Wyoming
+10 (ENDOW) executive council, establish a broadband advisory
+11 council consisting of eleven (11) members. One (1) member
+12 shall be the state chief information officer or his
+13 designee. Remaining members shall be appointed by the
+14 council from the public at-large, with geographic diversity
+15 and to include diverse interests, including backgrounds in
+16 economic development, state or local government entities,
+17 broadband providers, technology related businesses, health
+18 care, education, library services and public safety. At
+19 least one (1) representative of the Northern Arapaho or
+20 Eastern Shoshone tribes of the Wind River Indian
+21 Reservation shall be appointed to the advisory council.
+22 One (1) senator appointed by the president of the senate
+23 and one (1) representative appointed by the speaker of the
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1 house shall serve as Legislative liaisons appointed to the
+2 business council under W.S. 9-12-103(j) shall serve as
+3 liaisons to the advisory council. Legislative liaisons
+4 shall be paid salary, per diem and mileage as provided in
+5 W.S. 28-5-101 when attending meetings of the advisory
+6 council. Members of the advisory council shall receive no
+7 salary, but shall be reimbursed under W.S. 9-3-102 and 9-3-
+8 103 for per diem and travel expenses incurred in the
+9 performance of their duties.
+10
+11 Section 3. Nothing in this act shall be construed to
+12 impair any existing contracts, agreements or other
+13 obligations of the Wyoming business council executed before
+14 the effective date of this act.
+15
+16 Section 4. There is appropriated thirty thousand
+17 dollars ($30,000.00) from the general fund to the
+18 legislative service office for purposes of providing
+19 salary, mileage and per diem authorized in W.S. 9-12-
+20 103(j), as created by this act, to the legislative liaisons
+21 to the Wyoming business council. This appropriation shall
+22 be for the period beginning with the effective date of this
+23 act and ending June 30, 2028. This appropriation shall not
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0044
+Working Draft
+0.7
+1 be transferred or expended for any other purpose and any
+2 unexpended, unobligated funds remaining from this
+3 appropriation shall revert as provided by law on June 30,
+4 2028.
+5
+6 Section 5. This act is effective July 1, 2027.
+7
+8 (END)
+12 [Bill Number]

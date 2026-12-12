@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0138
+HOUSE BILL NO. HB0023
+Virtual currency kiosks-civil penalties.
+Sponsored by: Select Committee on Blockchain, Financial
+Technology and Digital Innovation Technology
+A BILL
+for
+1 AN ACT relating to trade and commerce; authorizing the
+2 state banking commissioner to impose civil penalties for
+3 violations relating to virtual currency kiosks; and
+4 providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 40-32-102 by creating a new
+9 subsection (d) is amended to read:
+10
+11 40-32-102. Virtual currency kiosks authorized;
+12 regulation; penalties.
+13
+14 (d) The commissioner, after notice and opportunity
+15 for hearing, may assess a civil penalty against any person
+1 HB0023
+
+2027 STATE OF WYOMING 27LSO-0138
+1 the commissioner finds has violated subsection (a) of this
+2 section or any rule promulgated by the commissioner under
+3 subsection (c) of this section. The civil penalty may be
+4 imposed in addition to the criminal penalty authorized
+5 under subsection (b) of this section. The civil penalty
+6 shall be in an amount determined by the commissioner. In
+7 determining the amount of the civil penalty to be assessed
+8 under this subsection, the commissioner shall consider:
+9
+10 (i) The seriousness of the violation, including
+11 the number of affected transactions or customers;
+12
+13 (ii) The good faith of the person;
+14
+15 (iii) The history of previous violations by the
+16 person relating to virtual currency kiosks;
+17
+18 (iv) The financial resources of the person;
+19
+20 (v) Any other matters the commissioner deems
+21 appropriate.
+22
+2 HB0023
+
+2027 STATE OF WYOMING 27LSO-0138
+1 Section 2. This act is effective July 1, 2027.
+2
+3 (END)
+3 HB0023

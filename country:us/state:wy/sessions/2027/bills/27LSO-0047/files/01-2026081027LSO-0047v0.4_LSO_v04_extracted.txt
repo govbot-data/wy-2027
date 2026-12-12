@@ -1,0 +1,209 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0047
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Homicide by vehicle-amendments.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; amending the
+2 offense of aggravated homicide by vehicle to specify
+3 additional qualifying actions for that offense; and
+4 providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 6-2-106(b)(i), (ii) and by creating a
+9 new paragraph (iii) is amended to read:
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0047
+Working Draft
+0.4
+1 For the Committee's reference, the entire text of W.S. 6-2-
+2 106 is included in this bill draft. Only amended portions
+3 of this section would appear in any final bill.
+4
+5 ***********************************************************
+6 *******************
+7
+8
+9 6-2-106. Homicide by vehicle; aggravated homicide by
+10 vehicle; penalties.
+11
+12 (a) Except as provided in subsection (b) of this
+13 section, a person is guilty of homicide by vehicle and
+14 shall be fined not more than two thousand dollars
+15 ($2,000.00) or imprisoned in the county jail for not more
+16 than one (1) year, or both, if he operates or drives a
+17 vehicle in a criminally negligent manner, and his conduct
+18 is the proximate cause of the death of another person.
+19 Evidence of a violation of any state law or ordinance
+20 applying to the operation or use of a vehicle or to the
+21 regulation of traffic, except for evidence of a violation
+22 of W.S. 10-6-103, 31-5-233 and 41-13-206, is admissible in
+23 any prosecution under this subsection.
+24
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0047
+Working Draft
+0.4
+1 (b) A person is guilty of aggravated homicide by
+2 vehicle and shall be punished by imprisonment in the
+3 penitentiary for not more than twenty (20) years, if:
+4
+5 (i) While operating or driving a vehicle in
+6 violation of W.S. 10-6-103, 31-5-225, 31-5-233, 31-5-237,
+7 31-7-134 or 41-13-206, he causes the death of another
+8 person and the violation is the proximate cause of the
+9 death; or
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14
+15 The three offenses for which violations may trigger
+16 aggravated vehicular homicide that are added in this bill
+17 draft are:
+18
+19 • W.S. 31-5-225: Fleeing or attempting to elude police
+20 officers.
+21 • W.S. 31-5-237: Use of handheld wireless devices for
+22 electronic messaging.
+23 • W.S. 31-7-134: Driving while license is cancelled,
+24 suspended, invalid, or revoked.
+25
+26 The full text of these statutes is included as a separate
+27 attachment in the meeting materials.
+28
+29 ***********************************************************
+30 *******************
+31
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0047
+Working Draft
+0.4
+1 (ii) He operates or drives a vehicle in a
+2 reckless manner, and his conduct is the proximate cause of
+3 the death of another person.; or
+4
+5 ***********************************************************
+6 *******************
+7 STAFF COMMENT
+8
+9 For purposes of subsection (a) and paragraph (b)(ii) of
+10 this section, below are the definitions of "criminal
+11 negligence" and "reckless" for purposes of this section:
+12
+13 6-1-104. Definitions.
+14
+15 (a) As used in this act, unless otherwise defined:
+16
+17 (iii) "Criminal negligence" is defined as the
+18 following conduct: A person acts with criminal negligence
+19 when, through a gross deviation from the standard of care
+20 that a reasonable person would exercise, he fails to
+21 perceive a substantial and unjustifiable risk that the harm
+22 he is accused of causing will occur, and the harm results.
+23 The risk shall be of such nature and degree that the
+24 failure to perceive it constitutes a gross deviation from
+25 the standard of care that a reasonable person would observe
+26 in the situation;
+27
+28 (ix) "Recklessly" is defined as the following
+29 conduct: A person acts recklessly when he consciously
+30 disregards a substantial and unjustifiable risk that the
+31 harm he is accused of causing will occur, and the harm
+32 results. The risk shall be of such nature and degree that
+33 disregarding it constitutes a gross deviation from the
+34 standard of conduct that a reasonable person would observe
+35 in the situation;
+36
+37 ***********************************************************
+38 *******************
+39
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0047
+Working Draft
+0.4
+1 (iii) The person has been previously convicted of
+2 reckless driving under W.S. 31-5-229 or a similar law of
+3 another jurisdiction, and the person's conduct while
+4 operating or driving a vehicle is the proximate cause of
+5 the death of another person.
+6
+7 ***********************************************************
+8 *******************
+9 STAFF COMMENT
+10
+11 The inclusion of prior convictions of reckless driving
+12 (under W.S. 31-5-229) and the inclusion of driving while
+13 under suspension or revocation (under W.S. 31-7-134) may
+14 result in a person's conduct that is not criminally
+15 negligent or reckless conduct potentially qualifying as a
+16 conviction for aggravated homicide by vehicle. Particularly
+17 for paragraph (iii) above, the Committee may wish to
+18 consider specifying that the operation of the motor vehicle
+19 is criminally negligent or reckless to qualify for the
+20 aggravated conviction.
+21
+22 Based on the Committee's discussion at the May meeting,
+23 this draft is tied to the violation of (or previous
+24 conviction for) existing offenses. The Committee also
+25 discussed in May whether the following actions should also
+26 be included as actions triggering aggravated vehicular
+27 homicide:
+28
+29 • Distracted driving (i.e., the use of a cell phone at
+30 all).
+31 • Prior convictions for driving under the influence.
+32 • Prior traffic convictions showing a pattern of unsafe
+33 driving.
+34 • Probation or parole status at the time of the action.
+35 • Death of a road user not in a motor vehicle (i.e.,
+36 pedestrian, cyclist) in a marked crosswalk.
+37
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0047
+Working Draft
+0.4
+1 ***********************************************************
+2 *******************
+3
+4 (c) The department of transportation shall revoke the
+5 license or permit to drive and the nonresident operating
+6 privilege of any person convicted of aggravated homicide by
+7 vehicle or of homicide by vehicle.
+8
+9 (d) Any person convicted of aggravated homicide by
+10 vehicle for causing the death of another person while
+11 operating or driving a vehicle in violation of W.S. 31-5-
+12 233 shall not be issued an ignition interlock restricted
+13 license under W.S. 31-5-233 or 31-7-401 through 31-7-404.
+14
+15 Section 2. This act is effective July 1, 2027.
+16
+17 (END)
+6 [Bill Number]

@@ -1,0 +1,171 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.2
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0358
+Working Draft
+0.2
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+SENATE FILE NO.
+Distribution of taxes on large electrical loads.
+Sponsored by: Senator(s) Case
+A BILL
+for
+1 AN ACT relating to sales tax; specifying the distribution
+2 of taxes on sales of very large electrical loads; providing
+3 a definition; providing reporting requirements; specifying
+4 applicability; and providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 39-15-101(a) by creating a new
+9 paragraph (li), 39-15-107(a)(i), 39-15-111(b)(intro) and by
+10 creating a new subsection (t), 39-15-211(a)(i)(intro),
+11 (d)(intro) and by creating a new subsection (e) are amended
+12 to read:
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0358
+Working Draft
+0.2
+1 39-15-101. Definitions.
+2
+3 (a) As used in this article:
+4
+5 (li) "Very large electrical load" means an
+6 electrical load of not less than one hundred (100)
+7 megawatts for a single purchaser or customer.
+8
+9 39-15-107. Compliance; collection procedures.
+10
+11 (a) Returns, reports and preservation of records.
+12 The following shall apply:
+13
+14 (i) Each vendor shall on or before the last day
+15 of each month file a true return showing the preceding
+16 month's gross sales and remit all taxes to the department.
+17 The returns shall contain such information and be made in
+18 the manner as the department by regulation prescribes. The
+19 department may provide an option for the return to be
+20 submitted and for any taxes to be remitted electronically.
+21 The department may allow extensions for filing returns and
+22 paying the taxes by regulation, but no extension may be for
+23 more than ninety (90) days. If the total tax to be remitted
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0358
+Working Draft
+0.2
+1 by a vendor during any month is less than one hundred fifty
+2 dollars ($150.00), a quarterly or annual return as
+3 authorized by the department, and remittance in lieu of the
+4 monthly return may be made on or before the last day of the
+5 month following the end of the quarter or year for which
+6 the tax is collected. If the accounting methods regularly
+7 used by any vendor are such that reports of sales made
+8 during a calendar month would impose unnecessary hardships,
+9 the department after receiving a formal request filed by
+10 the vendor may accept reports at intervals as would be more
+11 convenient to the taxpayer. Any vendor shall report whether
+12 the vendor sells nicotine products, as defined by W.S. 39-
+13 18-101(a)(xi), in this state to the department in the form
+14 and manner required by the department. The department may
+15 reject any report required under this paragraph of any
+16 vendor who does not comply with the nicotine sales
+17 reporting requirements. Every person purchasing goods or
+18 services taxable by this article who does not pay the tax
+19 owed to a vendor and every person storing, using or
+20 consuming tangible personal property purchased from a
+21 vendor who does not maintain a place of business in this
+22 state is liable for the tax imposed by this article and
+23 shall, on or before the last day of each month, file a
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0358
+Working Draft
+0.2
+1 return showing the gross purchases made during the
+2 preceding month and remit all taxes due to the department
+3 as provided in this paragraph. If the vendor sells
+4 electricity to serve a very large electrical load, all
+5 sales related to the very large electrical load shall be
+6 reported separately. The return shall contain such
+7 information and be made in the manner as the department
+8 shall prescribe by rule and regulation. The department, by
+9 rule and regulation, may allow an extension for filing a
+10 return and paying any tax due, but no extension shall be
+11 granted for more than ninety (90) days;
+12
+13 39-15-111. Distribution.
+14
+15 (b) Revenues earned under W.S. 39-15-104 during each
+16 fiscal year shall be recognized as revenue during that
+17 fiscal year for accounting purposes. Except as otherwise
+18 provided in subsection (p) subsections (p) and (t) of this
+19 section, for all revenue collected by the department under
+20 W.S. 39-15-104 the department shall:
+21
+22 (t) All revenues collected by the department related
+23 to sales of very large electrical loads shall be deposited
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0358
+Working Draft
+0.2
+1 in the local government distribution account, which is
+2 hereby created. All funds within the account shall be
+3 invested by the state treasurer and all investment earnings
+4 from the account shall be deposited in the account. Funds
+5 in the account shall be distributed as determined by the
+6 legislature for direct distributions to cities, towns and
+7 counties.
+8
+9 39-15-211. Distribution.
+10
+11 (a) For all revenue collected by the department from
+12 the taxes imposed under W.S. 39-15-204(a)(i), (ii), (v) and
+13 (vi) the department shall:
+14
+15 (i) Except as otherwise provided under
+16 subsection (e) of this section, for revenues collected
+17 under W.S. 39-15-204(a)(i):
+18
+19 (d) Except as otherwise provided under subsection (e)
+20 of this section, for all revenue collected by the
+21 department from the taxes imposed by W.S. 39-15-204(a)(vii)
+22 the department shall:
+23
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0358
+Working Draft
+0.2
+1 (e) All revenues collected by the department under
+2 W.S. 39-15-204(a)(i), or under W.S. 39-15-204(a)(vii) if
+3 the tax is imposed for general revenue, that are related to
+4 sales of very large electrical loads shall be deposited in
+5 the local government distribution account as created in
+6 W.S. 39-15-111(t).
+7
+8 Section 2. The provisions of W.S. 39-15-211(e), as
+9 created by section 1 of this act, shall only apply to a tax
+10 under W.S. 39-15-204(a)(i) or 39-15-204(a)(vii) that is
+11 imposed or continued by approval of the voters on or after
+12 July 1, 2027. Any tax approved before July 1, 2027 shall
+13 not be subject to the provisions of W.S. 39-15-211(e) until
+14 the date the tax is continued by approval of the voters as
+15 provided by law.
+16
+17 Section 3. This act is effective July 1, 2027.
+18
+19 (END)
+6 [Bill Number]

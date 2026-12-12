@@ -1,0 +1,331 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Residential real property-fair market value on transfer.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to ad valorem taxation; establishing the
+2 value of residential real property for purposes of
+3 taxation; providing definitions; making conforming
+4 amendments; requiring rulemaking; and providing for
+5 effective dates.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 39-11-101(a)(vi), (xvii)(C),
+10 39-13-103(b)(iii)(intro), (C) and by creating a new
+11 paragraph (xviii) are amended to read:
+12
+13 39-11-101. Definitions.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1
+2 (a) As used in this act unless otherwise specifically
+3 provided:
+4
+5 (vi) "Fair market value" means the amount in
+6 cash, or terms reasonably equivalent to cash, a well
+7 informed buyer is justified in paying for a property and a
+8 well informed seller is justified in accepting, assuming
+9 neither party to the transaction is acting under undue
+10 compulsion, and assuming the property has been offered in
+11 the open market for a reasonable time, except, fair market
+12 value of agricultural land shall be determined as provided
+13 by W.S. 39-13-103(b)(x), fair market value of residential
+14 real property shall be determined as provided in W.S. 39-
+15 13-103(b)(xviii) and fair market value of mine products
+16 shall be determined as provided by W.S. 39-14-103(b),
+17 39-14-203(b), 39-14-303(b), 39-14-403(b), 39-14-503(b),
+18 39-14-603(b) and 39-14-703(b);
+19
+20 (xvii) "Taxable value" means a percent of the
+21 fair market value of property in a particular class as
+22 follows:
+23
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1 (C) All other property, real and personal,
+2 including property valued and assessed under W.S.
+3 39-13-102(m)(vi) and (ix), nine and one-half percent
+4 (9.5%), provided that the fair market value of residential
+5 real property shall be determined as provided in W.S. 39-
+6 13-103(b)(xviii).
+7
+8 39-13-103. Imposition.
+9
+10 (b) Basis of tax. The following shall apply:
+11
+12 (iii) Beginning January 1, 1989, "Taxable value"
+13 means a percent of the fair market value of property in a
+14 particular class as follows:
+15
+16 (C) All other property, real and personal,
+17 nine and one-half percent (9.5%), provided that the fair
+18 market value of residential real property shall be
+19 determined as provided in paragraph (xviii) of this
+20 subsection.
+21
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1 (xviii) The following shall apply to the
+2 valuation of residential real property, as made subject to
+3 taxation in subparagraph (iii)(C) of this subsection:
+4
+5 (A) Beginning January 1, 2029, the fair
+6 market value of residential real property shall be
+7 determined as follows:
+8
+9 (I) For any residential real property
+10 that was last acquired on or before December 31, 2019, the
+11 base year value for the residential real property shall be
+12 equal to the fair market value of the property on January
+13 1, 2019;
+14
+15 (II) For any residential real property
+16 that was last acquired between January 1, 2020 and December
+17 31, 2028, the base year value for the residential real
+18 property shall be equal to the fair market value of the
+19 property on January 1 of the year the property was last
+20 acquired;
+21
+22 (III) For any residential real
+23 property that is acquired on or after January 1, 2029,
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1 there shall be a rebuttable presumption that the price paid
+2 to acquire the property is the fair market value of the
+3 property. The fair market value determined under this
+4 subdivision shall be used as the base year value for the
+5 property, except as provided in subdivision (IV) of this
+6 subparagraph;
+7
+8 (IV) Notwithstanding subdivision (III)
+9 of this subparagraph, for any residential real property
+10 that is acquired on or after January 1, 2029, the fair
+11 market value of the property on January 1 of the year the
+12 property was acquired shall be used as the base year value
+13 of the property if:
+14
+15 (1) The presumption under
+16 subdivision (III) of this subparagraph is rebutted by a
+17 preponderance of the evidence showing that the price paid
+18 to acquire the property was not at fair market value; or
+19
+20 (2) The owner of the residential
+21 real property does not submit information that is
+22 sufficient to enable the assessor to establish the price
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1 paid to acquire the property under subdivision (III) of
+2 this subparagraph.
+3
+4 (B) The base year value determined under
+5 subparagraph (A) of this paragraph shall be annually
+6 adjusted to determine the fair market value of the property
+7 for that tax year as follows:
+8
+9 (I) The base year value shall be
+10 adjusted to account for inflation as provided in this
+11 subdivision. The department of revenue in coordination with
+12 the economic analysis division of the department of
+13 administration and information shall create an index that
+14 reviews residential real property values across the state
+15 in comparison to the prior year and determines if
+16 residential property values are increasing or decreasing.
+17 If residential real property values are decreasing under
+18 the index, the value of the property from the prior year
+19 shall be reduced at the same rate determined by the index.
+20 If residential real property values are increasing under
+21 the index, the value of the property shall be adjusted by
+22 an inflation factor that is the lesser of two percent (2%)
+23 or the rate of the consumer price index or its successor
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1 index of the United States department of labor, bureau of
+2 labor statistics, for the applicable year;
+3
+4 (II) The base year value shall be
+5 adjusted as necessary to account for increases in the value
+6 of the residential real property caused by new construction
+7 or significant additions to the property. The value of the
+8 new construction or significant additions shall be added to
+9 the base year value of the residential real property. The
+10 value of the new construction or significant additions
+11 shall be determined by the construction costs. Actual costs
+12 may be submitted to determine construction costs. If actual
+13 costs are not submitted or if the submitted construction
+14 costs are shown by a preponderance of the evidence to not
+15 represent fair market value, the construction costs shall
+16 be determined based on average construction costs in the
+17 state for the applicable tax year for a comparable
+18 construction or addition.
+19
+20 (C) The base year value as determined
+21 pursuant to subparagraph (A) of this paragraph and as
+22 adjusted pursuant to subparagraph (B) of this paragraph
+23 shall be the fair market value of the residential real
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1 property until ownership of the property is transferred to
+2 a new person. Each time residential real property is
+3 transferred to a new person, the property shall be valued
+4 as provided in subparagraph (A) of this paragraph to
+5 determine the new base year value of the property. The new
+6 base year value of the property shall be subject to
+7 adjustment as provided in subparagraph (B) of this
+8 paragraph;
+9
+10 (D) The department shall adopt rules
+11 necessary to implement this paragraph. The rules shall
+12 include:
+13
+14 (I) Rules regarding the documentation
+15 and procedures required to establish the price paid to
+16 acquire property under this paragraph;
+17
+18 (II) Rules specifying how construction
+19 costs are determined and reported;
+20
+21 (III) Rules specifying how significant
+22 additions to residential real property are determined and
+23 reported.
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1
+2 (E) As used in this paragraph:
+3
+4 (I) "Price paid to acquire the
+5 property" means the actual full amount paid or to be paid
+6 to acquire residential real property;
+7
+8 (II) "Residential real property" means
+9 real property improved by a dwelling designed to house not
+10 more than three (3) families and includes associated
+11 residential land where the dwelling is located if the land
+12 is owned by the owner of the dwelling. The dwelling may
+13 include any type of residence including a single family
+14 home or an individual condominium unit if the dwelling is
+15 used as a primary residence;
+16
+17 (III) "Significant addition" means any
+18 construction that adds habitable square feet to the
+19 residential real property and includes construction where
+20 all or a portion of the dwelling is demolished and
+21 reconstructed. "Significant addition" shall not include
+22 finishing an unfinished portion of the existing dwelling;
+23
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1 (IV) "Transfer" or "acquisition" of
+2 residential real property does not include:
+3
+4 (1) A transfer of property
+5 between spouses or between a parent and the parent's child.
+6 Transfers to heirs by will or intestate succession shall
+7 not constitute a transfer under this subdivision, however
+8 subsequent sales or transfers of residential real property
+9 that are not otherwise excluded as a transfer under this
+10 subdivision shall constitute a transfer of residential real
+11 property;
+12
+13 (2) A transfer of property
+14 pursuant to a court order in compliance with a decree of
+15 divorce or judicial separation;
+16
+17 (3) A transfer of property to a
+18 trust established for the benefit of the immediately
+19 preceding owner;
+20
+21 (4) A transfer of property to a
+22 business entity if the immediately preceding owner of the
+23 property is a shareholder or owner of the business entity,
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1 provided that a change in more than fifty percent (50%) of
+2 the ownership interest of the business entity within one
+3 (1) year shall constitute a transfer of residential real
+4 property;
+5
+6 (5) A donation of residential
+7 real property to a religious or charitable organization,
+8 including a nonprofit organization;
+9
+10 (6) Any other transfer of
+11 property that the department determines by rule should not
+12 be an acquisition of property due to the relationship of
+13 the parties or other factors.
+14
+15 Section 2. The state board of equalization and the
+16 department of revenue shall promulgate all rules necessary
+17 to implement this act not later than January 1, 2029.
+18
+19 Section 3. Section 1 of this act shall be effective
+20 only upon certification by the secretary of state to the
+21 governor, the president of the senate and the speaker of
+22 the house that the electors have adopted the amendment to
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0104
+Working Draft
+0.3
+1 the Wyoming constitution as provided in 2027 House Joint
+2 Resolution 00XX at the 2028 general election.
+3
+4 Section 4.
+5
+6 (a) Except as otherwise provided in subsection (b) of
+7 this section, this act is effective immediately upon
+8 completion of all acts necessary for a bill to become law
+9 as provided by Article 4, Section 8 of the Wyoming
+10 Constitution.
+11
+12 (b) Subject to the requirements of section 3 of this
+13 act, section 1 of this act is effective January 1, 2029.
+14
+15 (END)
+12 [Bill Number]

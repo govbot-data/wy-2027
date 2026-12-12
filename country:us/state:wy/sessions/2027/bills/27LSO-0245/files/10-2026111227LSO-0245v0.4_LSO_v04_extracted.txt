@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0245
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Medicaid personal needs allowance and asset limit.
+Sponsored by: Joint Labor, Health & Social Services Interim
+Committee
+A BILL
+for
+1 AN ACT relating to medical assistance and services;
+2 authorizing nursing facility residents receiving medicaid
+3 to retain assets and a monthly personal needs allowance as
+4 specified; providing appropriations; and providing for a
+5 contingent effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 42-4-125 is created to read:
+10
+11 42-4-125. Personal needs allowance; asset threshold;
+12 nursing facility residents.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0245
+Working Draft
+0.4
+1
+2 (a) In accordance with the requirements of federal
+3 medicaid law and this chapter, nursing facility residents
+4 applying for or receiving medical assistance under this
+5 chapter shall be authorized to retain:
+6
+7 (i) Not more than one hundred dollars ($100.00)
+8 per month as a personal needs allowance;
+9
+10 (ii) Not more than five thousand five hundred
+11 dollars ($5,500.00) in assets as a medicaid long-term care
+12 resource threshold.
+13
+14 Section 2. There is appropriated three hundred forty-
+15 six thousand nine hundred dollars ($346,900.00) from the
+16 general fund and three hundred forty-six thousand nine
+17 hundred dollars ($346,900.00) from federal funds to the
+18 department of health for purposes of increasing the
+19 medicaid long-term care resource threshold and personal
+20 needs allowance as provided by this act. This appropriation
+21 shall be for the period beginning July 1, 2027 and ending
+22 June 30, 2028. This appropriation shall not be transferred
+23 or expended for any other purpose and any unexpended,
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0245
+Working Draft
+0.4
+1 unobligated funds remaining from this appropriation shall
+2 revert as provided by law on June 30, 2028. It is the
+3 intent of the legislature that this appropriation be
+4 included in the standard budget for the department of
+5 health for the immediately succeeding fiscal biennium.
+6
+7 Section 3. This act is effective on the date the
+8 centers for medicare and medicaid services approve all
+9 state plan amendments necessary to implement section 1 of
+10 this act.
+11
+12 (END)
+3 [Bill Number]

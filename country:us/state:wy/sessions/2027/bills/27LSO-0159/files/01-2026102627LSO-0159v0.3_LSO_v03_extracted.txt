@@ -1,0 +1,181 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0159
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Sexually based offenses-penalty amendments.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to crimes and offenses; amending the
+2 maximum imprisonment penalties for the offenses of
+3 soliciting to engage in illicit sexual relations, sexual
+4 servitude of an adult, sexual servitude of a minor and
+5 sexual exploitation of children; amending a victim
+6 reference for the offense of second-degree sexual assault;
+7 and providing for an effective date.
+8
+9 Be It Enacted by the Legislature of the State of Wyoming:
+10
+11 Section 1. W.S. 6-2-303(a)(i) and (iv), 6-2-318, 6-2-
+12 705(b), 6-2-706(b) and 6-4-303(c) through (e) are amended
+13 to read:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0159
+Working Draft
+0.3
+1
+2 6-2-303. Sexual assault in the second degree.
+3
+4 (a) Any actor who inflicts sexual intrusion on a
+5 victim commits sexual assault in the second degree if,
+6 under circumstances not constituting sexual assault in the
+7 first degree:
+8
+9 (i) The actor causes submission of the victim by
+10 threatening to retaliate in the future against the victim
+11 or the victim's spouse intimate partner, parents, brothers,
+12 sisters or children, and the victim reasonably believes the
+13 actor will execute this threat. "To retaliate" includes
+14 threats of kidnapping, death, serious bodily injury or
+15 extreme physical pain;
+16
+17 (iv) The actor knows or should reasonably know
+18 that the victim submits erroneously believing the actor to
+19 be the victim's spouse intimate partner;
+20
+21 ***********************************************************
+22 *******************
+23 STAFF COMMENT
+24
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0159
+Working Draft
+0.3
+1 The term "intimate partner" does not appear to be defined
+2 in Wyoming's statutes. The Committee may wish to consider
+3 defining the term "intimate partner" for purposes of this
+4 change. Below are how other states have defined "intimate
+5 partner":
+6
+7 United States: "The term 'intimate partner' means, with
+8 respect to a person, the spouse of the person, a former
+9 spouse of the person, an individual who is a parent of a
+10 child of the person, and an individual who cohabitates or
+11 has cohabited with the person." 18 U.S.C. § 921(a)(32).
+12
+13 West Virginia: "'Intimate partner' means a current or
+14 former spouse, a person with whom one shares a child in
+15 common, a person with whom one is cohabiting or has
+16 cohabitated or a person with whom one is or has been in a
+17 relationship of a romantic or intimate nature." W. Va. Code
+18 § 48-26-210.
+19
+20 North Dakota: "'Intimate partner' means a spouse, former
+21 spouse, an individual who has a child with a filing party
+22 regardless of whether the individual has been married to
+23 the filing party or lived with the filing party, or an
+24 individual who has or had a dating relationship with the
+25 filing party." N.D. Cent. Code § 14-07.6-01(3).
+26
+27 Nebraska: "Intimate partner means a spouse; a former
+28 spouse; persons who have a child in common whether or not
+29 they have been married or lived together at any time; and
+30 persons who are or were involved in a dating relationship;"
+31 Neb. Rev. Stat. § 28-323(7)(b).
+32
+33 ***********************************************************
+34 *******************
+35
+36 6-2-318. Soliciting to engage in illicit sexual
+37 relations; penalty.
+38
+39 Except under circumstances constituting sexual assault in
+40 the first, second or third degree as defined by W.S. 6-2-
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0159
+Working Draft
+0.3
+1 302 through 6-2-304, or sexual abuse of a minor in the
+2 first, second, third or fourth degree as defined by W.S. 6-
+3 2-314 through 6-2-317, anyone who has reached the age of
+4 majority and who solicits, procures or knowingly encourages
+5 anyone less than the age of fourteen (14) years, or a
+6 person purported to be less than the age of fourteen (14)
+7 years, to engage in sexual intrusion as defined in W.S. 6-
+8 2-301 is guilty of a felony, and upon conviction shall be
+9 imprisoned for a term of not more than five (5) fifteen
+10 (15) years.
+11
+12 6-2-705. Sexual servitude of adult.
+13
+14 (b) Intentionally, knowingly or recklessly compelling
+15 the sexual servitude of an adult is a felony punishable by
+16 imprisonment for not more than three (3) fifteen (15) years
+17 and a fine of not more than three thousand dollars
+18 ($3,000.00), or both.
+19
+20 6-2-706. Sexual servitude of a minor.
+21
+22 (b) Intentionally, knowingly or recklessly compelling
+23 the sexual servitude of a minor is a felony punishable by
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0159
+Working Draft
+0.3
+1 imprisonment for not more than five (5) twenty-five (25)
+2 years and a fine of not more than five thousand dollars
+3 ($5,000.00), or both.
+4
+5 6-4-303. Sexual exploitation of children; penalties;
+6 definitions.
+7
+8 (c) The sexual exploitation of a child pursuant to
+9 paragraphs (b)(i) through (iii) and (v) of this section is
+10 a felony punishable by imprisonment for not less than five
+11 (5) years nor more than twelve (12) fifteen (15) years, a
+12 fine of not more than ten thousand dollars ($10,000.00), or
+13 both.
+14
+15 (d) The sexual exploitation of a child by possession
+16 of sexually exploitive material pursuant to paragraph
+17 (b)(iv) of this section or by possession of child
+18 pornography generated by an artificial intelligence system
+19 under paragraph (b)(vi) of this section is a felony
+20 punishable by imprisonment for not more than ten (10)
+21 fifteen (15) years, a fine of not more than ten thousand
+22 dollars ($10,000.00), or both.
+23
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0159
+Working Draft
+0.3
+1 (e) A second or subsequent conviction pursuant to
+2 paragraphs (b)(i) through (vi) of this section, or of a
+3 substantially similar law of any other jurisdiction, is a
+4 felony punishable by imprisonment for not less than seven
+5 (7) years nor more than twelve (12) thirty (30) years, a
+6 fine of not more than ten thousand dollars ($10,000.00), or
+7 both.
+8
+9 Section 2. This act is effective July 1, 2027.
+10
+11 (END)
+6 [Bill Number]

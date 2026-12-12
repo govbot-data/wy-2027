@@ -1,0 +1,316 @@
+Title: 
+Official Title: 
+Source: versions - LSO v1.0
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Minor capital construction for K-12 schools.
+Sponsored by: Select Committee on School Facilities
+A BILL
+for
+1 AN ACT relating to K-12 school facilities; defining minor
+2 capital construction; authorizing expenditure of major
+3 maintenance funds for minor capital construction; requiring
+4 minor capital construction projects to be included in a
+5 prioritized schedule of component projects; providing for
+6 the inclusion of component projects in school capital
+7 construction budget recommendations; and providing for an
+8 effective date.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 Section 1. W.S. 9-2-3001(b)(ii) and by creating a new
+13 paragraph (xiii), 21-15-109(f), 21-15-111(a)(iv) and (v),
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 21-15-114(a)(vii), 21-15-116(a)(intro), 21-15-117(a)(intro)
+2 and by creating a new paragraph (vii) and 21-15-119(a)(i)
+3 are amended to read:
+4
+5 9-2-3001. State construction department created;
+6 definitions.
+7
+8 (b) As used in this article:
+9
+10 (ii) "Capital construction project" means new
+11 construction, demolition, renovation, capital renewal and
+12 major maintenance of or to property. For the purposes of
+13 K-12 public school capital construction projects, "capital
+14 construction project" includes minor capital construction;
+15
+16 (xiii) For purposes of K-12 public school
+17 facility capital construction projects, "minor capital
+18 construction" means reconfiguration of space within an
+19 existing school building or facility necessary to modernize
+20 or adapt the school building or facility to an approved use
+21 or capacity for the delivery of required educational
+22 programs. "Minor capital construction" does not include
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 work that consists primarily of routine maintenance, minor
+2 repairs and replacement due to normal use, wear and tear or
+3 deterioration.
+4
+5 21-15-109. Major building and facility repair and
+6 replacement payments; computation; square footage
+7 allowance; use of payment funds; accounting and reporting
+8 requirements.
+9
+10 (f) Notwithstanding subsection (e) of this section, a
+11 district may expend up to a total of ten percent (10%) of
+12 the amount distributed during any school year under
+13 subsection (b) of this section for major building and
+14 facility repair and replacement needs of the district which
+15 are not specified in the district's facility plan,
+16 including expenditures for maintenance of district
+17 enhancements and minor capital construction projects as
+18 defined by W.S. 9-2-3001(b)(xiii). Expenditures shall be
+19 made under this subsection only after the district's
+20 building and facility repair and replacement needs
+21 specified in its facility plan have been addressed in
+22 accordance with subsection (e) of this section and the
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 department has approved the district's proposed
+2 expenditures under this subsection. Amounts not expended
+3 for purposes of this subsection during any school year may
+4 be accumulated by a district and earmarked within the
+5 separate account established under subsection (e) of this
+6 section for expenditure under this subsection in subsequent
+7 school years, provided the unexpended amount during any
+8 school year to be accumulated does not exceed ten percent
+9 (10%) of the amount distributed to the district under
+10 subsection (b) of this section for that school year. Each
+11 district shall include expenditures under this subsection
+12 and any amounts accumulated from year-to-year under this
+13 subsection within the annual report required under
+14 subsection (e) of this section. Nothing in this subsection
+15 shall prohibit or limit the application of subparagraph
+16 (c)(i)(D) of this section in computing a district's
+17 building and facility gross square footage for purposes of
+18 determining payment amounts under this section. If any
+19 school district exceeds expenditure limitations prescribed
+20 by this subsection or fails to comply with expenditure
+21 levels for facility adequacy needs identified within its
+22 facility plan, the payments for that district in the
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 immediately succeeding year shall be reduced by the excess
+2 expenditure amount including any excess expenditure of
+3 amounts accumulated under this subsection.
+4
+5 21-15-111. Definitions.
+6
+7 (a) As used in this act, unless the context requires
+8 otherwise:
+9
+10
+11 (iv) "Project" means replacement, renovation,
+12 minor capital construction, capital renewal or new
+13 construction projects that increase the value of the school
+14 building or facility by improving the functioning of the
+15 building or facility or the capacity of the building or
+16 facility, or both, excluding major building and facility
+17 repair and replacement as defined by W.S. 9-2-3001(b)(ix),
+18 and routine maintenance as defined by W.S.
+19 9-2-3001(b)(xii);
+20
+21 (v) "Remedy" or "remediation" means a course of
+22 action addressing identified building and facility needs in
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 accordance with statewide adequacy standards developed
+2 under this act, consisting of building or facility
+3 construction, replacement, renovation, minor capital
+4 construction, capital renewal, repair or any combination
+5 thereof;
+6
+7 21-15-114. School facilities commission powers and
+8 duties.
+9
+10 (a) The school facilities commission shall:
+11
+12 (vii) Develop policies and criteria for use in
+13 determining renovation, minor capital construction,
+14 replacement or discontinuation of inadequate buildings and
+15 facilities based upon statewide adequacy standards and
+16 other requirements necessary to ensure adequate, efficient
+17 and cost effective school buildings and facilities;
+18
+19 21-15-116. School district facility plans;
+20 development, review and approval; plan criteria;
+21 administrative review; collaborative committee process.
+22
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 (a) In accordance with rules and regulations of the
+2 commission, long range comprehensive school building and
+3 facility plans for each school district shall be developed
+4 by the department in coordination with the applicable
+5 district, which address district wide building and facility
+6 needs. The facility plan shall identify building and
+7 facility needs aligned with the statewide adequacy
+8 standards, actions to remediate building and facility needs
+9 including new construction, demolition as provided in this
+10 subsection, renovation, minor capital construction, capital
+11 renewal and major building and facility repair and
+12 replacement expenditures, and any local enhancements to
+13 buildings and facilities beyond statewide adequacy
+14 standards. The facility plan shall include a response to
+15 each school building and facility need identified on a
+16 building-by-building, space-by-space basis. The plan shall
+17 also review, and to the extent practical, identify and
+18 prioritize nonconstruction alternatives to school building
+19 and facility needs such as building closure, modification
+20 of school boundaries, modification of school grade
+21 configurations and similar approaches. Demolition or use,
+22 lease or other methods of disposition of surplus buildings
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 and facilities shall be incorporated as part of the
+2 district plan, including the disposition of any existing
+3 land owned by the district. The plan shall not include the
+4 abandonment or demolition of any school facility or
+5 building unless there has first been a public hearing on
+6 the issue. The plan shall also specify identified
+7 alternative methods of building disposition, proposed
+8 allocation of costs incurred or revenues resulting from
+9 disposition and allocation of disposition revenues to
+10 offset any costs paid by the department. In addition,
+11 district facility plans shall include:
+12
+13 21-15-117. Annual evaluation of school buildings and
+14 facilities; remediation schedules; needs prioritization;
+15 combining facilities; implementation of remedy.
+16
+17 (a) The commission shall annually evaluate the
+18 adequacy of school buildings and facilities and prioritize
+19 school building and facility needs in accordance with this
+20 subsection. The commission shall cause the department, as
+21 it deems necessary, to conduct periodic on-site visitations
+22 and inspections of school buildings and facilities and
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 acquire other relevant needs assessment data acquired in
+2 coordination and cooperation with the districts for
+3 purposes of this evaluation and prioritization. The
+4 commission shall give due consideration to district
+5 facility plans developed under W.S. 21-15-116 in performing
+6 this evaluation and prioritization. To conduct the
+7 evaluation and prioritization, the commission shall
+8 establish two (2) three (3) schedules for building and
+9 facility remediation on a statewide basis using appropriate
+10 scoring systems, as described in paragraphs (i), and (iii)
+11 and (vii) of this subsection. Under each of the two (2)
+12 three (3) schedules the commission shall prioritize
+13 educational building and facility needs that impede the
+14 delivery of the prescribed statewide educational program.
+15 Remediation undertaken under these schedules shall over
+16 time bring all buildings and facilities to the levels set
+17 by the statewide adequacy standards promulgated under W.S.
+18 21-15-115(a). The commission shall annually develop:
+19
+20 (vii) One (1) schedule for component projects.
+21 The schedule shall include minor capital construction
+22 projects and projects to repair, replace or upgrade a poor
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 component, equipment or system of a school building or
+2 facility to the extent payments under W.S. 21-15-109 for
+3 the same budget period are insufficient to complete the
+4 project.
+5
+6 21-15-119. Commission budget and funding
+7 recommendations.
+8
+9 (a) Notwithstanding W.S. 9-2-1012, the commission
+10 shall annually, not later than September 1, develop and
+11 submit a recommended budget for projects and school capital
+12 construction financing to the governor, through the state
+13 budget department and to the select committee on school
+14 facilities. The department shall prepare and provide
+15 information as requested by the commission. The commission
+16 shall include with its recommended budget to the select
+17 committee the prioritized schedules of projects specified
+18 in W.S. 21-15-117 including the amounts allocated to each
+19 project and the annual building status report specified
+20 under W.S. 21-15-121. The recommended budget submitted by
+21 the commission shall include:
+22
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0288
+Committee Formal
+Draft
+1.0
+1 (i) The estimated costs and proposed funding
+2 amounts for all projects determined under W.S. 21-15-117
+3 and 21-15-118 and proposed for that budget period, together
+4 with estimated expenditures for major building and facility
+5 repair and replacement program payments under W.S.
+6 21-15-109 for the same budget period. To the extent the
+7 amount of payments under W.S. 21-15-109 for the same budget
+8 period are insufficient to repair, replace or upgrade a
+9 poor component, equipment or system of a school building or
+10 facility, the recommended budget may separately identify
+11 and request additional amounts necessary to repair, replace
+12 or upgrade the poor component, equipment or system. Except
+13 as otherwise provided by law, any supplemental funding
+14 appropriated in response to a budget recommendation
+15 submitted under this paragraph shall be conditioned on the
+16 school district amounts available in the separate account
+17 established under W.S. 21-15-109(e) for major building and
+18 facility repair and replacement;
+19
+20 Section 2. This act is effective July 1, 2027.
+21
+22 (END)
+11 [Bill Number]

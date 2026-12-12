@@ -1,0 +1,247 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.6
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0057
+Working Draft
+0.6
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE JOINT RESOLUTION NO.
+Statutory trust funds-inviolate status.
+Sponsored by: Joint Travel, Recreation, Wildlife & Cultural
+Resources Interim Committee
+A JOINT RESOLUTION
+for
+1 A JOINT RESOLUTION to amend the Wyoming Constitution to
+2 provide that specified statutorily created trust funds are
+3 inviolate and to provide conditions and requirements for the
+4 investment and expenditure of monies and investment earnings
+5 of the specified trust funds.
+6
+7 BE IT RESOLVED BY THE LEGISLATURE OF THE STATE OF WYOMING,
+8 two-thirds of all the members of the two houses, voting
+9 separately, concurring therein:
+10
+11 Section 1. The following proposal to amend the Wyoming
+12 Constitution by creating Article 15, Section 21 is proposed
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0057
+Working Draft
+0.6
+1 for submission to the electors of the State of Wyoming at the
+2 next general election for approval or rejection to become
+3 valid as a part of the Constitution if ratified by a majority
+4 of the electors at the election:
+5
+6 Article 15, Section 21. Specific purpose trust funds;
+7 inviolate; investments; distribution and expenditure of
+8 funds.
+9
+10 (a) The following funds and accounts created in the
+11 Wyoming statutes and designated in this subsection shall be
+12 designated as permanent funds and shall remain inviolate:
+13
+14 (i) The separate statutory trust account within
+15 the game and fish fund;
+16
+17 ***********************************************************
+18 *******************
+19 STAFF COMMENT
+20
+21 The reference in paragraph (i) above is meant to reference
+22 the trust account created in W.S. 23-1-501(f). The Committee
+23 may wish to consider the challenges with the vagueness of the
+24 description (along with the challenges of citing a statute in
+25 the Wyoming Constitution).
+26
+27 The Committee may wish to consider whether a separate bill
+28 draft would be helpful to give the account in W.S. 23-1-
+29 501(f) a specific name (which then could be used in this
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0057
+Working Draft
+0.6
+1 constitutional amendment) or a bill draft to reference this
+2 new constitutional provision (which would only take effect if
+3 the amendment is adopted).
+4
+5 ***********************************************************
+6 *******************
+7
+8 (ii) The 988 system trust fund;
+9
+10 (iii) The Wyoming outdoor recreation and tourism
+11 trust fund account.
+12
+13 (b) The following shall apply to the trust funds and
+14 accounts specified in subsection (a) of this section:
+15
+16 (i) The monies in each specified fund or account,
+17 including all monies deposited in the fund or account from
+18 whatever source, shall remain inviolate;
+19
+20 (ii) The monies in each fund or account shall be
+21 invested as prescribed by the legislature and may be invested
+22 in the same manner as other permanent funds of the state;
+23
+24 (iii) The investment earnings of each fund or
+25 account shall be annually made available for expenditure for
+26 the purposes specified by law for each fund or account;
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0057
+Working Draft
+0.6
+1
+2 (iv) The legislature may provide for use of the
+3 investment earnings to protect the funds from inflation and
+4 to even fluctuations in earnings over time;
+5
+6 (v) The legislature may regulate by law the manner
+7 in which investment earnings are expended for each fund or
+8 account.
+9
+10 ***********************************************************
+11 *******************
+12 STAFF COMMENT
+13
+14 In 2025, the Legislature enacted Senate File 70, which removed
+15 the inviolate status of the corpuses of the Wyoming Wildlife
+16 Natural Resource Trust Fund and the Wyoming Cultural Trust
+17 Fund and established spending policies that transfer funds
+18 (whether annual investment earnings or other funds in the
+19 trust corpus) to an income account for expenditure. The
+20 language for these two funds in subsections (c) and (d) below
+21 is different to account for 2025 Senate File 70.
+22
+23 The Committee may wish to consider whether other accounts
+24 should be subject to the conditions in these subsections (or
+25 whether the WWNRT and Cultural Trust Funds should be subject
+26 to the inviolate nature and conditions in the subsections
+27 above).
+28
+29 ***********************************************************
+30 *******************
+31
+32 (c) The following funds and accounts created in the
+33 Wyoming statutes shall be designated as permanent funds,
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0057
+Working Draft
+0.6
+1 subject to the expenditure of funds from the fund or account
+2 only as authorized by paragraph (d)(vi) of this section, and
+3 shall remain inviolate, subject to subsection (d) of this
+4 section and subject to the expenditure of funds from the fund
+5 or account only as authorized by paragraph (d)(vi) of this
+6 section:
+7
+8 (i) The Wyoming cultural trust fund;
+9
+10 (ii) The Wyoming wildlife and natural resource
+11 trust account.
+12
+13 (d) The following shall apply to the trust funds and
+14 accounts specified in subsection (c) of this section:
+15
+16 (i) The monies in each specified fund or account,
+17 including all monies deposited in the fund or account from
+18 whatever source, shall remain inviolate, except as provided
+19 in paragraph (vi) of this subsection;
+20
+21 (ii) The monies in each fund or account shall be
+22 invested as prescribed by the legislature and may be invested
+23 in the same manner as other permanent funds of the state;
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0057
+Working Draft
+0.6
+1
+2 (iii) The investment earnings of each fund or
+3 account shall be deposited into the fund or account;
+4
+5 (iv) The legislature may provide for use of the
+6 investment earnings to protect the funds from inflation and
+7 to even fluctuations in earnings over time;
+8
+9 (v) The legislature may regulate by law the manner
+10 in which investment earnings are expended for each fund or
+11 account to provide for the expenditure of funds from the fund
+12 or account;
+13
+14 (vi) If an annual spending guarantee or limit is
+15 established for a fund or account in accordance with paragraph
+16 (v) of this subsection, then funds may be credited from the
+17 account or fund as determined by the legislature in an amount
+18 not to exceed the annual spending guarantee or limit and only
+19 for the purposes specified for the fund or account.
+20
+21 Section 2. That the Secretary of State shall endorse
+22 the following statement on the proposed amendment:
+23
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0057
+Working Draft
+0.6
+1 The Legislature has established various trust funds and
+2 accounts in state law that designate the principal of those
+3 funds and accounts as permanent or inviolate, meaning that
+4 the monies within those funds and accounts cannot be spent
+5 without further legislative action. The earnings from the
+6 investment of monies in the funds and accounts are generally
+7 only allowed to be used for specified purposes of the trust
+8 fund or account. Because these protections are only in state
+9 law, they do not have the same legal force as a constitutional
+10 restriction.
+11
+12 The adoption of this amendment would move the protection of
+13 the principal of five (5) of these trust funds and accounts
+14 previously created by state law in the Wyoming Constitution.
+15 The funds and accounts are divided into two groups for this
+16 amendment. For the first group, three (3) funds are designated
+17 as inviolate or protected in this amendment. The 988 System
+18 Trust Fund, the Wyoming Outdoor Recreation and Tourism Trust
+19 Fund Account, and the inviolate trust account established
+20 within the Wyoming Game and Fish Fund would be completely
+21 inviolate and protected. For these three (3) accounts, the
+22 Legislature could not appropriate or spend the protected
+23 principal of each account, while the Legislature could pass
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0057
+Working Draft
+0.6
+1 laws to spend only the investment earnings of each fund or
+2 account for specified purposes.
+3
+4 For the second group, two (2) funds would be partially
+5 inviolate or partially protected: the Wyoming Wildlife and
+6 Natural Resource Trust Account and the Wyoming Cultural Trust
+7 Fund. For these two (2) funds, investment earnings would be
+8 deposited into and counted with the principal of the account,
+9 and the Legislature could pass laws to determine a percentage
+10 of the fund that could be spent each year, regardless of the
+11 amount of investment earnings earned that year. The only way
+12 that principal could be spent from either of these accounts
+13 is if the investment earnings for a particular year do not
+14 meet or exceed an annual spending amount that the Legislature
+15 has determined by law. For all five (5) accounts, this
+16 amendment specifies requirements, conditions, and limitations
+17 for the investment of the accounts and the spending of
+18 investment earnings.
+19
+20 (END)
+8 [Bill Number]

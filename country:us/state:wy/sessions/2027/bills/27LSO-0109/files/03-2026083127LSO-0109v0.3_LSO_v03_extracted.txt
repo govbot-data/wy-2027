@@ -1,0 +1,90 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0109
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Residential property tax mills.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to taxation and revenue; limiting the
+2 applicability of specified mills to residential real
+3 property used as a primary residence by the owner of the
+4 property; repealing a related property tax exemption;
+5 making conforming amendments; specifying applicability; and
+6 providing for an effective date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 39-11-101(a) by creating a new
+11 paragraph (xix) and 39-13-104(d)(i) are amended to read:
+12
+13 39-11-101. Definitions.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0109
+Working Draft
+0.3
+1
+2 (a) As used in this act unless otherwise specifically
+3 provided:
+4
+5 (xix) "Residential real property" means real
+6 property improved by a dwelling designed to house not more
+7 than three (3) families and includes associated residential
+8 land where the dwelling is located if the land is owned by
+9 the owner of the dwelling. The dwelling may be any type of
+10 dwelling including a single family home, modular home,
+11 mobile home, townhouse or an individual condominium unit if
+12 the dwelling is used as a residence.
+13
+14 39-13-104. Taxation rate.
+15
+16 (d) There shall be annually levied and assessed upon
+17 the taxable value of property within the limits of Wyoming
+18 school districts the following school taxes when
+19 applicable:
+20
+21 (i) Not to exceed the number of mills provided
+22 by W.S. 21-13-102, provided that zero (0) mills shall be
+23 assessed on residential real property under this paragraph
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0109
+Working Draft
+0.3
+1 if the owner of the residential real property submits a
+2 claim to the county assessor not later than March 1 of each
+3 year on forms provided by the department of revenue
+4 demonstrating that the person is the owner of the property
+5 and that the property is the person's primary residence;
+6
+7 Section 2. W.S. 39-11-105(a)(xlvi) is repealed.
+8
+9 ***********************************************************
+10 *******************
+11 STAFF COMMENT
+12 The exemption repealed by this section is the 25% homeowner
+13 tax exemption.
+14 ***********************************************************
+15 *******************
+16
+17 Section 3. This act shall first apply to the tax year
+18 beginning January 1, 2028.
+19
+20 Section 4. This act is effective July 1, 2027.
+21
+22 (END)
+3 [Bill Number]

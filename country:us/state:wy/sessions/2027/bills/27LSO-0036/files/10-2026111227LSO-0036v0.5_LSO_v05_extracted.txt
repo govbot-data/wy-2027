@@ -1,0 +1,157 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0036
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Worker's compensation-dispatchers.
+Sponsored by: Joint Labor, Health & Social Services Interim
+Committee
+A BILL
+for
+1 AN ACT relating to worker's compensation; amending
+2 definitions to provide specified worker's compensation
+3 benefits to dispatchers; amending definitions to expand
+4 which health care providers can diagnose a mental injury;
+5 and providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 27-14-102(a)(xi)(J)(II) and (xxxi) is
+10 amended to read:
+11
+12 27-14-102. Definitions.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0036
+Working Draft
+0.5
+1
+2 (a) As used in this act:
+3
+4 (xi) "Injury" means any harmful change in the
+5 human organism other than normal aging and includes damage
+6 to or loss of any artificial replacement and death, arising
+7 out of and in the course of employment while at work in or
+8 about the premises occupied, used or controlled by the
+9 employer and incurred while at work in places where the
+10 employer's business requires an employee's presence and
+11 which subjects the employee to extrahazardous duties
+12 incident to the business. "Injury" does not include:
+13
+14 (J) Any mental injury unless it is:
+15
+16 (II) Experienced by a first responder
+17 and established by clear and convincing evidence, which
+18 shall include a diagnosis by a licensed psychiatrist,
+19 licensed clinical psychologist, or psychiatric mental
+20 health nurse practitioner or other health care provider
+21 qualified within their scope of practice to make mental
+22 health diagnoses and meeting criteria established in the
+23 most recent edition of the diagnostic and statistical
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0036
+Working Draft
+0.5
+1 manual of mental disorders published by the American
+2 Psychiatric Association. The mental injury shall not be
+3 considered a compensable injury if the mental injury is
+4 directly attributed to disciplinary action, work
+5 evaluation, job transfer, layoff, demotion, termination or
+6 similar action taken by an employer. In no event shall any
+7 disability benefit for a compensable mental injury under
+8 this subdivision extend more than thirty-six (36) months
+9 beyond the diagnosis of a compensable injury.
+10
+11 (xxxi) "First responder" means a peace officer
+12 or an employee who is employed or volunteers as a
+13 firefighter, search and rescue personnel, or ambulance
+14 personnel or a dispatcher as defined in W.S. 9-1-
+15 701(a)(xiii), which shall also include employees of a
+16 government body operating a public safety answering point;
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21
+22 The definition of "dispatcher" cited above reads as
+23 follows:
+24
+25 9-1-701. Definitions.
+26
+27 (a) As used in this act:
+28
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0036
+Working Draft
+0.5
+1 (xiii) "Dispatcher" means a person who is
+2 employed by a state, county or municipal law enforcement
+3 agency, fire service or licensed ambulance service on a
+4 full or part-time basis, to answer and dispatch calls for
+5 emergency and nonemergency situations via designated law
+6 enforcement and emergency telecommunications equipment;
+7
+8 By including dispatchers within the definition of "first
+9 responder" above, dispatchers will qualify for worker's
+10 compensation for mental injuries, as indicated by W.S. 27-
+11 14-102(a)(xi)(J)(II):
+12
+13 27-14-102. Definitions.
+14
+15 (a) As used in this act:
+16
+17 (xi) "Injury" means any harmful change in the
+18 human organism other than normal aging and includes damage
+19 to or loss of any artificial replacement and death, arising
+20 out of and in the course of employment while at work in or
+21 about the premises occupied, used or controlled by the
+22 employer and incurred while at work in places where the
+23 employer's business requires an employee's presence and
+24 which subjects the employee to extrahazardous duties
+25 incident to the business. "Injury" does not include:
+26
+27 (J) Any mental injury unless it is:
+28
+29 (II) Experienced by a first responder
+30 and established by clear and convincing evidence, which
+31 shall include a diagnosis by a licensed psychiatrist,
+32 licensed clinical psychologist or psychiatric mental health
+33 nurse practitioner meeting criteria established in the most
+34 recent edition of the diagnostic and statistical manual of
+35 mental disorders published by the American Psychiatric
+36 Association. The mental injury shall not be considered a
+37 compensable injury if the mental injury is directly
+38 attributed to disciplinary action, work evaluation, job
+39 transfer, layoff, demotion, termination or similar action
+40 taken by an employer. In no event shall any disability
+41 benefit for a compensable mental injury under this
+42 subdivision extend more than thirty-six (36) months beyond
+43 the diagnosis of a compensable injury.
+44
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0036
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3
+4
+5 Section 2. This act is effective July 1, 2027.
+6
+7 (END)
+5 [Bill Number]

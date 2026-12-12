@@ -1,0 +1,2764 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Wyoming Personal Data Ownership Act.
+Sponsored by: Select Committee on Blockchain, Financial
+Technology and Digital Innovation Technology
+A BILL
+for
+1 AN ACT relating to property, conveyances and security
+2 transactions; classifying personal data as intangible
+3 personal property; classifying personal data into tiers;
+4 specifying protections for personal data; establishing
+5 ownership rights in personal data; providing access
+6 authority for personal data; establishing rights of data
+7 owners; providing duties of data custodians; requiring
+8 registration of data brokers; requiring the secretary of
+9 state to establish a centralized deletion mechanism for
+10 personal data held by data brokers; providing a civil cause
+11 of action; specifying and authorizing remedies; providing
+12 civil penalties; amending the Wyoming Governmental Claims
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 Act; providing definitions; making conforming amendments;
+2 requiring rulemaking; specifying applicability; and
+3 providing for effective dates.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 ***********************************************************
+8 *******************
+9 STAFF COMMENT
+10 The Select Committee may wish to consider the broader legal
+11 and practical implications of classifying personal data as
+12 intangible personal property and granting data owners full
+13 property rights in that data. This approach would represent
+14 a significant change from existing privacy and consumer
+15 protection frameworks, which generally regulate the
+16 collection, use, disclosure, and retention of personal data
+17 without necessarily treating the data itself as property
+18 owned by an individual. By creating a property-rights
+19 framework, this bill draft may affect how courts, regulated
+20 entities, government entities, and data owners understand
+21 ownership, possession, licensing, transfer, inheritance,
+22 remedies, and enforcement with respect to personal data.
+23 Because of the nuance and complexity of the property and
+24 rights at issue, this bill draft may have unintended
+25 consequences.
+26
+27 The Select Committee may wish to consider whether
+28 additional clarification is necessary regarding the scope
+29 and boundaries of the ownership interest in personal data
+30 that is being created. For example, the bill draft may
+31 raise questions regarding when personal data is created,
+32 who owns personal data relating to more than one person and
+33 how the ownership interest applies when another person has
+34 lawfully collected, possessed, processed, or relied on the
+35 data before the effective date of this act.
+36
+37 Because this bill draft would create a new statutory
+38 property-rights framework for personal data, there may be
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 legal, operational or practical consequences that cannot be
+2 fully identified or anticipated in advance.
+3 ***********************************************************
+4 *******************
+5
+6 Section 1. W.S. 1-39-125, 34-31-101 through 34-31-115
+7 and 34-31-117 are created to read:
+8
+9 1-39-125. Liability; Wyoming Personal Data Ownership
+10 Act.
+11
+12 A governmental entity is liable for damages resulting from
+13 a violation of the Wyoming Personal Data Ownership Act.
+14
+15 CHAPTER 31
+16 WYOMING PERSONAL DATA OWNERSHIP ACT
+17
+18 34-31-101. Short title.
+19
+20 This chapter shall be known and may be cited as the
+21 "Wyoming Personal Data Ownership Act."
+22
+23 34-31-102. Purposes; construction.
+24
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 The Select Committee may wish to consider whether this
+5 purpose section is necessary.
+6 ***********************************************************
+7 *******************
+8
+9 (a) The purpose of this chapter is to recognize that
+10 personal data constitutes intangible personal property of
+11 the data owner and to protect the ownership interest of
+12 Wyoming residents in their personal data as provided by
+13 this chapter.
+14
+15 (b) This chapter shall not be construed to:
+16
+17 (i) Authorize the permanent alienation or waiver
+18 of any ownership interest in personal data or non-waivable
+19 right established under this chapter;
+20
+21 ***********************************************************
+22 *******************
+23 STAFF COMMENT
+24 The Select Committee may wish to consider whether paragraph
+25 (b)(i) reflects the intended limitation on a data owner's
+26 ability to permanently transfer personal data. As drafted,
+27 the paragraph appears to prohibit a data owner from
+28 permanently selling, assigning, or waiving the data owner's
+29 title to personal data or ownership interest in personal
+30 data, even if the data owner voluntarily agrees to do so.
+31 If the result is not intended, the Select Committee may
+32 wish to consider whether permanent transfers should be
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 allowed to some personal data or under specified
+2 safeguards.
+3 ***********************************************************
+4 *******************
+5
+6 (ii) Regulate, restrict or impose liability for
+7 expression, expressive conduct or expressive association
+8 protected by the first amendment to the United States
+9 constitution, Article 1, Section 20 of the Wyoming
+10 constitution or Article 1, Section 21 of the Wyoming
+11 constitution;
+12
+13 (iii) Authorize a government entity to acquire
+14 personal data through a legal process that is not otherwise
+15 authorized by law or to reduce or limit any requirement
+16 imposed on a government entity under W.S. 9-21-201 through
+17 9-21-203;
+18
+19 (iv) Restrict access to information required to
+20 be available for public inspection under the Public Records
+21 Act;
+22
+23 (v) Preclude or limit any common law claim
+24 relating to property or personal data or remedy otherwise
+25 available under law.
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (c) No person shall avoid the requirements of this
+3 chapter by using a form, label, contractual
+4 characterization, affiliate relationship, intermediary,
+5 organizational structure or transaction structure that has
+6 the purpose or effect of evading or circumventing this
+7 chapter. In applying this chapter, the substance and
+8 practical effect of a person's conduct, transaction,
+9 arrangement, relationship or course of dealing shall
+10 control over the form, label or characterization used by
+11 the person.
+12
+13 (d) No person shall avoid classification as a data
+14 custodian or a service provider under this chapter by
+15 using, directing, controlling, deploying or making
+16 available an artificial intelligence system or automated
+17 system to process personal data. For purposes of this
+18 chapter, a person that uses, directs, controls, deploys or
+19 makes available an artificial intelligence system or
+20 automated system to process personal data shall be subject
+21 to the duties, liabilities and obligations applicable to
+22 that person under this chapter.
+23
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 The Select Committee may wish to consider whether
+5 subsection (d) sufficiently addresses artificial
+6 intelligence systems and automated systems under the
+7 Wyoming Personal Data Ownership Act. As drafted, an
+8 artificial intelligence system itself may not be a "person"
+9 and therefore may not independently qualify as a data
+10 custodian or service provider. Subsection (d) is intended
+11 to clarify that a person may not avoid duties, liabilities
+12 or obligations under this chapter by using, directing,
+13 controlling, deploying or making available an artificial
+14 intelligence system or automated system to process personal
+15 data.
+16 ***********************************************************
+17 *******************
+18
+19 34-31-103. Definitions.
+20
+21 (a) As used in this chapter:
+22
+23 (i) "Access authority" means a data license,
+24 owner-granted authorization or lawful use that authorizes
+25 the processing of personal data under this chapter for an
+26 authorized purpose;
+27
+28 (ii) "Affirmative consent" means consent that is
+29 freely given, specific, informed, unambiguous and
+30 revocable. "Affirmative consent" shall not include silence,
+31 pre-checked boxes, default settings, non-negotiable terms,
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 continued use or any action obtained through a dark
+2 pattern;
+3
+4 (iii) "Authorized purpose" means the purpose for
+5 processing personal data that is expressly authorized by an
+6 access authority, statutory servitude, employment data
+7 authorization, court order, warrant or other authorization
+8 expressly provided under this chapter or other applicable
+9 law;
+10
+11 (iv) "Authorized representative" means any of the
+12 following:
+13
+14 (A) A parent or legal guardian of a data
+15 owner who is a minor;
+16
+17 (B) A personal representative of a deceased
+18 data owner's estate;
+19
+20 (C) A person who has been granted a power of
+21 attorney by a data owner and who is expressly authorized to
+22 exercise rights on behalf of the data owner under this
+23 chapter;
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (D) A court appointed guardian or
+3 conservator.
+4
+5 (v) "Behavioral advertising" means the selection
+6 or delivery of an advertisement to a data owner based on
+7 personal data obtained or inferred from the data owner's
+8 activities over time or across nonaffiliated websites,
+9 applications, services or devices. "Behavioral advertising"
+10 shall not include contextual advertising;
+11
+12 (vi) "Biometric identifier" means data generated
+13 from one (1) or more biological, physiological or
+14 behavioral characteristics of a natural person that is used
+15 or reasonably capable of being used to identify a specific
+16 natural person, including a fingerprint, palm print,
+17 voiceprint, vocal biomarkers, eye retina or iris scan, hand
+18 geometry, facial geometry or templates, gait patterns or
+19 rhythms or any other biological, physiological or
+20 behavioral characteristic that is used to identify a
+21 specific natural person. "Biometric identifier" shall not
+22 include:
+23
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (A) A physical or digital photograph or data
+2 derived from a physical or digital photograph, unless the
+3 photograph or derived data is processed or retained for
+4 processing to generate a biometric identifier, in whole or
+5 in part, for the purpose of identifying or verifying the
+6 identity of a specific natural person;
+7
+8 (B) A video or audio recording or data
+9 derived from a video or audio recording, unless the video
+10 or audio recording or derived data is processed or retained
+11 for processing to generate a biometric identifier, in whole
+12 or in part, for the purpose of identifying or verifying the
+13 identity of a specific natural person.
+14
+15 (vii) "Commercial exploitation" means processing
+16 personal data primarily for monetary gain or other
+17 commercial gain, including sales, licensing, behavioral
+18 advertising, targeted marketing, profiling for commercial
+19 purposes, training of an artificial intelligence or
+20 automated system and developing a product or service for
+21 commercial distribution. "Commercial exploitation" shall
+22 not include:
+23
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (A) Any voluntary communication with the
+2 data owner that the data owner initiates or terminates;
+3
+4 (B) The creation, production, distribution
+5 or promotion of expression or expressive conduct, provided
+6 that the personal data used is not sold, transferred or
+7 combined with personal data from another source to develop
+8 individualized profiles.
+9
+10 ***********************************************************
+11 *******************
+12 STAFF COMMENT
+13 The Select Committee may wish to consider whether the
+14 definition of "commercial exploitation" is sufficiently
+15 clear and whether it appropriately distinguishes between
+16 commercial monetization of personal data and ordinary
+17 operational processing, customer communications, expressive
+18 conduct, and other lawful uses authorized under this
+19 chapter.
+20 ***********************************************************
+21 *******************
+22
+23 (viii) "Contextual advertising" means the
+24 selection or delivery of an advertisement based solely on
+25 the content of the website, application, service, search
+26 query or transaction that the data owner is currently
+27 interacting with. "Contextual advertising" shall not
+28 include advertising that uses personal data to identify,
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 profile or target the data owner over time or across
+2 nonaffiliated websites, applications, services or devices;
+3
+4 (ix) "Dark pattern" means a user interface or
+5 choice architecture that is designed or has the reasonably
+6 foreseeable effect of materially subverting, impairing or
+7 interfering with a data owner's autonomy, decision-making
+8 or choice regarding the processing of personal data;
+9
+10 (x) "Data broker" means a data custodian who, in
+11 the ordinary course of business, knowingly collects,
+12 aggregates, sells, licenses, transfers or provides access
+13 to personal data of persons with whom the data custodian
+14 does not have a direct relationship if the sale, licensing,
+15 transfer or provision of access to that personal data is a
+16 material part of the data custodian's business;
+17
+18 (xi) "Data custodian" means any person that
+19 processes or derives commercial value from the personal
+20 data of a data owner, regardless of the location of the
+21 person or of any direct relationship with the data owner.
+22 "Data custodian" shall not include a person who solely
+23 provides passive technical infrastructure and does not
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 determine the purpose of processing or deriving commercial
+2 value from the personal data;
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 As currently drafted, the definition of "data custodian"
+8 applies regardless of the person’s location or whether the
+9 person has a direct relationship with the data owner. This
+10 is intended to conform the bill draft to a property-rights
+11 framework by treating the data owner's ownership interest
+12 in personal data as continuing despite disclosure, copying,
+13 transfer, processing, or possession by another person
+14 outside of Wyoming. Under this approach, the data owner’s
+15 property right follows the personal data and is not
+16 extinguished based on the location of the person holding or
+17 processing the personal data.
+18
+19 The Select Committee may wish to consider whether applying
+20 the definition regardless of the location of the person
+21 creates any legal issue regarding personal jurisdiction,
+22 due process, and extraterritorial application. A court may
+23 require a showing that an out-of-state person has
+24 sufficient contacts with Wyoming or has purposefully
+25 directed conduct toward Wyoming residents before the
+26 chapter can be enforced against that person. The Select
+27 Committee may wish to consider whether to retain the
+28 "regardless of the location" standard to reflect the
+29 intended property-rights approach or whether to add a
+30 Wyoming nexus requirement to reduce potential
+31 constitutional challenges.
+32 ***********************************************************
+33 *******************
+34
+35 (xii) "Data license" means an authorization,
+36 agreement or instrument granted or purportedly granted by
+37 the data owner to permit the processing of specified
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 personal data for an authorized purpose in accordance with
+2 the requirements of W.S. 34-31-111;
+3
+4 (xiii) "Data owner" means a natural person who is
+5 a Wyoming resident and to whom personal data relates or to
+6 whom personal data is linked or reasonably linkable;
+7
+8 (xiv) "Deidentified data" means data that cannot
+9 reasonably be used, alone or in combination with other
+10 information reasonably available under generally accepted
+11 technical, administrative and organizational standards, to
+12 identify, infer information about or otherwise be linked to
+13 a specific natural person, personal digital identity or
+14 device linked to a natural person or personal digital
+15 identity. Removal of direct identifiers alone shall be
+16 insufficient to constitute deidentified data;
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21 This definition differs from the definition of
+22 "deidentified data" in W.S. 9-21-201(a)(i). The Select
+23 Committee may wish to consider whether the definition of
+24 "deidentified data" in this bill draft should be conformed
+25 to W.S. 9-21-201(a)(i), whether W.S. 9-21-201(a)(i) should
+26 be amended to conform to this bill draft, or whether the
+27 Select Committee intends differing definitions.
+28
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 9-21-201. Definitions.
+2
+3 (a) As used in this article:
+4
+5 (i) "Deidentified data" means data that cannot
+6 reasonably be used to infer information about, or otherwise
+7 be linked to, an identified or identifiable natural person
+8 or personal digital identity or a device linked to a
+9 natural person or personal digital identity;
+10 ***********************************************************
+11 *******************
+12
+13 (xv) "Derived data" means data, information,
+14 inference, prediction, score, classification, profile or
+15 other output that is created, generated or inferred through
+16 a computational, statistical or inferential process applied
+17 to personal data, whether alone or in combination with
+18 other data, and that is linked or reasonably linkable to an
+19 identified or identifiable natural person or personal
+20 digital identity. "Derived data" shall not include a
+21 generalized model, model weights, aggregate data or
+22 deidentified data;
+23
+24 (xvi) "Financial account data" means information
+25 concerning a natural person's financial accounts, payment
+26 credentials, account numbers, account access credentials,
+27 transaction history, account balances or financial
+28 holdings;
+15 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (xvii) "Geolocation data" means information
+3 derived from technology that identifies or is reasonably
+4 capable of identifying the present or past physical
+5 location of a natural person or device of a natural person
+6 with sufficient precision to locate the natural person or
+7 device within a radius of one thousand seven hundred fifty
+8 (1,750) feet;
+9
+10 (xviii) "Government entity" means the state and
+11 all its political subdivisions, agencies, instrumentalities
+12 and institutions and any local government entity and its
+13 agencies, instrumentalities and institutions;
+14
+15 ***********************************************************
+16 *******************
+17 STAFF COMMENT
+18 This definition of "government entity" is broader than the
+19 definition of "government entity" in W.S. 9-21-201(a)(ii).
+20 W.S. 9-21-201(a)(ii) expressly excludes the judicial branch
+21 of government and any law enforcement agency in Wyoming.
+22 This bill draft does not exclude those entities in order to
+23 apply more broadly to all state and local governmental
+24 entities. The Select Committee may wish to consider whether
+25 the broader definition is intended and whether any
+26 conforming language is necessary to clarify the
+27 relationship between this chapter and W.S. 9-21-201 through
+28 9-21-203.
+29
+30 9-21-201. Definitions.
+31
+16 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (a) As used in this article:
+2
+3 (ii) "Government entity" means the state and all
+4 its political subdivisions, agencies, instrumentalities and
+5 institutions and any local government entity. "Government
+6 entity" shall not include the judicial branch of government
+7 or any law enforcement agency in Wyoming;
+8 ***********************************************************
+9 *******************
+10
+11 (xix) "Identified or identifiable natural person"
+12 means a natural person who is identified or who can
+13 reasonably be identified, directly or indirectly, by
+14 reference to an identifier, personal digital identity or
+15 other information that, alone or in combination with other
+16 reasonably available information, links or is reasonably
+17 linkable to the natural person;
+18
+19 ***********************************************************
+20 *******************
+21 STAFF COMMENT
+22 This definition differs from the definition of "identified
+23 or identifiable natural person" in W.S. 9-21-201(a)(iii).
+24 The definition in this bill draft appears to more closely
+25 conform to the bill draft's use of "reasonably linkable"
+26 and its references to personal digital identity. The Select
+27 Committee may wish to consider whether to retain the
+28 definition in this bill draft for internal consistency,
+29 conform the definition to W.S. 9-21-201(a)(iii), amend W.S.
+30 9-21-201(a)(iii) to conform to this bill draft, or whether
+31 the Select Committee intends differing definitions.
+32
+33 9-21-201. Definitions.
+34
+35 (a) As used in this article:
+36
+17 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (iii) "Identified or identifiable natural
+2 person" means a natural person who can be readily
+3 identified, directly or indirectly, by reference to an
+4 identifier such as a name, an identification number,
+5 specific geolocation data or an online identifier;
+6 ***********************************************************
+7 *******************
+8
+9 (xx) "Individualized derived data" means derived
+10 data that is linked or reasonably linkable to an identified
+11 or identifiable natural person or to a personal digital
+12 identity;
+13
+14 (xxi) "Lawful use" means a statutory, non-
+15 possessory privilege created under W.S. 34-31-111 that
+16 authorizes processing of personal data for an authorized
+17 purpose without a data license, owner-granted
+18 authorization, user-directed disclosure or any other
+19 authorization from the data owner;
+20
+21 (xxii) "Minimum necessary" means the least amount
+22 and least identifying form of personal data sufficient to
+23 accomplish the authorized purpose under the applicable
+24 access authority or statutory servitude, considering the
+25 highest tier classification applicable to the personal data
+26 under W.S. 34-31-105;
+18 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 ***********************************************************
+3 *******************
+4 STAFF COMMENT
+5 The Select Committee may wish to consider whether the
+6 definition of "minimum necessary" provides sufficient
+7 guidance for data custodians and courts. The definition
+8 requires use of the least amount and least identifying form
+9 of personal data sufficient to accomplish the authorized
+10 purpose, but it may be unclear how that standard will be
+11 applied in different operational, technical, or legal
+12 contexts. The Select Committee may wish to consider whether
+13 additional objective factors should be included.
+14 ***********************************************************
+15 *******************
+16
+17 (xxiii) "Minor" means a natural person under the
+18 age of eighteen (18) years;
+19
+20 (xxiv) "Neural data" means information that is
+21 generated by measuring the activity of a natural person's
+22 central or peripheral nervous system and that is not
+23 inferred from nonneural information;
+24
+25 ***********************************************************
+26 *******************
+27 STAFF COMMENT
+28 The definition of "neural data" is from the definition of
+29 "neural data" in the California Consumer Privacy Act of
+30 2018. The Select Committee may wish to consider whether
+31 that definition is appropriate for this bill draft or
+32 whether it should be revised to better fit Wyoming's
+33 property-rights framework for personal data.
+34 ***********************************************************
+35 *******************
+19 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (xxv) "Owner-granted authorization" means a
+3 voluntary, non-assignable permission granted or purportedly
+4 granted by a data owner or authorized representative under
+5 W.S. 34-31-111 to an identified recipient for an authorized
+6 noncommercial purpose. "Owner-granted authorization" shall
+7 not include a data license or a user-directed disclosure;
+8
+9 (xxvi) "Personal data" means information that is
+10 linked or reasonably linkable to an identified or
+11 identifiable natural person or to a personal digital
+12 identity. "Personal data" shall include individualized
+13 derived data but shall not include deidentified data;
+14
+15 ***********************************************************
+16 *******************
+17 STAFF COMMENT
+18 For the Select Committee's reference, "personal digital
+19 identity" is not defined in this bill draft because it is
+20 defined in W.S. 8-1-102(a)(xviii). Under W.S. 8-1-102(a),
+21 that definition applies to all Wyoming statutes unless the
+22 Legislature clearly specifies a different meaning or
+23 interpretation or the context clearly requires a different
+24 meaning.
+25
+26 8-1-102. Definitions.
+27
+28 (a) As used in the statutes unless the legislature
+29 clearly specifies a different meaning or interpretation or
+30 the context clearly requires a different meaning:
+31
+20 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (xviii) "Personal digital identity" means the
+2 intangible digital representation of, by and for a natural
+3 person, over which he has principal authority and through
+4 which he intentionally communicates or acts;
+5 ***********************************************************
+6 *******************
+7
+8 (xxvii) "Personal health data" means information
+9 relating to the past, present or future physical or mental
+10 health condition of a natural person, the provision of
+11 health care to a natural person or payment for health care.
+12 "Personal health data" shall include health-related
+13 personal data collected, processed or maintained by a
+14 person that is not a covered entity or business associate
+15 under the federal Health Insurance Portability and
+16 Accountability Act;
+17
+18 (xxviii) "Processing" means any operation on
+19 personal data, including collection, retention, storage,
+20 use, disclosure, transmission, sale, transfer, combination,
+21 training of an artificial intelligence or automated system,
+22 erasure and destruction. "Processing" shall not include
+23 transient technical operations or user-directed
+24 disclosures. For purposes of this paragraph, "transient
+25 technical operations" shall include transient packet
+26 routing, signal maintenance, domain resolution, standard
+21 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 security monitoring and transient caching, if no behavioral
+2 profile is created, personal data is not retained beyond
+3 the duration necessary for the technical function and the
+4 personal data is not used for a commercial purpose;
+5
+6 (xxix) "Published personal expression" means
+7 expressive content created, authorized or intentionally
+8 made publicly available for public consumption by the data
+9 owner or by the owner of the personal expression;
+10
+11 (xxx) "Reasonably linkable" means, with respect
+12 to data or information, that the data or information can
+13 reasonably be used alone or in combination with other
+14 reasonably available information to identify or contact a
+15 specific natural person or to associate the data or
+16 information with a specific natural person or personal
+17 digital identity. Aggregation, transformation, derivation,
+18 inference or encoding shall not eliminate linkability if
+19 the resulting data or information remains capable of being
+20 used to identify or contact a specific natural person or to
+21 be associated with a specific natural person or personal
+22 digital identity;
+23
+22 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (xxxi) "Right of reversion" means the right to
+2 terminate all processing authority held by a data custodian
+3 as provided in W.S. 34-31-109;
+4
+5 (xxxii) "Sensitive data" means:
+6
+7 (A) Biometric identifiers;
+8
+9 (B) Genetic data;
+10
+11 (C) Neural data;
+12
+13 (D) Personal health data;
+14
+15 (E) Geolocation data;
+16
+17 (F) Religious belief data;
+18
+19 (G) Political affiliation data;
+20
+21 (H) Financial account data;
+22
+23 (J) Personal data of a minor;
+23 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (K) Personal data that, if disclosed, would
+3 create a substantial risk of physical harm, harassment,
+4 intimidation, persecution, discrimination, deprivation of
+5 liberty or legal rights or targeting of a natural person or
+6 the natural person's lawful property. For purposes of this
+7 subparagraph, a substantial risk may arise from the
+8 collection, aggregation or commercial availability of the
+9 personal data and is not limited to a subsequent use or
+10 disclosure of the personal data. A data owner shall not be
+11 required to demonstrate that misuse has occurred.
+12
+13 ***********************************************************
+14 *******************
+15 STAFF COMMENT
+16 The Select Committee may wish to consider whether
+17 additional definitions are needed for the categories of
+18 "sensitive data" listed in this paragraph. Several
+19 categories, including "genetic data," "religious belief
+20 data," and "political affiliation data" are not separately
+21 defined in this bill draft.
+22
+23 The Select Committee may wish to consider whether those
+24 terms are sufficiently understood in context or whether
+25 definitions should be added to assist data custodians, data
+26 owners, and courts in consistently determining when
+27 personal data falls within a sensitive data category.
+28
+29 The Select Committee may wish to consider whether the
+30 substantial-risk category of "sensitive data" provides
+31 sufficient guidance. This category includes personal data
+32 that, if disclosed, would create a substantial risk of
+33 physical harm, harassment, intimidation, persecution,
+24 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 discrimination, deprivation of liberty or legal rights or
+2 targeting. The Select Committee may wish to consider
+3 whether additional limiting language is needed, such as
+4 requiring the risk to be reasonably foreseeable,
+5 substantial and tied to unlawful conduct or objective
+6 circumstances.
+7 ***********************************************************
+8 *******************
+9
+10 (xxxiii) "Service provider" means a person that
+11 processes personal data on behalf of and under the
+12 instruction of a data custodian pursuant to a written
+13 agreement;
+14
+15 (xxxiv) "Statutory servitude" means the limited,
+16 non-possessory authority to process personal data arising
+17 by operation of law as provided in W.S. 34-31-110;
+18
+19 (xxxv) "Transfer" means any disclosure,
+20 assignment or sharing of personal data with a third-party.
+21 "Transfer" shall not include a disclosure to a service
+22 provider or a user-directed disclosure;
+23
+24 (xxxvi) "User-directed disclosure" means a
+25 specific disclosure of personal data initiated and
+26 controlled by the data owner and made as an exercise of the
+27 data owner's property right;
+25 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (xxxvii) "Verifiable deletion" means the removal,
+3 destruction or deidentification of personal data and
+4 individualized derived data from active systems and from
+5 archives, backups and service providers under a data
+6 custodian's control within the time required by this
+7 chapter, so that the data is no longer reasonably
+8 accessible, recoverable or reasonably linkable to an
+9 identified or identifiable natural person, except to the
+10 extent retention is required or authorized by law;
+11
+12 (xxxviii) "Wyoming resident" means a natural
+13 person domiciled in Wyoming at the time the natural
+14 person's personal data is collected, processed or
+15 transferred or at the time a right under this chapter is
+16 asserted.
+17
+18 34-31-104. Personal data classified as intangible
+19 personal property.
+20
+21 ***********************************************************
+22 *******************
+23 STAFF COMMENT
+24 The Select Committee may wish to consider whether
+25 classifying personal data as intangible personal property
+26 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 may create uncertainty regarding how courts will apply
+2 traditional property law concepts, including the Takings
+3 Clause of the United States Constitution, to personal data.
+4 Because courts may not have existing guidance on how
+5 traditional property law doctrines apply to a newly created
+6 statutory property interest in personal data, the Select
+7 Committee may wish to consider whether additional language
+8 is needed to clarify the scope of the property interest and
+9 the effect of the act on personal data previously
+10 collected, retained, copied, processed, or commercially
+11 used by another person before the effective date of this
+12 act.
+13 ***********************************************************
+14 *******************
+15
+16 (a) Personal data constitutes intangible personal
+17 property of the data owner.
+18
+19 (b) Title to personal data vests in the data owner
+20 when the personal data is created, collected, generated,
+21 derived or becomes linked or reasonably linkable to the
+22 data owner and remains continuously vested in the data
+23 owner. Title to personal data is not alienable, assignable
+24 or transferable during the data owner's life and may pass
+25 only by inheritance or succession as provided by law.
+26 Nothing in this subsection shall prohibit a data owner from
+27 granting access authority or directing a user-directed
+28 disclosure as provided by this chapter. Except for the
+29 limited processing authority expressly authorized under
+30 this chapter, no processing of personal data shall convey,
+27 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 assign, transfer, waive, alienate or otherwise affect title
+2 to the personal data or any ownership interest in the
+3 personal data.
+4
+5 (c) Personal data shall constitute intangible personal
+6 property under this chapter but shall not constitute a
+7 general intangible as defined by W.S. 34.1-9-102(a)(xlii),
+8 investment property as defined by W.S. 34.1-9-102(a)(xlix)
+9 or money as defined by W.S. 34.1-1-201(a)(xxiv) under title
+10 34.1 of the Wyoming statutes. Personal data shall not be
+11 subject to the Uniform Commercial Code-Secured Transactions
+12 and shall not be classified as abandoned or unclaimed
+13 property. Personal data shall be distinct from digital
+14 assets governed by W.S. 34-29-101 through 34-29-107.
+15
+16 (d) The property right recognized under this section
+17 shall be enforceable against any person who collects,
+18 processes, retains, transfers or derives commercial value
+19 from the personal data of a data owner in violation of this
+20 chapter. For purposes of enforcing this chapter, an
+21 ownership interest in personal data held by a data owner is
+22 deemed an intangible personal property interest of a
+28 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 Wyoming resident and interference with that interest
+2 constitutes injury to property of a Wyoming resident.
+3
+4 (e) Unauthorized processing, retention or transfer of
+5 personal data in violation of this chapter constitutes a
+6 legally cognizable injury to the data owner's property
+7 interest in personal data and is actionable without proof
+8 of physical harm or economic loss separate from the
+9 interference.
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14 The Select Committee may wish to consider whether to amend
+15 subsection (e). This subsection provides that unauthorized
+16 processing, retention, or transfer of personal data in
+17 violation of this chapter constitutes a legally cognizable
+18 injury to the data owner's property interest and is
+19 actionable without proof of physical harm, economic loss or
+20 other damages separate from interference.
+21
+22 A legally cognizable injury is an injury recognized by law
+23 as sufficient to support a remedy. In many property
+24 contexts, damages generally require a showing of a
+25 compensable injury, loss, deprivation, or interference for
+26 which monetary or equitable relief may be substituted.
+27
+28 As drafted, subsection (e) appears to treat the statutory
+29 interference with personal data itself as the injury, which
+30 may provide personal data with remedies or protections that
+31 are broader than those available for some other forms of
+32 property. The Select Committee may wish to consider whether
+33 that result is intended and whether additional limitations,
+34 damages provisions, proof requirements, or remedial
+35 standards should apply.
+29 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3
+4 (f) Individualized derived data shall constitute
+5 personal data of the data owner and shall be owned by the
+6 data owner. Synthetic data shall be considered personal
+7 data under this chapter only to the extent that the
+8 synthetic data is reasonably linkable to an identified or
+9 identifiable data owner or to a personal digital identity.
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14 The Select Committee may wish to consider defining
+15 "synthetic data." Below is a potential definition for the
+16 Select Committee's consideration:
+17
+18 "Synthetic data" means artificially generated data that
+19 does not directly contain personal data but that is created
+20 to resemble, simulate or statistically represent data
+21 relating to natural persons or personal digital
+22 identifiers.
+23 ***********************************************************
+24 *******************
+25
+26 (g) The public availability of personal data shall not
+27 diminish the data owner's ownership interest in the
+28 personal data. Ownership of personal data shall not include
+29 the right to prevent communication, reporting, commentary,
+30 criticism, analysis, scholarship, indexing, discovery,
+31 preservation or the creation or distribution of an
+30 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 expressive work concerning a data owner, provided that the
+2 processing of the personal data does not create
+3 individualized derived data for commercial exploitation or
+4 otherwise constitute commercial exploitation of the data
+5 owner's personal data. The incidental depiction of a
+6 natural person in an expressive work shall not, by itself,
+7 create individualized derived data, constitute commercial
+8 exploitation or require access authority. Information that
+9 is not reasonably linkable to an identified or identifiable
+10 natural person or personal digital identity shall not
+11 constitute personal data and title to that information
+12 shall not vest in a data owner. The aggregation or resale
+13 of publicly available personal data for commercial
+14 exploitation shall be subject to this chapter.
+15
+16 (h) No processing of published personal expression
+17 shall require access authority under this chapter unless
+18 the processing does or results in one (1) or more of the
+19 following:
+20
+21 (i) Uses the data owner's identity or identifying
+22 attributes as the basis for identifying, profiling,
+31 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 impersonating, contacting, locating or making a decision
+2 concerning the data owner;
+3
+4 (ii) Produces an output that is attributable to
+5 the data owner or that impersonates the data owner;
+6
+7 (iii) Creates or derives a profile reasonably
+8 linkable to the data owner;
+9
+10 (iv) Constitutes commercial exploitation of the
+11 data owner's personal data.
+12
+13 (j) No access authority or statutory servitude shall
+14 convey title to personal data or create any ownership,
+15 possessory, equitable, transferable or continuing interest
+16 in personal data in the holder. Processing under an access
+17 authority or statutory servitude shall be limited to the
+18 authorized purpose or purposes.
+19
+20 34-31-105. Classification of personal data.
+21
+22 (a) Ownership interests shall be uniform across all
+23 tiers of personal data. There shall be a tier
+32 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 classification of personal data that governs licensing,
+2 transfer and remedies but the tier classification shall not
+3 affect the nature or quality of the ownership interest.
+4 Tier one (1) personal data shall be the most restrictive
+5 tier classification and tier four (4) shall be the least
+6 restrictive tier classification. If personal data falls
+7 within more than one (1) tier, the personal data shall be
+8 subject to the requirements and limitations of the most
+9 restrictive applicable tier classification specified in
+10 this section.
+11
+12 (b) Personal data shall be classified into the
+13 following tiers:
+14
+15 (i) Tier one (1) shall include:
+16
+17 (A) Personal data of a minor who is under
+18 thirteen (13) years of age;
+19
+20 (B) Sensitive data limited to genetic data
+21 and neural data.
+22
+23 (ii) Tier two (2) shall include:
+33 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (A) Personal data of a minor who is between
+3 the ages of thirteen (13) and seventeen (17);
+4
+5 (B) Sensitive data limited to personal
+6 health data, religious belief data, political affiliation
+7 data and financial account data.
+8
+9 (iii) Tier three (3) shall include sensitive data
+10 limited to biometric identifiers, geolocation data or
+11 personal data that, if disclosed, would create a
+12 substantial risk of physical harm, harassment,
+13 intimidation, persecution, discrimination, deprivation of
+14 liberty or legal rights or targeting of a natural person or
+15 the natural person's lawful property;
+16
+17 (iv) Tier four (4) shall include all other
+18 personal data.
+19
+20 (c) The following shall apply to each applicable tier
+21 of personal data:
+22
+34 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (i) Tier one (1) personal data shall be subject
+2 to all of the following:
+3
+4 (A) No data license shall authorize
+5 processing of tier one (1) personal data for commercial
+6 exploitation;
+7
+8 (B) Any instrument, waiver or agreement that
+9 purports to authorize processing prohibited under
+10 subparagraph (A) of this paragraph shall be void;
+11
+12 (C) Tier one (1) personal data may be
+13 processed only pursuant to lawful use, owner-granted
+14 authorization or statutory servitude as provided by this
+15 chapter. No lawful use or owner-granted authorization shall
+16 authorize commercial exploitation of tier one (1) personal
+17 data.
+18
+19 (ii) Tier two (2) and tier three (3) personal
+20 data shall be subject to all the following:
+21
+35 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (A) Tier two (2) and tier three (3) personal
+2 data shall be processed only pursuant to access authority
+3 or statutory servitude as provided by this chapter;
+4
+5 (B) A data license for tier two (2) and tier
+6 three (3) personal data shall require affirmative consent
+7 of the data owner and shall be valid for a period of not
+8 more than twelve (12) months.
+9
+10 (iii) Tier four (4) personal data shall be
+11 subject to all the following:
+12
+13 (A) Tier four (4) personal data shall be
+14 processed only pursuant to access authority or statutory
+15 servitude as provided by this chapter;
+16
+17 (B) A data license for tier four (4)
+18 personal data shall be valid for a period of not more than
+19 twenty-four (24) months;
+20
+21 (C) Tier four (4) personal data shall not
+22 require affirmative consent unless affirmative consent is
+23 otherwise required under this chapter;
+36 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (D) No person shall retain tier four (4)
+3 personal data for more than three (3) years, unless
+4 authorized by access authority, statutory servitude or
+5 other law.
+6
+7 (d) If personal data is not disclosed or processed
+8 pursuant to access authority, statutory servitude, user-
+9 directed disclosure or other authorization expressly
+10 provided under this chapter, personal data shall be
+11 obtained only through the following legal process:
+12
+13 (i) For a criminal investigation, criminal
+14 prosecution or law enforcement purposes, personal data
+15 shall be obtained only pursuant to a warrant issued by a
+16 court of competent jurisdiction;
+17
+18 (ii) For a civil action, administrative
+19 proceeding, regulatory proceeding or other noncriminal
+20 action or proceeding, personal data shall be obtained only
+21 pursuant to a court order issued by a court of competent
+22 jurisdiction after notice to the data owner and an
+23 opportunity for the data owner to be heard, unless the
+37 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 court makes specific findings that delayed notice is
+2 necessary and appropriate under the circumstances. If
+3 notice is delayed under this paragraph, the court order
+4 shall require notice to the data owner as soon as delayed
+5 notice is no longer necessary, unless notice is otherwise
+6 prohibited by law or court order;
+7
+8 (iii) A warrant or court order issued under this
+9 subsection shall authorize only the least amount and least
+10 identifying form of personal data necessary to accomplish
+11 the purpose stated in the warrant or court order and shall
+12 not authorize processing beyond the scope of the warrant or
+13 court order;
+14
+15 (iv) Nothing in this subsection shall be
+16 construed to limit any greater protection, privilege,
+17 confidentiality requirement, notice requirement or
+18 suppression remedy otherwise provided by law.
+19
+20 34-31-106. Deidentified data.
+21
+22 (a) A qualified independent expert's written
+23 determination that data satisfies the definition of
+38 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 deidentified data shall create a rebuttable presumption
+2 that the data is deidentified.
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 The Select Committee may wish to consider whether the
+8 expert-determination provision for deidentified data may be
+9 expensive or difficult to administer. The Select Committee
+10 may wish to consider whether one determination may apply to
+11 a defined dataset, methodology, or processing context
+12 rather than requiring a new determination for each
+13 processing activity.
+14 ***********************************************************
+15 *******************
+16
+17 (b) Any data custodian that maintains the written
+18 determination described in subsection (a) of this section,
+19 implements ongoing safeguards against reidentification and
+20 requires each recipient of deidentified data through a
+21 written agreement, not to reidentify the data shall not be
+22 liable under this chapter for processing the data as
+23 deidentified data, unless the data custodian knew or
+24 reasonably should have known that the data no longer
+25 satisfied the definition of deidentified data at the time
+26 of processing.
+27
+39 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (c) Any person that reidentifies deidentified data
+2 shall be subject to this chapter as a data custodian with
+3 respect to the reidentified data.
+4
+5 34-31-107. Rights of data owners; death of data
+6 owners.
+7
+8 (a) Each data owner shall have the following rights
+9 against any data custodian, including a data broker:
+10
+11 (i) To assert title to personal data as
+12 intangible personal property in accordance with W.S. 34-31-
+13 104;
+14
+15 (ii) To obtain, not later than thirty (30) days
+16 after submitting a written request to the data custodian, a
+17 copy of the data owner's personal data in a structured,
+18 commonly used and machine-readable format, to the extent
+19 technically feasible. The copy provided under this
+20 paragraph shall include personal data from all applicable
+21 tier classifications held by the data custodian. The data
+22 custodian shall also provide, for the personal data
+23 provided under this paragraph, a description of each
+40 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 purpose, whether authorized or unauthorized, for which the
+2 personal data was obtained or processed and each transferee
+3 to whom the personal data was transferred;
+4
+5 (iii) To object in writing to a data custodian
+6 that processes the data owner's personal data, to the
+7 accuracy, completeness, pertinence or continued processing
+8 of the personal data. A data custodian that receives the
+9 objection shall verify the identity of the data owner and
+10 investigate the objection not later than sixty (60) days
+11 after receiving the objection. If the objection is
+12 supported, the data custodian shall correct, restrict or
+13 delete the data owner's personal data not later than thirty
+14 (30) days after completing the investigation, except to the
+15 extent the processing is required or authorized by law and
+16 shall notify the data owner in writing of the correction,
+17 restriction or deletion completed or the specific legal
+18 basis for any denial, limitation or delay. If the objection
+19 is not supported, the data custodian shall notify the data
+20 owner, in writing, of the determination and shall allow a
+21 statement of the data owner's position to be maintained
+22 with the personal data subject to the objection;
+23
+41 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (iv) To demand, in writing, verifiable deletion
+2 of personal data at any time. The data custodian shall
+3 complete verifiable deletion of a data owner's personal
+4 data that is held by or under the possession, custody or
+5 control of the data custodian not later than thirty (30)
+6 days after receiving the written demand. If personal data
+7 has been disclosed to or is maintained by a service
+8 provider acting on behalf of and under the direction of the
+9 data custodian, the data custodian shall take reasonable
+10 steps to require the service provider to complete
+11 verifiable deletion not later than thirty (30) days after
+12 the data custodian receives the written demand. If deletion
+13 is denied, limited, delayed or incomplete because the data
+14 custodian has active access authority or a statutory
+15 servitude, is otherwise required or permitted by law to
+16 retain the personal data or the personal data is not within
+17 the possession, custody or control of the data custodian,
+18 the data custodian shall notify the data owner, in writing,
+19 of the specific basis for the denial, limitation, delay or
+20 incomplete verifiable deletion not later than thirty (30)
+21 days after receiving the written demand for verifiable
+22 deletion;
+23
+42 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 The Select Committee may wish to consider whether paragraph
+5 (a)(iv) provides a realistic and administrable process for
+6 verifiable deletion.
+7 ***********************************************************
+8 *******************
+9
+10 (v) To revoke any data license issued to a data
+11 custodian, at any time, through a clear, conspicuous and
+12 reasonably accessible mechanism that is no more burdensome
+13 than the mechanism used to grant the data license.
+14 Revocation shall not waive any accrued contractual
+15 obligation or authorize any penalty, fee or charge imposed
+16 solely because the data owner revoked the data license;
+17
+18 (vi) To obtain from the data custodian, upon
+19 written request, a description of individualized derived
+20 data concerning the data owner that is held by or under the
+21 possession, custody or control of the data custodian and to
+22 demand, in writing, verifiable deletion of individualized
+23 derived data. The data custodian shall provide the
+24 description not later than thirty (30) days after receiving
+25 the written request. If the data owner demands verifiable
+26 deletion, the data custodian shall complete verifiable
+27 deletion of individualized derived data that is held by or
+43 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 under the possession, custody or control of the data
+2 custodian not later than thirty (30) days after receiving
+3 the written demand, unless retention is authorized by
+4 active access authority, statutory servitude or other law.
+5 If individualized derived data has been disclosed to or is
+6 maintained by a service provider acting on behalf of and
+7 under the direction of the data custodian, the data
+8 custodian shall take reasonable steps to require the
+9 service provider to complete verifiable deletion not later
+10 than thirty (30) days after the data custodian receives the
+11 written demand. If deletion is denied, limited, delayed or
+12 incomplete, the data custodian shall notify the data owner,
+13 in writing, of the specific basis for the denial,
+14 limitation, delay or incomplete deletion not later than
+15 thirty (30) days after receiving the written demand;
+16
+17 (vii) To direct a data custodian, by written
+18 request, to make a user-directed disclosure of the data
+19 owner's personal data to a person identified by the data
+20 owner. A data custodian shall, after verifying the identity
+21 of the data owner and the identity, account or delivery
+22 destination of the person identified by the data owner,
+23 make the user-directed disclosure not later than thirty
+44 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (30) days after receiving the written request, in a
+2 structured commonly used and machine-readable format, to
+3 the extent technically feasible. A data custodian shall not
+4 be required to make a user-directed disclosure to the
+5 extent the disclosure is prohibited by law or court order.
+6 If a data custodian denies, limits or delays a user-
+7 directed disclosure under this paragraph, the data
+8 custodian shall notify the data owner, in writing, of the
+9 specific basis for the denial, limitation or delay not
+10 later than thirty (30) days after receiving the written
+11 request;
+12
+13 (viii) To bring a cause of action under W.S. 34-
+14 31-117 to enforce the data owner's rights under this
+15 chapter against a data custodian, including a data broker
+16 or any other person that violates this chapter.
+17
+18 (b) The rights provided under subsection (a) of this
+19 section, the right of reversion under W.S. 34-31-109 and
+20 the inalienability of tier one (1) personal data shall be
+21 nonwaivable rights arising from ownership of personal data
+22 under this chapter.
+23
+45 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (c) Upon a data owner's death, the rights under this
+2 section shall be held for the benefit of the deceased data
+3 owner and shall pass with the deceased data owner's
+4 ownership interest in personal data as provided by Wyoming
+5 law, a will or trust. The rights under this section shall
+6 not be separately alienable, assignable or waivable and may
+7 be exercised only by an authorized representative or by a
+8 successor in interest determined under Wyoming law, a will
+9 or trust.
+10
+11 (d) Tier one (1) personal data that is sensitive data
+12 limited to genetic data or neural data shall remain
+13 protected under this chapter and shall not expire upon the
+14 data owner's death or by passage of time. Tier one (1)
+15 personal data classified solely because the data owner was
+16 a minor under thirteen (13) years of age shall, upon the
+17 data owner's death, be classified in the tier otherwise
+18 applicable to the content of the personal data.
+19
+20 (e) Except as provided in subsection (d) of this
+21 section, the rights under subsection (a) of this section
+22 shall terminate seventy-five (75) years after the data
+23 owner's death. During that period, the rights under
+46 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 subsection (a) of this section may be exercised by an
+2 authorized representative or by a successor in interest
+3 determined under Wyoming law, a will or trust. A successor
+4 in interest may grant a data license for commercial use for
+5 the deceased data owner's name, voice or likeness if the
+6 name, voice or likeness had commercial value at the time of
+7 death. If an authorized representative or successor in
+8 interest dies, resigns, is removed or otherwise ceases to
+9 have authority during the period specified in this
+10 subsection, the rights under subsection (a) of this section
+11 may be exercised by the next authorized representative or
+12 successor in interest determined under Wyoming law, a will
+13 or trust.
+14
+15 34-31-108. Digital bailment; duties of data
+16 custodians.
+17
+18 (a) For purposes of this chapter, a data custodian
+19 that holds, stores, processes or otherwise exercises
+20 custody or control over personal data shall owe the data
+21 owner the duties specified in this section. Title to the
+22 personal data shall remain vested in the data owner. The
+23 relationship established under this section is statutory
+47 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 and shall not be construed to convey title to personal
+2 data, to incorporate common law bailment duties, except as
+3 expressly provided in this chapter or to preclude or limit
+4 any common law property claim or remedy otherwise available
+5 under law.
+6
+7 (b) Each data custodian shall owe each data owner
+8 whose personal data is held by the data custodian the
+9 following duties:
+10
+11 (i) To maintain reasonable safeguards appropriate
+12 to the nature and tier of the personal data to protect the
+13 personal data against unauthorized processing;
+14
+15 (ii) To process personal data only for authorized
+16 purposes and within the scope of the applicable access
+17 authority, statutory servitude or other authorization
+18 provided under this chapter or other applicable law;
+19
+20 (iii) To collect, retain and process only the
+21 minimum necessary personal data for the authorized purpose;
+22
+48 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (iv) To maintain reasonable accuracy of personal
+2 data to the extent necessary for the authorized purpose of
+3 processing and to investigate objections submitted by the
+4 data owner under W.S. 34-31-107(a)(iii);
+5
+6 (v) To respond truthfully to access requests not
+7 later than thirty (30) days after receiving the request;
+8
+9 (vi) To require, by written agreement, service
+10 providers acting on behalf of or under the direction of the
+11 data custodian to comply with this chapter and any
+12 applicable access authority, statutory servitude or other
+13 authorization provided under this chapter or other
+14 applicable law. A data custodian shall remain responsible
+15 under this chapter for personal data held by or under the
+16 possession, custody or control of a service provider acting
+17 on behalf of or under the direction of the data custodian;
+18
+19 (vii) To disclose, upon request of the data
+20 owner, the tiers of personal data processed, each purpose,
+21 whether authorized or unauthorized, for processing and a
+22 reasonable estimate of revenue derived from the data
+23 owner’s personal data.
+49 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 34-31-109. Automatic termination.
+3
+4 (a) Upon the expiration, revocation, completion or
+5 termination of access authority, all processing authority
+6 held by a data custodian under the access authority shall
+7 terminate automatically. Title to personal data remains
+8 continuously vested in the data owner and only the
+9 processing authority shall terminate.
+10
+11 (b) Upon the operation of the right of reversion under
+12 subsection (a) of this section, the data custodian shall
+13 cease processing the data owner's personal data. Except
+14 when a statutory servitude requires retention under W.S.
+15 34-31-110, the data custodian shall complete verifiable
+16 deletion of the data owner's personal data not later than
+17 thirty (30) days after the date the right of reversion
+18 occurs and shall notify the data owner of the deletion, in
+19 writing, not later than thirty-five (35) days after the
+20 date the right of reversion occurs.
+21
+22 (c) After the right of reversion occurs or after a
+23 data owner demands verifiable deletion under W.S. 34-31-
+50 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 107(a)(iv) or (vi), no data custodian shall process or
+2 derive value from the data owner's personal data or
+3 individualized derived data, except pursuant to active
+4 access authority, a statutory servitude or other
+5 authorization under this chapter. A violation of this
+6 subsection shall constitute unauthorized processing and is
+7 subject to the remedies provided by this chapter.
+8
+9 (d) After the right of reversion occurs or after a
+10 data owner demands verifiable deletion under W.S. 34-31-
+11 107(a)(iv) or (vi), no data custodian shall possess, store
+12 or retain the data owner's personal data or individualized
+13 derived data except pursuant to active access authority, a
+14 statutory servitude or other authorization under this
+15 chapter. Storage and retention of the data owner's personal
+16 data or individualized derived data shall constitute
+17 possession for purposes of this chapter. A violation of
+18 this subsection shall constitute unauthorized processing
+19 and interference with the data owner's property interest
+20 under this chapter and shall be subject to the remedies
+21 provided by this chapter.
+22
+51 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (e) Revocation of a data license shall operate
+2 prospectively and shall not require the recall, alteration
+3 or destruction of an expressive work that was created and
+4 published before revocation. After revocation of a data
+5 license, the data custodian shall not use the personal data
+6 to create a new expressive work or new commercial use,
+7 except as necessary to complete a transaction previously
+8 requested or authorized by the data owner before revocation
+9 or as otherwise authorized by law.
+10
+11 34-31-110. Statutory servitude.
+12
+13 (a) A statutory servitude shall arise by operation of
+14 law only to the extent necessary for a data custodian to
+15 comply with a specific obligation imposed by state or
+16 federal law that affirmatively requires the processing of
+17 personal data. A law that merely permits, authorizes or
+18 does not prohibit processing of personal data shall not
+19 create a statutory servitude.
+20
+21 (b) A statutory servitude shall be a limited
+22 encumbrance on the data owner's ownership interest in
+23 personal data and shall be construed narrowly. A statutory
+52 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 servitude shall be non-possessory, temporary and
+2 reversionary.
+3
+4 (c) No statutory servitude shall authorize any
+5 processing of personal data or individualized derived data
+6 beyond the obligation imposed by the law giving rise to the
+7 statutory servitude. The creation, retention or use of
+8 individualized derived data under a statutory servitude
+9 shall be permitted only to the extent expressly required by
+10 the law giving rise to the statutory servitude. The sale,
+11 license, transfer or commercial provision of individualized
+12 derived data, predictive or scoring products, analytical
+13 products, consumer dossiers or substantially similar
+14 products shall be outside the scope of the statutory
+15 servitude and shall constitute unauthorized processing
+16 under this chapter, unless the law giving rise to the
+17 statutory servitude expressly requires the sale, license,
+18 transfer or commercial provision of the individualized
+19 derived data or product. Nothing in this subsection shall
+20 be construed to prohibit processing that is independently
+21 authorized by valid access authority or other authorization
+22 under this chapter or other applicable law.
+23
+53 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (d) A statutory servitude shall operate on personal
+2 data only to the extent and for the duration required by
+3 the law giving rise to the statutory servitude and as
+4 limited by this section. All tier protections established
+5 under W.S. 34-31-105 shall apply to any processing of
+6 personal data that is outside the scope or duration of the
+7 statutory servitude.
+8
+9 (e) If a data custodian asserts a statutory servitude
+10 as a basis to deny, limit or delay verifiable deletion or
+11 to continue processing personal data, the data custodian
+12 shall notify the data owner, in writing, not later than
+13 thirty (30) days after receiving the demand for verifiable
+14 deletion or otherwise asserting the statutory servitude.
+15 The notice shall specify the state or federal law giving
+16 rise to the statutory servitude, the personal data that is
+17 subject to the statutory servitude and the processing
+18 required by that law, unless notice is prohibited by law or
+19 court order.
+20
+21 (f) Upon termination, expiration or satisfaction of
+22 the legal obligation giving rise to a statutory servitude,
+23 the statutory servitude shall terminate and all processing
+54 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 authority under the statutory servitude shall cease. Except
+2 to the extent retention is otherwise required by law, the
+3 data custodian shall complete verifiable deletion of the
+4 personal data and any individualized derived data created
+5 under the statutory servitude not later than thirty (30)
+6 days after the termination of the statutory servitude and
+7 shall certify completion of the verifiable deletion to the
+8 data owner in writing.
+9
+10 ***********************************************************
+11 *******************
+12 STAFF COMMENT
+13 The Select Committee may wish to consider whether the
+14 notice and certification requirement in subsection (f) may
+15 be burdensome in circumstances where a statutory servitude
+16 applies to personal data of many data owners at the same
+17 time. The Select Committee may wish to consider whether
+18 that result is intended or whether the notice requirement
+19 should be limited, modified, or satisfied through a more
+20 administrable method, such as notice upon request,
+21 representative notice, public notice or another notice
+22 process.
+23 ***********************************************************
+24 *******************
+25
+26 (g) Nothing in this section shall be construed to
+27 regulate the assembly, contents, furnishing, permissible
+28 purposes or accuracy of any report, record, disclosure or
+29 processing activity to the extent that regulation is
+30 prohibited or preempted by federal law. Personal data
+55 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 subject to requirements of state or federal law shall
+2 remain subject to this chapter to the fullest extent
+3 permitted by state or federal law and not otherwise
+4 prohibited by law. Any statutory servitude arising from
+5 those requirements shall extend only to the processing
+6 expressly required by the applicable law.
+7
+8 34-31-111. Access authority.
+9
+10 (a) Personal data shall only be processed pursuant to
+11 a valid access authority or a statutory servitude as
+12 provided by this chapter.
+13
+14 (b) Authorization to process personal data for an
+15 authorized purpose shall be construed narrowly and shall
+16 not authorize any processing activity that is not expressly
+17 stated or reasonably necessary and proportionate to
+18 accomplish the authorized purpose.
+19
+20 (c) A data license shall be valid only if the data
+21 license:
+22
+56 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (i) Is in writing and presented to the data owner
+2 in a clear and conspicuous manner separate from general
+3 terms and conditions;
+4
+5 (ii) Identifies the specific tiers of personal
+6 data subject to the data license, the authorized purpose
+7 for processing the personal data and each data custodian or
+8 service provider permitted to process the personal data;
+9
+10 (iii) States the duration of the data license,
+11 which shall not exceed the applicable maximum duration
+12 provided under W.S. 34-31-105(c);
+13
+14 (iv) Separately and conspicuously identifies any
+15 authorized transfer, sale, license, disclosure, commercial
+16 exploitation or creation of individualized derived data;
+17
+18 (v) Is free of dark patterns;
+19
+20 (vi) Is not conditioned on a product or service
+21 in violation of subsection (g) of this section;
+22
+57 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (vii) For tier two (2) or tier three (3) personal
+2 data, is obtained only by the affirmative consent of the
+3 data owner.
+4
+5 (d) A data license that does not satisfy subsection
+6 (c) of this section or that contains a term prohibited by
+7 subsection (e) of this section shall be void and shall not
+8 constitute access authority under this chapter.
+9
+10 (e) A data license shall not:
+11
+12 (i) Authorize the transfer of personal data to an
+13 unidentified person, except to a service provider
+14 processing personal data on behalf of and under the
+15 instructions of the data custodian;
+16
+17 (ii) Contain perpetual, irrevocable or assignable
+18 terms;
+19
+20 (iii) Waive any right established under this
+21 chapter;
+22
+58 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (iv) Require, as a condition of the data license,
+2 mediation or arbitration or any other term that waives,
+3 limits or impairs any right, cause of action or remedy
+4 available under this chapter;
+5
+6 (v) Authorize a government entity to acquire
+7 personal data except pursuant to a user-directed
+8 disclosure, express written consent when required under
+9 W.S. 9-21-202(a) or legal process otherwise authorized by
+10 law.
+11
+12 (f) A data custodian asserting access authority under
+13 a data license shall bear the burden of proving that the
+14 data license is valid under this section. Renewal or
+15 extension of a data license shall require new affirmative
+16 consent by the data owner if affirmative consent was
+17 required for the original data license or is otherwise
+18 required under this chapter. An automatic renewal of a data
+19 license shall be void.
+20
+21 (g) For purposes of paragraph (c)(vi) of this section,
+22 a data license is conditioned on a product or service in
+23 violation of this section if the data custodian:
+59 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (i) Requires a data license broader than
+3 reasonably necessary to provide the product or service;
+4
+5 (ii) Denies an essential product or service
+6 because the data owner declines to grant the data license;
+7
+8 (iii) Penalizes the data owner for exercising any
+9 right under this chapter.
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14 The Select Committee may wish to consider whether
+15 subsection (g) provides sufficient guidance regarding when
+16 a data license is improperly conditioned on a product or
+17 service. The Select Committee may wish to consider whether
+18 additional standards are needed to define "essential
+19 product or service," distinguish impermissible coercion
+20 from voluntary enhanced features or reduced pricing, and
+21 clarify when differences in price, features, limitations,
+22 or service levels constitute a penalty.
+23 ***********************************************************
+24 *******************
+25
+26 (h) Nothing in subsection (g) of this section shall
+27 prohibit a data custodian from offering enhanced features
+28 or reduced pricing in exchange for a voluntarily granted
+29 data license if the essential product or service remains
+30 available to data owners who decline the data license.
+60 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 (j) An owner-granted authorization shall be separate
+3 from and shall not constitute a data license or user-
+4 directed disclosure. An owner-granted authorization shall
+5 be valid only if the authorization:
+6
+7 (i) Is in writing;
+8
+9 (ii) Identifies the recipient of the
+10 authorization, the specific tiers of personal data subject
+11 to the authorization and the authorized purpose for
+12 processing the personal data;
+13
+14 (iii) Is voluntary;
+15
+16 (iv) Is free of dark patterns.
+17
+18 (k) No owner-granted authorization shall:
+19
+20 (i) Convey title to personal data;
+21
+22 (ii) Create in the recipient any ownership,
+23 possessory, equitable, assignable or transferable interest
+61 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 in personal data or any continuing right to process
+2 personal data after completion of the authorized purpose;
+3
+4 (iii) Authorize commercial exploitation,
+5 behavioral advertising, profiling, sale, transfer or use of
+6 personal data;
+7
+8 (iv) Waive any right, cause of action or remedy
+9 available under this chapter.
+10
+11 (m) An owner-granted authorization shall be non-
+12 assignable and shall terminate upon completion of the
+13 authorized purpose or purposes identified in the
+14 authorization. Any arrangement characterized as an owner-
+15 granted authorization that involves compensation,
+16 assignment, behavioral profiling, sale, transfer or
+17 commercial exploitation shall be treated as a data license
+18 under this chapter.
+19
+20 (n) An owner-granted authorization may apply to
+21 personal data in any tier classification, subject to the
+22 requirements and limitations applicable to that tier under
+23 W.S. 34-31-105 and this section. An owner-granted
+62 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 authorization for tier one (1) personal data shall be valid
+2 only for a noncommercial purpose and shall not authorize
+3 compensation, sale, transfer or commercial exploitation of
+4 the tier one (1) personal data. For a minor data owner
+5 under thirteen (13) years of age, an authorized
+6 representative may grant an owner-granted authorization for
+7 tier one (1) personal data only for a noncommercial health,
+8 safety, treatment, care coordination or public health
+9 purpose directly related to the minor data owner or for
+10 noncommercial research or support activities concerning
+11 persons with the same disease or medical condition as the
+12 minor data owner if an institutional review board with
+13 authority to review the research or activity has determined
+14 that the research or activity is appropriate, uses the
+15 minimum necessary personal data and includes reasonable
+16 protections for the minor data owner.
+17
+18 (o) A user-directed disclosure shall be an exercise of
+19 the data owner's ownership interest in personal data and
+20 shall not constitute a data license or owner-granted
+21 authorization. A user-directed disclosure shall not convey
+22 title to personal data or authorize the recipient to
+63 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 process the personal data beyond the specific disclosure
+2 directed by the data owner.
+3
+4 (p) A lawful use shall be one (1) form of access
+5 authority under this chapter and shall authorize processing
+6 without a data license or owner-granted authorization only
+7 for the authorized purpose provided under this section. The
+8 lawful uses identified in subsection (r) of this section
+9 shall not limit the authorized purposes for which a data
+10 owner may grant a valid data license or owner-granted
+11 authorization under this section. A lawful use shall be a
+12 nonpossessory privilege created and governed solely by this
+13 chapter. A lawful use shall terminate upon completion of
+14 the authorized purpose, whereupon the right of reversion
+15 shall operate.
+16
+17 (q) No lawful use shall authorize the commercial
+18 exploitation, sale, transfer to a data broker, behavioral
+19 advertising, profiling, retention beyond the authorized
+20 purpose or commercial processing of tier one (1) personal
+21 data. If more than one (1) lawful use applies to the same
+22 processing, the data custodian shall satisfy each
+23 applicable condition and limitation that provides the
+64 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 greatest protection to the data owner. No lawful use shall
+2 constitute valid access authority if asserted solely to
+3 continue possession or retention of personal data without
+4 an authorized purpose under this chapter.
+5
+6 (r) The following shall be lawful uses, each of which
+7 constitutes an authorized purpose and is limited to the
+8 minimum necessary personal data:
+9
+10 (i) Operational necessity, limited to processing
+11 strictly necessary to complete a transaction or provide a
+12 product or service affirmatively requested by the data
+13 owner. Operational necessity may include a continuously
+14 operating feature enabled by the data owner if the data
+15 owner may disable the feature at any time. Personal data
+16 processed under this paragraph shall be subject to
+17 verifiable deletion not later than ninety (90) days after
+18 completion of the transaction, product, service or enabled
+19 feature, unless a statutory servitude requires longer
+20 retention. For fraud detection, anti-money-laundering,
+21 sanctions screening or substantially similar financial-
+22 integrity functions undertaken by a data custodian in
+23 connection with a transaction, product, service or enabled
+65 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 feature requested by the data owner, retention shall be
+2 authorized for a period of not more than twenty-four (24)
+3 months and the personal data shall be processed only for
+4 the documented financial-integrity purpose;
+5
+6 (ii) Personal or household use with no commercial
+7 dimension, including making personal content available
+8 through an online service, application, website or other
+9 medium, if the online service, application, website or
+10 medium acts solely as a conduit for the person's own
+11 expression and does not process the personal data for
+12 commercial exploitation;
+13
+14 (iii) Bona fide journalism, investigative
+15 reporting or public-interest accountability concerning a
+16 matter of public concern, limited to processing personal
+17 data for the specific journalistic, investigative or
+18 accountability purpose. A lawful use under this paragraph
+19 shall be a single invocation for that purpose;
+20
+21 (iv) Academic or scientific research if the
+22 research is approved by an institutional review board with
+23 authority to review the research. The institutional review
+66 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 board shall determine that deidentified data is
+2 insufficient for the research purpose. Any participant
+3 consent required for the research shall be in writing,
+4 approved by the institutional review board and, to the
+5 extent applicable, satisfy the definition of affirmative
+6 consent under this chapter. A lawful use under this
+7 paragraph may include tier one (1) personal data only if
+8 the institutional review board with authority to review
+9 research determines that the use of tier one (1) personal
+10 data is necessary for the research purpose, uses the
+11 minimum necessary personal data and includes reasonable
+12 protections for the data owner. Personal data may be
+13 retained after completion of the research for verification,
+14 replication or validation of the research for a period of
+15 not more than ten (10) years and only to the extent
+16 required by law, a condition of research funding, a
+17 publication requirement, an institutional review board
+18 requirement or another binding research governance
+19 requirement applicable to the research;
+20
+21 (v) Response to an imminent, specific and
+22 articulable threat of death or serious physical injury to a
+23 data owner or another person, limited to disclosure or
+67 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 processing reasonably necessary to prevent or mitigate the
+2 threat, made only to appropriate emergency medical
+3 providers or other persons reasonably able to prevent or
+4 mitigate the threat and limited to the duration of the
+5 emergency;
+6
+7 (vi) Processing by a professional who is
+8 licensed, certified or otherwise authorized under the laws
+9 of this state or another jurisdiction to provide the
+10 professional service requested or authorized by the data
+11 owner, subject to an independent duty of confidentiality
+12 and limited to processing necessary to provide that
+13 professional service;
+14
+15 (vii) Processing of voter registration data and
+16 voluntarily provided contact information for voter
+17 registration, voter education, petitioning, civic
+18 engagement or communication concerning elections,
+19 candidates, ballot measures or political, civic or public
+20 affairs. This paragraph shall be construed broadly.
+21 Personal data processed under this paragraph shall not be
+22 sold, combined for profiling or used for behavioral
+23 advertising and shall be subject to verifiable deletion not
+68 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 later than sixty (60) days after the applicable election,
+2 except that voluntarily provided contact information may be
+3 retained if the data owner has not demanded verifiable
+4 deletion. Nothing in this paragraph shall be construed to
+5 authorize a government entity to disclose, transfer or
+6 provide access to personal data except as otherwise
+7 authorized under W.S. 9-21-201 through 9-21-203, the Public
+8 Records Act or other applicable law;
+9
+10 (viii) Professional communication using a
+11 person's business contact information provided or published
+12 for that purpose, provided that the personal data is not
+13 sold, used for profiling or used for behavioral advertising
+14 and processing ceases upon the data owner's written request
+15 or other clear direction to cease processing;
+16
+17 (ix) Access by a general-purpose search engine or
+18 information index to publicly available personal data for
+19 indexing, provided that the search engine or information
+20 index does not commercially exploit the personal data,
+21 aggregate the personal data into personal profiles or make
+22 secondary commercial use of the personal data. Incidental
+69 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 commercial benefit from general indexing shall not
+2 constitute commercial exploitation.
+3
+4 34-31-112. Successor transactions; access authority.
+5
+6 (a) Except as provided in subsection (d) of this
+7 section, any access authority held by a data custodian
+8 shall terminate automatically upon the consummation of a
+9 merger, acquisition, sale of substantially all assets, sale
+10 under bankruptcy or receivership proceedings,
+11 reorganization, change in control or another transaction
+12 that results in a successor obtaining control of personal
+13 data held by a data custodian. A successor that obtains
+14 control of personal data held by a data custodian shall not
+15 process the personal data, except as necessary to preserve,
+16 secure or return the personal data, to obtain new access
+17 authority under this chapter or pursuant to a statutory
+18 servitude.
+19
+20 (b) A data custodian shall provide notice to an
+21 affected data owner not later than thirty (30) days before
+22 consummation of a transaction described in subsection (a)
+23 of this section. If prior notice is prohibited by law,
+70 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 court order or applicable legal confidentiality obligation,
+2 the data custodian or successor shall provide notice to the
+3 data owner not later than fourteen (14) days after
+4 consummation of the transaction.
+5
+6 (c) A successor, purchaser, assignee, trustee,
+7 receiver or other transferee shall take personal data
+8 subject to the rights of the data owner under this chapter,
+9 except to the extent otherwise required by law or court
+10 order.
+11
+12 (d) Notwithstanding subsection (a) of this section, a
+13 data license or owner-granted authorization for an ongoing
+14 product or service that the data owner is actively
+15 receiving may continue after consummation of a transaction
+16 described in subsection (a) of this section provided that
+17 the successor continues the identical product or service on
+18 materially identical terms, provides the notice required
+19 under subsection (b) of this section and does not process
+20 the personal data for any purpose other than the authorized
+21 purpose that existed before the transaction. The data
+22 license or owner-granted authorization shall terminate upon
+23 any material change to the product, service, terms or
+71 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 authorized purpose of processing or upon revocation by the
+2 data owner. For purposes of this subsection, one (1) time
+3 transaction records shall not constitute an ongoing product
+4 or service.
+5
+6 ***********************************************************
+7 *******************
+8 STAFF COMMENT
+9 The Select Committee may wish to consider whether this
+10 section appropriately addresses successor transactions,
+11 including mergers, affiliate reorganizations, asset sales,
+12 bankruptcy sales, receiverships, and changes in control.
+13 This section generally terminates existing access authority
+14 upon a successor transaction and provides that personal
+15 data remains the property of the data owner.
+16
+17 The Select Committee may wish to consider whether this
+18 section should distinguish routine continuity-of-service
+19 transactions from asset sales or bankruptcy sales, specify
+20 what notice must be provided to affected data owners, and
+21 clarify whether a successor may temporarily preserve or
+22 secure personal data while obtaining new access authority.
+23
+24 The Select Committee may also wish to consider whether this
+25 section should be revised to avoid conflicts with federal
+26 bankruptcy law, court orders, securities law or other laws
+27 governing transfers of business assets.
+28 ***********************************************************
+29 *******************
+30
+31 34-31-113. Employment data authorization.
+32
+33 (a) Notwithstanding any other access authority or
+34 authorization provided under this chapter, an employment
+35 relationship shall create a limited employment data
+72 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 authorization. The authorized purpose of an employment data
+2 authorization shall be to authorize an employer to process
+3 an employee's personal data collected or maintained in
+4 connection with an employment relationship only to the
+5 extent reasonably necessary and proportionate to administer
+6 the employment relationship, including payroll, tax
+7 reporting, legal compliance, benefits administration,
+8 workplace safety, security of employer systems,
+9 investigation of suspected misconduct, protection of
+10 employer property or confidential information and
+11 evaluation of an employee's defined job duties.
+12
+13 (b) An employer that processes employee personal data
+14 shall be considered a data custodian under this chapter and
+15 shall comply with the duties applicable to a data custodian
+16 under this chapter. No employer shall sell employee
+17 personal data, transfer employee personal data for
+18 commercial exploitation, process employee personal data for
+19 a purpose outside the authorized purpose of the employment
+20 data authorization or retain employee personal data beyond
+21 the employment relationship, except pursuant to a statutory
+22 servitude, lawful use, litigation hold, bona fide
+73 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 employment-related records retention policy or as otherwise
+2 authorized by law.
+3
+4 (c) Upon termination of the employment relationship,
+5 an employment data authorization provided under this
+6 section shall terminate and the right of reversion shall
+7 operate, except to the extent retention is required by a
+8 statutory servitude, lawful use, litigation hold, bona fide
+9 employment-related records retention policy or as otherwise
+10 authorized by law.
+11
+12 (d) No employer shall monitor an employee's personal
+13 data beyond the scope authorized under subsection (a) of
+14 this section. An employer may monitor use of employer-
+15 provided applications, employer accounts, employer devices,
+16 employer networks and data provided by or stored on
+17 employer systems within the scope authorized under
+18 subsection (a) of this section, including monitoring
+19 reasonably necessary to protect employer systems,
+20 investigate suspected misconduct or comply with the law.
+21 Monitoring authorized under this subsection shall not
+22 authorize an employer to access the contents of an
+23 employee's personal account, personal device or personal
+74 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 communications, even if accessed through an employer
+2 provided device, network or system, unless otherwise
+3 authorized by law or by a separate owner-granted
+4 authorization. Incidental collection of access logs,
+5 routing information, security alerts, device identifiers or
+6 similar technical information generated by use of an
+7 employer provided device, network or system shall not, by
+8 itself, constitute access to the contents of an employee's
+9 personal account or personal communications.
+10
+11 (e) Nothing in this section shall be construed to
+12 limit an employer's ability to comply with federal or state
+13 law regarding the collection, retention, disclosure or
+14 processing of employee personal data.
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19 The Select Committee may wish to consider whether a
+20 separate employment data authorization is necessary or
+21 whether employment-related processing should instead be
+22 addressed as lawful use under W.S. 34-31-111.
+23
+24 If this section is retained, the Select Committee may wish
+25 to clarify the scope of employee personal data covered by
+26 this section, the extent to which employers may monitor
+27 employer-provided systems and devices, and what employment
+28 records may be retained after termination of employment.
+29 ***********************************************************
+30 *******************
+75 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1
+2 34-31-114. Behavioral advertising.
+3
+4 (a) No data custodian shall use personal data for
+5 behavioral advertising except as authorized under this
+6 section.
+7
+8 (b) No behavioral advertising using tier one (1)
+9 personal data shall occur. No access authority, waiver or
+10 agreement shall authorize behavioral advertising using tier
+11 one (1) personal data.
+12
+13 (c) Behavioral advertising using tier two (2), tier
+14 three (3) or tier four (4) personal data shall be permitted
+15 only under a valid data license that satisfies the
+16 requirements of W.S. 34-31-111 and specifically identifies
+17 behavioral advertising as an authorized purpose. For tier
+18 two (2) or tier three (3) personal data, if the behavioral
+19 advertising requires a third-party transfer of the personal
+20 data, the data license shall separately authorize the
+21 transfer as required under W.S. 34-31-105.
+22
+76 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (d) No lawful use or owner-granted authorization shall
+2 authorize behavioral advertising.
+3
+4 34-31-115. Data brokers; registration.
+5
+6 (a) Each data broker that holds personal data of a
+7 data owner shall annually register with the secretary of
+8 state in the form and manner prescribed by the secretary of
+9 state in accordance with this section.
+10
+11 (b) The registration required under subsection (a) of
+12 this section shall include, at a minimum, the following:
+13
+14 (i) The legal name, trade names and principal
+15 address of the data broker;
+16
+17 (ii) The name, mailing address and telephone
+18 number of a designated contact for the data broker;
+19
+20 (iii) A description of the tiers of personal data
+21 held by the data broker;
+22
+77 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (iv) A description of the sources from which the
+2 data broker obtains personal data of data owners;
+3
+4 (v) The authorized purposes, if any, for which
+5 the data broker processes or otherwise provides access to
+6 the personal data;
+7
+8 (vi) A description of the mechanism by which a
+9 data owner may demand verifiable deletion of the data
+10 owner's personal data;
+11
+12 (vii) Any other information required by rule of
+13 the secretary of state that is reasonably necessary to
+14 administer this section.
+15
+16 (c) A data broker shall complete verifiable deletion
+17 of a data owner's personal data that is held by or under
+18 the possession, custody or control of the data broker not
+19 later than thirty (30) days after receiving a written
+20 demand for verifiable deletion directly from the data owner
+21 or a verifiable deletion demand received through the
+22 centralized deletion mechanism established under W.S. 34-
+23 31-116. If personal data has been disclosed to or is
+78 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 maintained by a service provider acting on behalf of and
+2 under the direction of the data broker, the data broker
+3 shall take reasonable steps to require the service provider
+4 to complete verifiable deletion not later than thirty (30)
+5 days after the data broker receives the written demand or
+6 verifiable deletion demand. A data broker may deny, limit
+7 or delay deletion only to the extent retention of the
+8 personal data is authorized by active access authority,
+9 required by a statutory servitude or otherwise required or
+10 authorized by law or because the personal data is not
+11 within the possession, custody or control of the data
+12 broker. A data broker that denies, limits or delays
+13 deletion or that cannot complete verifiable deletion shall
+14 provide notice to the data owner, in writing, explaining
+15 the specific basis for the denial, limitation, delay or
+16 incomplete deletion not later than thirty (30) days after
+17 receiving the demand for verifiable deletion.
+18
+19 (d) The attorney general may bring a civil action in a
+20 court of competent jurisdiction to enforce subsections (a)
+21 and (b) of this section and W.S. 34-31-116. In an action
+22 brought by the attorney general under this subsection, the
+23 attorney general may recover a civil penalty of not more
+79 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 than one thousand dollars ($1,000.00) for each day that a
+2 violation of subsection (a) or (b) of this section or W.S.
+3 34-31-116 continues. Nothing in this subsection shall limit
+4 a data owner's private cause of action under W.S. 34-31-117
+5 for a violation of subsection (c) of this section, for a
+6 data broker's failure to process a verifiable deletion
+7 demand received through the centralized deletion mechanism
+8 established under W.S. 34-31-116 or for any unauthorized
+9 collection, retention, processing, sale, license, transfer,
+10 disclosure or commercial exploitation of the data owner's
+11 personal data by a data broker.
+12
+13 34-31-117. Remedies; private cause of action; damages.
+14
+15 (a) A data owner whose rights under this chapter are
+16 violated may bring a civil action in a court of competent
+17 jurisdiction against a person that violates this chapter. A
+18 governmental entity may be liable for damages under this
+19 section only to the extent liability is authorized under
+20 the Wyoming Governmental Claims Act.
+21
+22 (b) A data owner prevailing in an action under this
+23 section may recover actual damages. Except as provided in
+80 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 subsection (g) of this section, the court may award
+2 statutory damages in lieu of actual damages if the court
+3 finds that the defendant knowingly, recklessly or willfully
+4 violated a data owner's right established under this
+5 chapter. Statutory damages shall be awarded once per data
+6 owner per action and shall be based on the most protective
+7 applicable tier classification of personal data involved in
+8 the violation, without separate statutory damages for each
+9 record, data element, tier classification or processing
+10 activity involved. Statutory damages shall:
+11
+12 (i) For tier one (1) personal data, be not more
+13 than fifteen thousand dollars ($15,000.00);
+14
+15 (ii) For tier two (2) personal data, be not more
+16 than ten thousand dollars ($10,000.00);
+17
+18 (iii) For tier three (3) personal data, be not
+19 more than five thousand dollars ($5,000.00);
+20
+21 (iv) For tier four (4) personal data, be not more
+22 than two thousand five hundred dollars ($2,500.00).
+23
+81 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 The Select Committee may wish to consider whether the
+5 statutory damages provisions appropriately reflect the
+6 intended level of liability for violations of this chapter.
+7 This subsection authorizes statutory damages in lieu of
+8 actual damages. Statutory damages are awarded per data
+9 owner per action, are based on the most protective
+10 applicable tier classification of personal data involved in
+11 the violation and are not multiplied based on the number of
+12 records or classifications of personal data involved. The
+13 Select Committee may wish to consider whether this approach
+14 adequately balances deterrence, predictability, and
+15 proportionality, particularly in actions involving multiple
+16 violations, multiple data owners or large volumes of
+17 personal data.
+18 ***********************************************************
+19 *******************
+20
+21 (c) In determining whether to award statutory damages
+22 and the amount of statutory damages under subsection (b) of
+23 this section, the court shall consider the following
+24 factors:
+25
+26 (i) The nature, circumstances, extent and gravity
+27 of the violation;
+28
+29 (ii) The tier of personal data involved in the
+30 violation;
+31
+82 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (iii) The number of data owners affected by the
+2 violation;
+3
+4 (iv) Whether the violation was committed
+5 knowingly, recklessly or willfully;
+6
+7 (v) Whether the defendant acted in good faith;
+8
+9 (vi) Whether the defendant maintained reasonable
+10 compliance procedures;
+11
+12 (vii) Whether the defendant cured or attempted to
+13 cure the violation;
+14
+15 (viii) Any unjust enrichment obtained by the
+16 defendant;
+17
+18 (ix) Any other matter that justice may require.
+19
+20 (d) In addition to damages authorized under this
+21 section, a data owner prevailing in an action under this
+22 section may recover unjust enrichment obtained by the
+23 defendant that is attributable to the unauthorized
+83 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 processing of the data owner's personal data, except that
+2 the court shall avoid duplicative recovery for the same
+3 injury or gain and shall not award recovery for unjust
+4 enrichment attributable to personal data of persons who are
+5 not parties to the action. Unjust enrichment shall be
+6 measured by the defendant's actual gain attributable to the
+7 unauthorized processing of the data owner's personal data,
+8 the fair license value of the data owner's personal data or
+9 processing activity at issue, avoided costs attributable to
+10 the violation as applied to the data owner's personal data
+11 or another equitable measure necessary to prevent the
+12 defendant from retaining a benefit obtained by the
+13 violation with respect to the data owner's personal data.
+14 ***********************************************************
+15 *******************
+16 STAFF COMMENT
+17 The Select Committee may wish to consider whether this
+18 subsection provides sufficient standards for calculating
+19 unjust enrichment. This subsection permits recovery based
+20 on actual gain, fair license value or another measure
+21 determined by the court. The Select Committee may wish to
+22 consider whether additional guidance should be provided
+23 regarding valuation of personal data and individualized
+24 derived data to promote consistency and predictability in
+25 the assessment of remedies.
+26 ***********************************************************
+27 *******************
+28
+29 (e) A court may grant appropriate equitable relief for
+30 a violation of this chapter, including injunctive relief,
+84 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 declaratory relief, verifiable deletion, cessation of
+2 unauthorized processing, correction of inaccurate personal
+3 data and any other relief necessary to enforce the data
+4 owner's rights under this chapter.
+5
+6 (f) A court may award reasonable attorney fees and
+7 court costs to a data owner who is a prevailing party in an
+8 action under this section.
+9
+10 (g) A purely procedural, technical or notice violation
+11 shall not support statutory damages under this section
+12 unless the violation results in the unauthorized processing
+13 of the data owner's personal data, denial of a verifiable
+14 deletion demand or interference with an ownership right
+15 established under this chapter. A data owner who is the
+16 prevailing party in an action for a violation described in
+17 this subsection may recover actual damages, equitable
+18 relief and reasonable attorney fees and court costs but
+19 shall not recover statutory damages unless the requirements
+20 of this section are satisfied.
+21
+22 (h) An action brought under this section is a
+23 statutory cause of action. No plaintiff shall be required
+85 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 to establish any common law property claim to maintain an
+2 action under this section.
+3
+4 Section 2. W.S. 34-31-116 is created to read:
+5
+6 34-31-116. Centralized deletion mechanism for data
+7 brokers.
+8
+9 (a) The secretary of state, in consultation with the
+10 attorney general, shall establish and maintain a
+11 centralized deletion mechanism through which a data owner
+12 may submit a verifiable deletion demand to one (1) or more
+13 registered data brokers.
+14
+15 (b) Each registered data broker shall participate in
+16 the centralized deletion mechanism and shall process
+17 verifiable deletion demands received through the
+18 centralized deletion mechanism in the same manner and
+19 within the same time required for a verifiable deletion
+20 demand received directly from a data owner under W.S. 34-
+21 31-115(c).
+22
+86 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (c) Nothing in this section shall limit a data owner's
+2 right to submit a verifiable deletion demand directly to a
+3 data custodian under W.S. 34-31-107(a)(iv), directly to a
+4 data custodian for individualized derived data under W.S.
+5 34-31-107(a)(vi) or directly to a data broker under W.S.
+6 34-31-115(c).
+7
+8 (d) The secretary of state shall adopt rules governing
+9 the operation of the centralized deletion mechanism.
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14 As currently drafted, this section is effective immediately
+15 in order to provide the Secretary of State time to develop
+16 and implement the centralized deletion mechanism before the
+17 rest of the act is effective.
+18 ***********************************************************
+19 *******************
+20
+21 Section 3. W.S. 1-39-103(a)(ix), 1-39-104(a), 9-21-
+22 202(a)(ii) and (d) and 9-21-203(c), as created by 2026
+23 Wyoming Session Laws Chapter 48 and effective July 1, 2027,
+24 are amended to read:
+25
+26 1-39-103. Definitions.
+27
+87 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (a) As used in this act:
+2
+3 (ix) "This act" means W.S. 1-39-101 through 1-
+4 39-124 1-39-125.
+5
+6 1-39-104. Granting immunity from tort liability;
+7 liability on contracts; exceptions.
+8
+9 (a) A governmental entity and its public employees
+10 while acting within the scope of duties are granted
+11 immunity from liability for any tort except as provided by
+12 W.S. 1-39-105 through 1-39-112 and 1-39-122 through 1-39-
+13 124 1-39-125. Any immunity in actions based on a contract
+14 entered into by a governmental entity is waived except to
+15 the extent provided by the contract if the contract was
+16 within the powers granted to the entity and was properly
+17 executed and except as provided in W.S. 1-39-120(b). The
+18 claims procedures of W.S. 1-39-113 apply to contractual
+19 claims against governmental entities.
+20
+21 9-21-202. Limitations on personal data by government
+22 entities; conflict of laws.
+23
+88 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (a) No government entity shall purchase, sell, trade
+2 or transfer personal data without the express written
+3 consent of the natural person whom the personal data
+4 references except as otherwise expressly provided by law
+5 and except that:
+6
+7 (ii) A government entity may transfer personal
+8 data to a nongovernment entity contracted by the government
+9 entity to provide or assist with government services
+10 provided by the government entity. Any contract for
+11 services with a nongovernment entity shall include
+12 requirements for the protection of personal data consistent
+13 with this article and, to the extent applicable, with the
+14 Wyoming Personal Data Ownership Act. Any personal data
+15 transferred pursuant to this paragraph shall be returned or
+16 destroyed by the nongovernment entity once the personal
+17 data is no longer necessary for the provision of the
+18 government service. No nongovernment entity shall maintain,
+19 sell, transfer, process or otherwise use the personal data
+20 in any manner except as necessary to provide the contracted
+21 service and as authorized under this article, the Wyoming
+22 Personal Data Ownership Act and any other applicable law;
+23
+89 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (d) To the extent that a provision of this article
+2 conflicts with another provision of state or federal law,
+3 the other provision shall control. Nothing in this article
+4 shall be construed to abrogate any disclosure of data or
+5 public records under the Wyoming Public Records Act, W.S.
+6 16-4-201 through 16-4-205. Nothing in this article shall be
+7 construed to reduce or limit the application of the Wyoming
+8 Personal Data Ownership Act to a nongovernment entity,
+9 including a nongovernment entity receiving personal data
+10 under paragraph (a)(ii) of this section, except to the
+11 extent a provision of this article or other law expressly
+12 controls. Nothing in the Wyoming Personal Data Ownership
+13 Act shall be construed to limit or abrogate the
+14 requirements imposed on a government entity under this
+15 article.
+16
+17 9-21-203. Personal data collection and retention by
+18 government entities.
+19
+20 (c) No government entity shall maintain personal data
+21 for longer than three (3) years without a written policy
+22 identifying the extended retention period and providing a
+23 reasonable justification for the extended retention period.
+90 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 Statutory retention requirements provided for in W.S. 9-2-
+2 405 through 9-2-413 or any other requirement or
+3 authorization under law to retain personal data constitute
+4 a reasonable justification.
+5
+6 Section 4. This act shall apply to the collection,
+7 processing, retention, sale, license, transfer, disclosure
+8 or commercial exploitation of personal data that occurs on
+9 or after the effective date of this act.
+10
+11 Section 5. Nothing in this act shall be construed to
+12 impair or alter any existing contracts, agreements or other
+13 obligations regarding the personal data of data owners
+14 executed before July 1, 2028.
+15
+16 Section 6. The secretary of state shall promulgate all
+17 rules necessary to implement this act.
+18
+19 Section 7.
+20
+21 (a) Except as provided in subsection (b) of this
+22 section, this act is effective July 1, 2028.
+23
+91 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0140
+Working Draft
+0.5
+1 (b) Sections 2, 6 and 7 of this act are effective
+2 immediately upon completion of all acts necessary for a
+3 bill to become law as provided by Article 4, Section 8 of
+4 the Wyoming Constitution.
+5
+6 (END)
+92 [Bill Number]

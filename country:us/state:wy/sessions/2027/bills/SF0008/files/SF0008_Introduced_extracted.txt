@@ -1,0 +1,461 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0128
+SENATE FILE NO. SF0008
+K-12 public school student discipline.
+Sponsored by: Joint Education Interim Committee
+A BILL
+for
+1 AN ACT relating to K-12 public school student discipline;
+2 requiring school district boards of trustees to adopt rules
+3 and policies governing student discipline; establishing
+4 requirements for student discipline; requiring parental
+5 notice and consultation; expanding department of education
+6 duties; requiring reporting; repealing immunity for
+7 corporal punishment; making conforming amendments; and
+8 providing for an effective date.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 Section 1. W.S. 21-4-308 is amended to read:
+13
+14 21-4-308. Student discipline; employee authority;
+15 classroom removal; diplomas.
+16
+1 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 (a) As used in this section:
+2
+3 (i) "Classroom removal" means an exclusion of a
+4 student from the student's assigned classroom when the
+5 school district employee initiating the exclusion or the
+6 school principal or the principal's designee determines
+7 that the student should not return to the assigned
+8 classroom at the next regularly scheduled class meeting
+9 without administrative review or further action. The term
+10 does not include a temporary classroom referral;
+11
+12 (ii) "School district property" means any
+13 property owned or leased by a school district, including
+14 classrooms, property where any school district or
+15 school-sponsored activity takes place, as defined by W.S.
+16 21-3-137(a)(v), regardless of location, and vehicles
+17 utilized for transportation to or from school or
+18 school-sponsored activities;
+19
+20 (iii) "Temporary classroom referral" means
+21 directing a student to the school principal, the
+22 principal's designee or another supervised setting for
+2 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 ordinary classroom management, de-escalation or the
+2 imposition of a disciplinary consequence, with the
+3 expectation that the student may return to the assigned
+4 classroom at the next regularly scheduled class meeting. A
+5 temporary classroom referral may continue for the remainder
+6 of the instructional period in which the referral occurs
+7 and shall not constitute a classroom removal for purposes
+8 of this section.
+9
+10 (a)(b) Each board of trustees in each school district
+11 within the state may shall adopt rules for or policies
+12 governing student discipline applicable to students
+13 enrolled in the school district. The policies or rules
+14 shall provide reasonable forms of punishment and
+15 disciplinary measures. Subject to such rules, teachers,
+16 principals, and superintendents in such district may impose
+17 reasonable forms of punishment and disciplinary measures
+18 for insubordination, disobedience, and other misconduct and
+19 procedures designed to maintain a safe and orderly learning
+20 environment while protecting the opportunity for all
+21 students to learn. The policies adopted under this
+22 subsection shall:
+3 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1
+2 (i) Authorize school district employees to
+3 enforce district policies and school rules governing
+4 student conduct applicable to students under the employee's
+5 supervision;
+6
+7 (ii) Establish procedures governing temporary
+8 classroom referrals and classroom removals consistent with
+9 this section;
+10
+11 (iii) Establish procedures for identifying and
+12 responding to patterns of student conduct that materially
+13 interfere with teaching, the opportunity of other students
+14 to learn or the safe and orderly operation of the school;
+15
+16 (iv) Designate the school principal or other
+17 administrator, and any designee, to receive and act upon
+18 referrals under this section and other matters involving
+19 student discipline in accordance with district policy. For
+20 purposes of this section, "designated official" means the
+21 official designated pursuant to this paragraph;
+22
+4 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 (v) Establish a process for the early
+2 identification of and behavioral support for students who:
+3
+4 (A) Engage in violent, threatening or
+5 abusive conduct or conduct creating a safety risk to
+6 students or school district personnel; or
+7
+8 (B) Are subject to classroom removal on
+9 three (3) or more occasions within sixty (60) consecutive
+10 school days, whether from the same or different classrooms,
+11 or a lower threshold established by district policy.
+12
+13 (vi) Provide disciplinary measures reasonably
+14 related to the nature, seriousness, frequency and
+15 circumstances of the student's conduct and, when
+16 appropriate, the student's age and developmental needs.
+17
+18 (c) Subject to applicable state and federal law and
+19 school district rules and policies, a school district
+20 employee may:
+21
+5 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 (i) Remove a student from the location of the
+2 disruption on school district property when the student's
+3 conduct:
+4
+5 (A) Is violent, threatening or physically
+6 dangerous;
+7
+8 (B) Creates a safety risk to students or
+9 school district personnel; or
+10
+11 (C) Materially interferes with the
+12 opportunity of other students to learn or with the safe and
+13 orderly operation of the school, including conduct that is
+14 abusive, uncontrollable or disruptive.
+15
+16 (ii) Initiate a temporary classroom referral;
+17
+18 (iii) Request assistance from school
+19 administrators or other school district personnel in
+20 carrying out actions authorized under this section;
+21
+6 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 (iv) Refer a student to the designated official
+2 for disciplinary action or behavioral intervention
+3 authorized by this section.
+4
+5 (d) The following procedures shall apply to a
+6 classroom removal pursuant to this section:
+7
+8 (i) A removal authorized under paragraph (c)(i)
+9 of this section does not, by itself, constitute a classroom
+10 removal, and this subsection does not apply to a temporary
+11 classroom referral;
+12
+13 (ii) If a school district employee determines
+14 that a student's conduct warrants a classroom removal, the
+15 employee may request that the student not return to the
+16 assigned classroom pending administrative review;
+17
+18 (iii) Upon a classroom removal, the designated
+19 official shall review the circumstances giving rise to the
+20 classroom removal and determine the appropriate
+21 disciplinary action or behavioral intervention authorized
+7 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 under this section and applicable school district rules and
+2 policies;
+3
+4 (iv) Before determining the appropriate
+5 disciplinary action or behavioral intervention following a
+6 classroom removal, the designated official shall consult
+7 with the school district employee who initiated the
+8 classroom removal regarding the appropriate response;
+9
+10 (v) Consistent with applicable law, the
+11 designated official shall provide the school district
+12 employee who initiated the classroom removal written notice
+13 of the disciplinary action or behavioral intervention
+14 implemented in response to the student's conduct. If the
+15 disciplinary action or behavioral intervention differs
+16 substantially from the employee's recommendation, the
+17 notice shall include the reasons for the difference;
+18
+19 (vi) A student subject to a classroom removal
+20 shall continue to receive educational services during the
+21 period of the classroom removal. The manner of providing
+8 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 educational services shall be determined by the school
+2 district consistent with applicable law;
+3
+4 (vii) A student subject to a classroom removal
+5 shall not be returned to the assigned classroom until a
+6 written re-entry plan has been developed by the designated
+7 official as soon as practicable, but not later than two (2)
+8 school days after the classroom removal;
+9
+10 (viii) The written re-entry plan shall include,
+11 at a minimum:
+12
+13 (A) A description of the conduct resulting
+14 in the classroom removal;
+15
+16 (B) The disciplinary action or behavioral
+17 intervention imposed;
+18
+19 (C) Documentation of parent or guardian
+20 contact;
+21
+9 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 (D) Input from the school district employee
+2 who initiated the classroom removal;
+3
+4 (E) Identification of any behavioral
+5 interventions or supports to be provided before or after
+6 the student's return to the classroom;
+7
+8 (F) Any safety measures necessary to
+9 protect students and school district personnel; and
+10
+11 (G) A process or date for reviewing the
+12 effectiveness of the re-entry plan.
+13
+14 (e) Subject to applicable law and school district
+15 policy, the designated official, the school district
+16 superintendent or, in the case of a suspension or
+17 expulsion, the board of trustees may impose one (1) or more
+18 of the following disciplinary consequences, as appropriate
+19 under the circumstances:
+20
+10 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 (i) Placement in an alternative classroom or
+2 other supervised educational setting on school district
+3 property;
+4
+5 (ii) In-school suspension;
+6
+7 (iii) Suspension or expulsion in accordance with
+8 W.S. 21-4-305 and 21-4-306.
+9
+10 (f) Before imposing a disciplinary consequence
+11 authorized under paragraph (e)(i) or (ii) of this section,
+12 the student shall be afforded an opportunity to be heard
+13 regarding the conduct giving rise to the proposed
+14 disciplinary consequence. The following requirements apply:
+15
+16 (i) This subsection shall not apply if providing
+17 the student an opportunity to be heard would jeopardize the
+18 safety of students or school district personnel or is
+19 otherwise impracticable under the circumstances;
+20
+11 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 (ii) "Opportunity to be heard" means, at a
+2 minimum, an informal meeting during which the designated
+3 official explains the conduct giving rise to the proposed
+4 disciplinary consequence and provides the student an
+5 opportunity to respond. An opportunity to be heard under
+6 this subsection does not require a formal hearing;
+7
+8 (iii) Nothing in this subsection shall be
+9 construed to alter or supersede any procedural requirement
+10 governing suspension or expulsion under W.S. 21-4-305 or
+11 21-4-306.
+12
+13 (g) The designated official shall:
+14
+15 (i) Provide written notice to the student's
+16 parent or guardian of any classroom removal;
+17
+18 (ii) Following any classroom removal resulting
+19 from violent, threatening or physically dangerous conduct,
+20 or upon initiation of the behavioral intervention process
+21 required by paragraph (b)(v) of this section, schedule a
+12 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 conference with the student's parent or guardian within ten
+2 (10) school days, or document in writing the reason the
+3 conference could not be held within that period. The
+4 conference shall address the student's conduct, the
+5 disciplinary action or behavioral intervention imposed, any
+6 behavioral interventions or supports to be provided and
+7 expectations for the student and the student's parent or
+8 guardian;
+9
+10 (iii) A parent's or guardian's inability or
+11 refusal to participate in a conference required by this
+12 subsection shall not delay any action the school district
+13 determines necessary to maintain school safety or protect
+14 the opportunity of other students to learn.
+15
+16 (h) A school district employee requesting assistance
+17 in carrying out an action authorized under this section
+18 shall receive assistance from other appropriate school
+19 district personnel, including the designated official, as
+20 soon as reasonably practicable.
+21
+13 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 (j) A school district employee shall not be subject
+2 to adverse employment action solely for making a good faith
+3 report, initiating a temporary classroom referral,
+4 requesting or initiating a classroom removal or otherwise
+5 exercising authority authorized by this section in
+6 accordance with district policy.
+7
+8 (k) Nothing in this section shall be construed to:
+9
+10 (i) Alter, limit or supersede the requirements
+11 governing suspension or expulsion under W.S. 21-4-305 or
+12 21-4-306;
+13
+14 (ii) Supersede or conflict with the Individuals
+15 with Disabilities Education Act, 20 U.S.C. § 1400 et seq.,
+16 Section 504 of the Rehabilitation Act of 1973, 29 U.S.C. §
+17 794, the McKinney-Vento Homeless Assistance Act, 42 U.S.C.
+18 § 11431 et seq., applicable rules governing seclusion and
+19 restraint adopted pursuant to W.S. 21-2-202(a)(xxxii), or
+20 any other applicable provision of state or federal law;
+21
+14 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 (iii) Limit the authority of a school district
+2 to adopt rules or policies that provide greater
+3 protections, impose additional requirements or establish
+4 more comprehensive student discipline policies that are
+5 consistent with this section.
+6
+7 (m) No school district employee shall subject a
+8 student to corporal punishment, including but not limited
+9 to the intentional infliction of physical pain, physical
+10 force or bodily harm. Nothing in this subsection shall be
+11 construed to prohibit a school district employee from using
+12 reasonable physical contact, physical guidance or physical
+13 restraint when necessary to maintain an orderly educational
+14 environment, enforce safety policies or manage student
+15 behavior.
+16
+17 (b)(n) Teachers, principals and superintendents
+18 School district employees in each district shall be immune
+19 from civil and criminal liability in the exercise of
+20 reasonable corporal discipline of a student physical
+21 contact, physical guidance or physical restraint of a
+22 student exercised in good faith and as authorized by board
+15 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 policy when necessary to maintain an orderly educational
+2 environment, enforce safety policies or manage student
+3 behavior.
+4
+5 (c)(o) No diploma or credit for a course which has
+6 been completed successfully shall be denied a pupil who has
+7 earned it; provided, such diploma or credit shall not be
+8 deemed earned until payment has been made for all
+9 indebtedness due to the school district.
+10
+11 Section 2.
+12
+13 (a) Not later than June 1, 2027, the department of
+14 education shall:
+15
+16 (i) Develop a model policy for school district
+17 compliance with W.S. 21-4-308, as amended by this act, in
+18 consultation with school district representatives,
+19 educators and other relevant stakeholders;
+20
+21 (ii) Provide technical assistance to school
+22 districts in implementing the requirements of this act,
+16 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 using existing departmental resources to the extent
+2 practicable;
+3
+4 (iii) Identify existing regional behavioral
+5 resources and services available to school districts, with
+6 priority given to identifying options accessible to small
+7 and rural districts.
+8
+9 Section 3. Not later than August 1, 2027, each school
+10 district shall adopt policies or rules as required by W.S.
+11 21-4-308, as amended by this act.
+12
+13 Section 4.
+14
+15 (a) For purposes of this section, "major student
+16 disciplinary actions" means classroom removals resulting in
+17 placement outside the student's assigned classroom for more
+18 than one (1) school day, in-school suspensions,
+19 out-of-school suspensions and expulsions.
+20
+21 (b) Not later than June 15, 2028, and annually
+22 thereafter through June 15, 2030, each school shall submit
+17 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 to the school district board of trustees a report
+2 summarizing the major student disciplinary actions imposed
+3 during the preceding school year. The report shall be
+4 submitted in a form prescribed by the department of
+5 education and shall contain only de-identified information.
+6
+7 (c) Not later than July 15, 2028, and annually
+8 thereafter through July 15, 2030, each school district
+9 board of trustees shall consolidate the information
+10 submitted pursuant to subsection (b) of this section and
+11 submit the information to the department of education.
+12
+13 (d) Not later than August 15, 2028, and annually
+14 thereafter through August 15, 2030, the department of
+15 education shall submit a report to the joint education
+16 interim committee summarizing the information received
+17 pursuant to subsection (c) of this section.
+18
+19 (e) Not later than December 1, 2030, the department
+20 of education shall submit a report to the joint education
+21 interim committee evaluating implementation of this act,
+22 identifying implementation barriers encountered by school
+23 districts, evaluating the utility of continued reporting
+18 SF0008
+
+2027 STATE OF WYOMING 27LSO-0128
+1 and recommending whether the reporting requirements of this
+2 section should be continued, modified or allowed to expire.
+3 The report shall include any recommendations to modify W.S.
+4 21-4-308, as amended by section 1 of this act.
+5
+6 Section 5. This act is effective immediately upon
+7 completion of all acts necessary for a bill to become law
+8 as provided by Article 4, Section 8 of the Wyoming
+9 Constitution.
+10
+11 (END)
+19 SF0008

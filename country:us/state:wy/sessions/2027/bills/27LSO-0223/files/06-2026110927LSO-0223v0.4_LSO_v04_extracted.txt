@@ -1,0 +1,203 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0223
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Ticket resales-refund guarantee.
+Sponsored by: Joint Travel, Recreation, Wildlife & Cultural
+Resources Interim Committee
+A BILL
+for
+1 AN ACT relating to consumer protection; requiring resellers
+2 of event tickets to guarantee refunds in specified
+3 conditions; providing definitions; specifying that
+4 violations of the refund guarantee is an unfair trade
+5 practice; making conforming amendments; specifying
+6 applicability; and providing for an effective date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 40-12-801 is created to read:
+11
+12 ARTICLE 8
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0223
+Working Draft
+0.4
+1 TICKET RESALE REQUIREMENTS
+2
+3 40-12-801. Ticket resales; refund guarantee;
+4 definitions.
+5
+6 (a) As used in this section:
+7
+8 (i) "Original sale" means the first sale of a
+9 ticket;
+10
+11 (ii) "Place of entertainment" means a public or
+12 private entertainment facility in Wyoming, including a
+13 stadium, arena, racetrack, museum, amusement park, rodeo
+14 grounds or other place where performances, concerts,
+15 exhibits, athletic games or contests or other events are
+16 held for which an entry fee is charged, to which the public
+17 is invited to observe or attend and for which tickets are
+18 sold. "Place of entertainment" shall not include ski areas
+19 and movie theaters;
+20
+21 (iii) "Purchaser" means a person who purchases a
+22 ticket to a place of entertainment;
+23
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0223
+Working Draft
+0.4
+1 (iv) "Resale" means a sale other than the
+2 original sale of a ticket by a person;
+3
+4 (v) "Reseller" means a person that offers or
+5 sells tickets for resale after the original sale.
+6 "Reseller" includes:
+7
+8 (A) A person that operates a platform or
+9 exchange for the purchase and sale of tickets to events at
+10 places of entertainment;
+11
+12 (B) A person that contracts with the
+13 operator of an event to sell tickets for the event and also
+14 offers tickets, whether directly or on behalf of a third
+15 party, for resale.
+16
+17 (vi) "Ticket" means a license issued by a place
+18 of entertainment for admission to an event at a date and
+19 time specified on the ticket.
+20
+21 ***********************************************************
+22 *******************
+23 STAFF COMMENT
+24
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0223
+Working Draft
+0.4
+1 The refund guarantee in this bill draft applies to
+2 resellers of event tickets. The Committee may wish to
+3 consider whether this refund guarantee should apply to all
+4 tickets, regardless of whether they are resold or simply
+5 sold by the operator of the event (i.e., original ticket
+6 sales). For example, Colorado requires both event operators
+7 and ticket resellers to provide the refund guarantee. See
+8 Colo. Rev. Stat. 6-1-718.
+9
+10 ***********************************************************
+11 *******************
+12
+13 (b) A reseller from which a purchaser bought a ticket
+14 shall guarantee a full refund of the ticket price to the
+15 purchaser if:
+16
+17 (i) The event is cancelled;
+18
+19 (ii) The ticket does not or would not, in fact,
+20 grant the purchaser admission to the event, except if non-
+21 admission to the event is due to an act or omission by the
+22 purchaser;
+23
+24 (iii) The ticket purchased from the reseller is
+25 counterfeit; or
+26
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0223
+Working Draft
+0.4
+1 (iv) The ticket purchased from the reseller fails
+2 to reasonably conform to its description as advertised or
+3 as represented to the purchaser.
+4
+5 (c) Subsection (b) of this section shall not apply to
+6 the resale of any ticket for which the person making the
+7 original sale provides a refund guarantee that satisfies
+8 the requirements of subsection (b) of this section and that
+9 is transferable upon the resale of the ticket to another
+10 person.
+11
+12 (d) A person who violates subsection (b) of this
+13 section engages in an unfair and deceptive trade practice
+14 under W.S. 40-12-105(a).
+15
+16 Section 2. W.S. 40-12-105(a) by creating a new
+17 paragraph (xviii) is amended to read:
+18
+19 40-12-105. Unlawful practices.
+20
+21 (a) A person engages in a deceptive trade practice
+22 unlawful under this act when, in the course of his business
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0223
+Working Draft
+0.4
+1 and in connection with a consumer transaction, he
+2 knowingly:
+3
+4 (xviii) Violates W.S. 40-12-801.
+5
+6 ***********************************************************
+7 *******************
+8 STAFF COMMENT
+9
+10 By declaring a violation of the ticket refund guarantee
+11 requirement as an unlawful trade practice, the following
+12 would apply:
+13
+14 • The Attorney General has authority to bring an action
+15 to restrain the unlawful practice (through a temporary
+16 restraining order or preliminary or permanent
+17 injunction). W.S. 40-12-106.
+18 • If a person violates a permanent injunction, the
+19 Attorney General may seek to recover a civil penalty
+20 up to $5,000. W.S. 40-12-113(a).
+21 • A person who willfully violates the consumer-
+22 protection statutes through "a method or act" that
+23 violates the statutes may be liable for a civil
+24 penalty of up to $10,000. W.S. 40-12-113(c). The
+25 Attorney General would also be entitled to recover
+26 attorney fees and costs in recovering a civil penalty.
+27 Id.
+28
+29 The Committee may wish to consider whether some other
+30 consequence (i.e., a criminal offense; some other civil
+31 penalty; etc.) should attach to a violation of the refund
+32 guarantee (instead of the violation being a consumer-
+33 protection violation).
+34
+35 ***********************************************************
+36 *******************
+37
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0223
+Working Draft
+0.4
+1 Section 3. This act shall apply to the resale of event
+2 tickets for events taking place on and after July 1, 2027.
+3
+4 Section 4. This act is effective July 1, 2027.
+5
+6 (END)
+7 [Bill Number]

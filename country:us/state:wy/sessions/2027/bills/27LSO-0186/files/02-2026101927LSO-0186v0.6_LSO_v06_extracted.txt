@@ -1,0 +1,396 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.6
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Retirement-benefit adjustments based on investment
+earnings.
+Sponsored by: Representative(s) Sherwood
+A BILL
+for
+1 AN ACT relating to the administration of the government;
+2 providing for benefit adjustments for members participating
+3 under The Wyoming Retirement Act based on investment
+4 earnings of the retirement account; specifying requirements
+5 and conditions for benefit adjustments; specifying
+6 exceptions to the authorized benefit adjustments; making
+7 conforming amendments; amending reports; repealing obsolete
+8 provisions; specifying applicability; and providing for an
+9 effective date.
+10
+11 Be It Enacted by the Legislature of the State of Wyoming:
+12
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 Section 1. W.S. 9-3-455 is created to read:
+2
+3 9-3-455. Benefit adjustments based on investment
+4 earnings; requirements; amounts.
+5
+6 (a) As used in this section, "retired member" shall
+7 include any beneficiary of the retired member who is
+8 entitled to receive the retirement benefit of the retired
+9 member in accordance with this article.
+10
+11 (b) Beginning with the calendar year commencing
+12 January 1, 2028 and for each calendar year thereafter, the
+13 retirement board shall provide a benefit adjustment to all
+14 retired members participating in plans specified in this
+15 section, in accordance with all of the following:
+16
+17 (i) All retired members participating in plans
+18 under this act shall be eligible for benefit adjustments
+19 under this section except for members and beneficiaries of
+20 the paid firemen plan A administered by the board under
+21 W.S. 15-5-201 through 15-5-209;
+22
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 (ii) For purposes of determining any benefit
+2 adjustment under this section, the board shall use the
+3 actuarially determined assumed rate of return for the
+4 previous calendar year. The board shall specify by rule the
+5 actuarially determined assumed rate of return specified in
+6 this paragraph and that is to be used for purposes of this
+7 section;
+8
+9 (iii) As soon as practicable after the end of
+10 each calendar year, the board shall determine the actual
+11 rate of return for the retirement account;
+12
+13 (iv) The actuarial net present value of the
+14 computed payments under this article for each year as a
+15 percentage of market value for each plan specified in this
+16 subsection shall not exceed the corresponding percentage of
+17 the market value of each plan's fund under paragraph (v) of
+18 this subsection;
+19
+20 (v) Subject to paragraph (vi) of this subsection,
+21 the board shall make benefit adjustments as follows:
+22
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 (A) If the actual rate of return for the
+2 retirement account for the previous calendar year does not
+3 exceed or exceeds the actuarially determined assumed rate
+4 of return for the previous calendar year by less than one
+5 percent (1%), no benefit adjustment shall be made under
+6 this section;
+7
+8 (B) If the actual rate of return for the
+9 retirement account for the previous calendar year exceeds
+10 the actuarially determined assumed rate of return for the
+11 previous calendar year by at least one percent (1%) but
+12 less than two percent (2%), then all retired members
+13 participating in the applicable plan shall receive a
+14 benefit adjustment of one percent (1%) of the retired
+15 member's annual retirement benefit;
+16
+17 (C) If the actual rate of return for the
+18 retirement account for the previous calendar year exceeds
+19 the actuarially determined assumed rate of return for the
+20 previous calendar year by at least two percent (2%) but
+21 less than three percent (3%), the benefit adjustment shall
+22 be as follows:
+23
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 (I) For retired members who have been
+2 continuously receiving benefit payments under this article
+3 for less than five (5) years, the benefit adjustment shall
+4 be one percent (1%) of the member's annual retirement
+5 benefit;
+6
+7 (II) For retired members who have been
+8 continuously receiving benefit payments under this article
+9 for not less than five (5) years, the benefit adjustment
+10 shall be two percent (2%) of the member's annual retirement
+11 benefit.
+12
+13 (D) If the actual rate of return for the
+14 retirement account for the previous calendar year exceeds
+15 the actuarially determined assumed rate of return for the
+16 previous calendar year by not less than three percent (3%),
+17 the benefit adjustment shall be as follows:
+18
+19 (I) For retired members who have been
+20 continuously receiving benefit payments under this article
+21 for less than five (5) years, the benefit adjustment shall
+22 be one percent (1%) of the member's annual retirement
+23 benefit;
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1
+2 (II) For retired members who have been
+3 continuously receiving benefit payments under this article
+4 for at least five (5) years but less than ten (10) years,
+5 the benefit adjustment shall be two percent (2%) of the
+6 member's annual retirement benefit;
+7
+8 (III) For retired members who have been
+9 continuously receiving benefit payments under this article
+10 for not less than ten (10) years, the benefit adjustment
+11 shall be three percent (3%) of the member's annual
+12 retirement benefit.
+13
+14 (E) Any benefit adjustment made under this
+15 paragraph shall be as modified by any cumulative adjustment
+16 under W.S. 9-3-419.
+17
+18 (vi) The benefit adjustment for any calendar year
+19 specified in this section shall be made for retirement
+20 plans specified in this section and subject to all of the
+21 following:
+22
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 (A) If the actuarial funded ratio of the
+2 individual plan is less than eighty percent (80%), no
+3 benefit adjustment shall be made under this section for the
+4 applicable calendar year;
+5
+6 (B) If the actuarial funded ratio of the
+7 individual plan is at least eighty percent (80%) but not
+8 more than one hundred percent (100%), the benefit
+9 adjustment specified in this section shall be made as a one
+10 (1) time, non-compounding payment to each retired member
+11 and as a one (1) time, annual payment in addition to the
+12 member's monthly payment;
+13
+14 (C) If the actuarial funded ratio of the
+15 applicable plan is more than one hundred percent (100%),
+16 the benefit adjustment shall be incorporated into the
+17 retired member's retirement benefit as a permanent
+18 compounding payment and paid proportionally in each monthly
+19 benefit payment.
+20
+21 (vii) The retirement system shall include any
+22 benefit adjustment to members' retirement benefits
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 beginning in the month after the benefit adjustment is
+2 determined, in accordance with this section and article;
+3
+4 (viii) The benefit adjustment shall be made to
+5 all retired members in accordance with this section,
+6 regardless of whether the member is a general member
+7 initially employed after August 31, 2012.
+8
+9 (c) It is the intent of the legislature that:
+10
+11 (i) Benefit adjustments provided under this
+12 section be paid with investment earnings earned on the
+13 retirement account from the previous calendar year;
+14
+15 (ii) Any benefit adjustment provided under this
+16 section be in addition to any adjustment or benefit amount
+17 provided or specified before January 1, 2028.
+18
+19 Section 2. W.S. 9-3-405(a)(i)(C), (vii)(B) and by
+20 creating a new paragraph (viii), 9-3-406(d) by creating a
+21 new paragraph (iv), 9-3-453(a)(i), 9-3-454(a)(i) and (ii)
+22 and (b) and 35-9-621(n) are amended to read:
+23
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 9-3-405. Retirement board duties and powers.
+2
+3 (a) In addition to any other duties prescribed by
+4 law, the board shall:
+5
+6 (i) File with the legislative service office:
+7
+8 (C) A statement of any proposed benefit
+9 changes and the projected cost of the changes to the
+10 system. For purposes of this subparagraph, changes reported
+11 under this paragraph shall include benefit adjustments made
+12 in accordance with W.S. 9-3-455.
+13
+14 (vii) In collaboration with participating
+15 employers, provide information, through a variety of
+16 methods including a mandatory education program, to all
+17 employees who are members as of July 1, 2012, and to all
+18 members initially enrolling after July 1, 2012. The
+19 information and program shall review retirement benefits,
+20 costs expected to be incurred in retirement and income
+21 amounts anticipated to be necessary to maintain the
+22 member's preretirement standard of living. The information
+23 and program shall:
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1
+2 (B) Advise that, except as authorized by
+3 W.S. 9-3-455, no future cost-of-living increases or other
+4 benefit increases are incorporated into the plans as
+5 constructed;
+6
+7 (viii) Calculate and provide benefit adjustments
+8 in accordance with W.S. 9-3-455.
+9
+10 9-3-406. Retirement board; employment and
+11 compensation of director, consulting actuary and
+12 assistants; director designated secretary; compensation of
+13 members; quorum; seal.
+14
+15 (d) The board shall report to the joint
+16 appropriations committee and the select committee on
+17 capital financing and investments by November 1 of each
+18 year on the plan authorized by subsection (a) of this
+19 section. The report shall include:
+20
+21 (iv) Benefit adjustments made in accordance with
+22 W.S. 9-3-455 and the impact of those adjustments on the
+23 retirement account, the investment of funds in the account
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 and the funded ratio of each individual plan specified in
+2 W.S. 9-3-455(a)(i).
+3
+4 9-3-453. Public employee retirement plans; funding;
+5 legislative findings; required determinations for benefit
+6 increases.
+7
+8 (a) The legislature finds:
+9
+10 (i) Wyoming public employee retirement plans'
+11 actuarial funding levels are higher than many public
+12 employee retirement plans in other states, but as
+13 constructed by statute, the Wyoming plans were not intended
+14 to and cannot support cost of living or other benefit
+15 increases, except as specifically authorized in this
+16 article. Numerous indicators support this conclusion;
+17
+18 9-3-454. Required determinations for recommended
+19 benefit increases.
+20
+21 (a) In accordance with the findings specified in W.S.
+22 9-3-453:
+23
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 (i) All plans shall be managed to maintain their
+2 actuarial funded ratio at or above one hundred percent
+3 (100%) throughout the life of the plan. The actual funded
+4 ratio recommended by the board shall provide for an
+5 appropriate margin above this funding ratio to allow for
+6 market fluctuations above the one hundred percent (100%)
+7 base. Nothing in this paragraph shall be construed to limit
+8 the benefit adjustments authorized in W.S. 9-3-455;
+9
+10 (ii) Subject to W.S. 9-3-455, no benefit changes,
+11 including cost-of-living increases and changes to
+12 multipliers, shall be recommended for implementation by the
+13 legislature unless the system’s actuaries provide an
+14 opinion that the funded ratio of the plan will remain above
+15 the funding level set out in paragraph (i) of this
+16 subsection throughout the life of the benefit change;
+17
+18 (b) Nothing in this section shall affect the
+19 authority of the board to grant a cost-of-living adjustment
+20 as authorized by W.S. 15-5-204 or the requirements for
+21 benefit adjustments specified in W.S. 9-3-455.
+22
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 35-9-621. Benefits enumerated; death of participant
+2 or spouse; amount and payment of contributions; death
+3 benefits; withdrawal from pension account.
+4
+5 (n) Benefit adjustments shall be made to retirees of
+6 the pension account in accordance with W.S. 9-3-455.
+7 Nothing in this subsection shall be construed to limit the
+8 board from recommending Cost of living increases may be
+9 recommended by the board additional benefit or cost-of-
+10 living adjustments for retirees of the pension account
+11 pursuant to W.S. 9-3-454(a) and 9-3-455.
+12
+13 Section 3. W.S. 9-3-453(a)(xiv) is repealed.
+14
+15 ***********************************************************
+16 *******************
+17 STAFF COMMENT
+18
+19 W.S. 9-3-453(a)(xiv) is a finding that provides that the
+20 legislature's intent is that no cost-of-living adjustment
+21 be made until the actuarial funded ratio of the particular
+22 plan exceeds and remains above 100%.
+23
+24 9-3-453. Public employee retirement plans; funding;
+25 legislative findings; required determinations for benefit
+26 increases.
+27
+28 (a) The legislature finds:
+29
+30 (xiv) It is the intent of the legislature that
+31 cost-of-living increases and changes to multipliers be
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0186
+Working Draft
+0.6
+1 allowed only in the event that the actuarial funded level
+2 for the affected plan remains above one hundred percent
+3 (100%), plus the additional percentage the retirement board
+4 determines is reasonably necessary to withstand market
+5 fluctuations. This determination is to be made for the
+6 entire amortization period affected by the change using
+7 then current actuarial assumptions.
+8
+9 ***********************************************************
+10 *******************
+11
+12 Section 4. This act is effective immediately upon
+13 completion of all acts necessary for a bill to become law
+14 as provided by Article 4, Section 8 of the Wyoming
+15 Constitution.
+16
+17 (END)
+14 [Bill Number]

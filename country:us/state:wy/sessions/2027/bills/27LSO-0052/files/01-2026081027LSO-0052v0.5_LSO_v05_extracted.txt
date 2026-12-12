@@ -1,0 +1,112 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0052
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Commercial vehicle implied consent-testing options.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to motor vehicles; amending requirements
+2 for implied consent and controlled substance testing for
+3 commercial motor vehicle drivers; and providing for an
+4 effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 ***********************************************************
+9 *******************
+10 STAFF COMMENT
+11
+12 For reference, the language for implied-consent
+13 requirements for noncommercial motor vehicle drivers is
+14 included below:
+15
+16 31-6-102. Test to determine alcoholic or controlled
+17 substance content of blood; suspension of license.
+18
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0052
+Working Draft
+0.5
+1 (a) If arrested for an offense as defined by W.S. 31-
+2 5-233:
+3
+4 (i) Any person who drives or is in actual
+5 physical control of a motor vehicle upon a public street or
+6 highway in this state is deemed to have given consent,
+7 subject to the provisions of this act, to a chemical test
+8 or tests of his blood, breath or urine for the purpose of
+9 determining the alcohol concentration or controlled
+10 substance content of his blood. The test or tests shall be:
+11
+12 (A) Incidental to a lawful arrest;
+13
+14 (B) Given as promptly as possible after the
+15 arrest;
+16
+17 (C) Administered at the direction of a
+18 peace officer who has probable cause to believe the person
+19 was driving or in actual physical control of a motor
+20 vehicle upon a public street or highway in this state in
+21 violation of W.S. 31-5-233(b) or any other law prohibiting
+22 driving under the influence as defined by W.S. 31-5-
+23 233(a)(v). The peace officer who requires a test for
+24 alcohol concentration pursuant to this section may direct
+25 that the test shall be of blood, breath or urine. However,
+26 if the officer directs that the test be of the person's
+27 blood or urine, the person may choose whether the test
+28 shall be of blood or urine. The person shall not have the
+29 option if the peace officer has probable cause to believe
+30 there is impairment by a controlled substance which is not
+31 subject to testing by a breath test in which case a blood
+32 or urine test may be required, as directed by the peace
+33 officer.
+34
+35 ***********************************************************
+36 *******************
+37
+38 Section 1. W.S. 31-7-307(b) is amended to read:
+39
+40 31-7-307. Implied consent requirements for commercial
+41 motor vehicle drivers.
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0052
+Working Draft
+0.5
+1
+2 (b) The test or tests shall be administered at the
+3 direction of a peace officer, who has probable cause to
+4 believe that the driver was driving or in actual physical
+5 control of a commercial motor vehicle in this state while
+6 having alcohol or a controlled substance in his system. The
+7 peace officer who requires a test pursuant to this section
+8 may direct that the test shall be of blood, breath or
+9 urine. However Except as otherwise provided in this
+10 subsection, if the officer directs that the test be of the
+11 person's blood or urine, the person may choose whether the
+12 test shall be of blood or urine. The person has this shall
+13 not have the option unless if the peace officer has
+14 probable cause to believe there is impairment by a
+15 controlled substance which is not subject to testing by a
+16 blood or breath test in which case a blood or urine test
+17 may be required, as directed by the peace officer.
+18
+19 Section 2. This act is effective July 1, 2027.
+20
+21 (END)
+3 [Bill Number]

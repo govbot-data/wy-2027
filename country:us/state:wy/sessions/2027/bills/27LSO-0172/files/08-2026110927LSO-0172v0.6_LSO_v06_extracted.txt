@@ -1,0 +1,151 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.6
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0172
+Working Draft
+0.6
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Pari-mutuel wagering distribution-roads and highways.
+Sponsored by: Joint Transportation, Highways & Military
+Affairs Interim Committee
+A BILL
+for
+1 AN ACT relating to gaming; imposing a percentage deduction
+2 before distribution to holders of winning tickets on the
+3 total amount wagered in historic pari-mutuel pools;
+4 requiring deducted amounts to be distributed for state
+5 highways, county roads and city and town streets and
+6 alleys; amending a definition; making conforming
+7 amendments; and providing for an effective date.
+8
+9 Be It Enacted by the Legislature of the State of Wyoming:
+10
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0172
+Working Draft
+0.6
+1 Section 1. W.S. 11-25-102(a)(vi), 11-25-201(b) by
+2 creating a new paragraph (v), (c) and (d) are amended to
+3 read:
+4
+5 11-25-102. Definitions.
+6
+7 (a) As used in this act:
+8
+9 (vi) "Pari-mutuel wagering" means wagering on
+10 the outcome of pari-mutuel events in which those who wager
+11 purchase tickets of various denominations on entrants in
+12 the events and all wagers for each event are pooled and
+13 held by the permittee for distribution, and when the
+14 outcome of the event has been decided, the permittee
+15 distributes to holders of tickets on winning entries the
+16 total wagers comprising the pool, less an amount not
+17 greater than twenty-five and nine-tenths percent (25.90%)
+18 for live racing and in the event of simulcasting an amount
+19 not to exceed the percentage allowed at the host track or
+20 thirty-five percent (35%), whichever is less and less
+21 the amount for breakage to holders of tickets on the
+22 winning entries amounts required or authorized by this act
+23 to be paid or retained from the pari-mutuel wagering pool;
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0172
+Working Draft
+0.6
+1
+2 11-25-201. Pari-mutuel permits; fees and reports;
+3 disposition of funds; enforcement of provisions.
+4
+5 (b) Every Wednesday following any pari-mutuel event,
+6 the permittee shall:
+7
+8 (v) Remit to the commission an amount equal to
+9 one percent (1%) of the total amount wagered attributable
+10 to historic pari-mutuel events shown by the report to the
+11 commission. The amount required to be remitted under this
+12 paragraph shall be deducted from the applicable pari-mutuel
+13 wagering pools before distribution to the holders of
+14 tickets on winning entries and shall not reduce the amount
+15 the permittee may retain under subsection (c) of this
+16 section. Amounts received under this paragraph shall be
+17 deposited in the state highway fund accounts created by
+18 W.S. 39-17-111(d) for distribution in the proportions and
+19 manner provided by W.S. 39-17-111(d), with receipt and
+20 acknowledgment submitted to the state treasurer, except
+21 that no amount paid under this subsection shall be
+22 distributed to the University of Wyoming’s technology
+23 transfer program under W.S. 21-17-115.
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0172
+Working Draft
+0.6
+1
+2 (c) The permittee may retain an amount equal to not
+3 to exceed nineteen and four-tenths percent (19.40%) of the
+4 total amount wagered shown by the report and may retain up
+5 to an amount not to exceed an additional five percent (5%)
+6 of the amount wagered on multiple or exotic wagers. The
+7 permittee shall retain the breakage on not more than ten
+8 cents ($.10) and retain unclaimed tickets not claimed
+9 within one (1) year following the event for the expenses of
+10 the race meet and purses and for the promotion of the
+11 racing industry.
+12
+13 (d) All sums paid to the commission under this act,
+14 except contributions from permittees to the breeder award
+15 fund, amounts paid or remitted under paragraphs (b)(iii)
+16 and (iv) through (v) of this section, and fines and
+17 penalties, shall be credited to the pari-mutuel account,
+18 which shall be used by the commission for the payment of
+19 all expenses incurred in enforcing this act. On a quarterly
+20 basis, the commission shall transfer amounts within the
+21 account in excess of one million five hundred thousand
+22 dollars ($1,500,000.00) to the state treasurer for credit
+23 to the legislative stabilization reserve account. All fines
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0172
+Working Draft
+0.6
+1 and penalties collected under this act shall be paid to the
+2 state treasurer and credited as provided in W.S. 8-1-109.
+3 The state treasurer shall pay out of the account all
+4 warrants drawn by the state auditor, upon vouchers issued
+5 and signed by the president, vice-president or executive
+6 secretary of the commission. The commission shall keep an
+7 accurate and true account of all funds received and all
+8 vouchers issued by the commission. All funds received and
+9 all vouchers issued by the commission shall be audited at
+10 least biennially by the director of the state department of
+11 audit or his designee and a copy of the audit shall be
+12 delivered within thirty (30) days after completion to the
+13 governor and the commission. The costs of the audit shall
+14 be borne by the commission. The members of the commission
+15 shall receive per diem and mileage as provided in W.S. 33-
+16 1-302(a)(vii), and compensation of fifty dollars ($50.00)
+17 for each day during which they are actually engaged in the
+18 discharge of their duties. The total expenses incurred by
+19 the commission shall not exceed the total amount in the
+20 pari-mutuel account.
+21
+22 Section 2. This act is effective July 1, 2027.
+23
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0172
+Working Draft
+0.6
+1 (END)
+6 [Bill Number]

@@ -1,0 +1,72 @@
+Title: 
+Official Title: 
+Source: versions - LSO v1.0
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0189
+Committee Formal
+Draft
+1.0
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+K-12 school facilities expenditure of major maintenance.
+Sponsored by: Select Committee on School Facilities
+A BILL
+for
+1 AN ACT relating to major maintenance expenditures for K-12
+2 public school facilities; authorizing the use of major
+3 maintenance funds to improve the functionality of K-12
+4 public school buildings and facilities for the delivery of
+5 education; and providing for an effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 9-2-3001(b)(ix)(intro) is amended to
+10 read:
+11
+12 9-2-3001. State construction department created;
+13 definitions.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0189
+Committee Formal
+Draft
+1.0
+1
+2 (b) As used in this article:
+3
+4 (ix) "Major building and facility repair and
+5 replacement" and "major maintenance" mean the repair,
+6 replacement or upgrade of complete or major portions of any
+7 component, equipment or system of a property at irregular
+8 intervals that is required to continue the use of the
+9 property at its designed capacity for its designed intended
+10 use and is typically accomplished by contractors due to the
+11 personnel demand to accomplish the work in a timely manner,
+12 the level of sophistication of the work or the need for
+13 warranted work. For expenditures of major maintenance funds
+14 pursuant to W.S. 21-15-109, the terms also include the
+15 reconfiguration of space within an existing school building
+16 or facility necessary to modernize or adapt the school
+17 building or facility to an approved use or capacity for the
+18 delivery of required educational programs. The terms
+19 include, but are not limited to, the following categories
+20 as hereafter defined:
+21
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0189
+Committee Formal
+Draft
+1.0
+1 Section 2. This act is effective July 1, 2027.
+2
+3 (END)
+3 [Bill Number]

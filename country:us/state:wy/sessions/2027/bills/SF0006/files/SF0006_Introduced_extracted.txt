@@ -1,0 +1,53 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0130
+SENATE FILE NO. SF0006
+K-12 physical education requirements.
+Sponsored by: Joint Education Interim Committee
+A BILL
+for
+1 AN ACT relating to K-12 physical education requirements;
+2 requiring the state board of education to develop model
+3 policies related to physical education courses delivered by
+4 school districts; and providing for an effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 21-2-304(b) by creating a new
+9 paragraph (xviii) is amended to read:
+10
+11 21-2-304. Duties of the state board of education.
+12
+13 (b) In addition to subsection (a) of this section and
+14 any other duties assigned to it by law, the state board
+15 shall:
+16
+1 SF0006
+
+2027 STATE OF WYOMING 27LSO-0130
+1 (xviii) Not later than July 1, 2027, adopt a
+2 model policy that school districts may utilize establishing
+3 minimum instructional time requirements for student
+4 participation in physical education courses and protections
+5 for student access to physical education and physical
+6 activity, including provisions governing the reasonable and
+7 judicious use of waivers, exemptions, substitutions and
+8 online physical education and disciplinary consequences
+9 that affect student participation in physical education or
+10 physical activity, including recess.
+11
+12 Section 2. This act is effective immediately upon
+13 completion of all acts necessary for a bill to become law
+14 as provided by Article 4, Section 8 of the Wyoming
+15 Constitution.
+16
+17 (END)
+2 SF0006

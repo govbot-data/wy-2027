@@ -1,0 +1,104 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.2
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0090
+Working Draft
+0.2
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Elections-acceptable identification revisions.
+Sponsored by: Joint Corporations, Elections & Political
+Subdivisions Interim Committee
+A BILL
+for
+1 AN ACT relating to elections; specifying acceptable
+2 identification for voter identification; repealing school
+3 identification cards, Medicaid and Medicare insurance cards
+4 as forms of acceptable identification; and providing for an
+5 effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 22-1-102(a)(xxxix)(B)(intro) is
+10 amended to read:
+11
+12 22-1-102. Definitions.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0090
+Working Draft
+0.2
+1
+2 (a) The definitions contained in this chapter apply
+3 to words and phrases used in this Election Code and govern
+4 the construction of those words and phrases unless they are
+5 specifically modified by the context in which they appear.
+6 As used in this Election Code:
+7
+8 (xxxix) "Acceptable identification" means:
+9
+10 (B) For purposes of in person voter
+11 identification immediately before voting at a polling place
+12 or absentee polling place, any of the following, provided
+13 that the identification is not expired, is in the original
+14 form in which it was issued and includes a photograph of
+15 the person:
+16
+17 Section 2. W.S. 22-1-102(a)(xxxix)(B)(VII) through
+18 (IX) is repealed.
+19
+20 ***********************************************************
+21 *******************
+22 STAFF COMMENT
+23 The text of the repealed subdivisions are included below
+24 for Committee discussion:
+25
+26 22-1-102. Definitions.
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0090
+Working Draft
+0.2
+1
+2 (a) The definitions contained in this chapter apply
+3 to words and phrases used in this Election Code and govern
+4 the construction of those words and phrases unless they are
+5 specifically modified by the context in which they appear.
+6 As used in this Election Code:
+7
+8 (xxxix) "Acceptable identification" means:
+9
+10
+11 (B) For purposes of in person voter
+12 identification immediately before voting at a polling place
+13 or absentee polling place, any of the following:
+14
+15 (VII) Photo identification issued by
+16 the University of Wyoming, a Wyoming community college or a
+17 Wyoming public school;
+18
+19 (VIII) A valid Medicare insurance
+20 card. This subdivision is repealed effective December 31,
+21 2029;
+22
+23 (IX) A valid Medicaid insurance card.
+24 This subdivision is repealed effective December 31, 2029;
+25 ***********************************************************
+26 *******************
+27
+28 Section 3. This act is effective immediately upon
+29 completion of all acts necessary for a bill to become law
+30 as provided by Article 4, Section 8 of the Wyoming
+31 Constitution.
+32
+33 (END)
+3 [Bill Number]

@@ -1,0 +1,85 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.2
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0107
+Working Draft
+0.2
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE JOINT RESOLUTION NO.
+Residential property tax-constitutional amendment.
+Sponsored by: Joint Revenue Interim Committee
+A JOINT RESOLUTION
+for
+1 A JOINT RESOLUTION proposing to amend the Wyoming
+2 Constitution by eliminating the assessment of property tax on
+3 residential property.
+4
+5 BE IT RESOLVED BY THE LEGISLATURE OF THE STATE OF WYOMING,
+6 two-thirds of all the members of the two houses, voting
+7 separately, concurring therein:
+8
+9 Section 1. The following proposal to amend Wyoming
+10 Constitution, Article 15, Section 11(b) and (c) is proposed
+11 for submission to the electors of the State of Wyoming at the
+12 next general election for approval or rejection to become
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0107
+Working Draft
+0.2
+1 valid as a part of the Constitution if ratified by a majority
+2 of the electors at the election:
+3
+4 Article 15, Section 11. Uniformity of assessment
+5 required.
+6
+7 (b) Except as provided in this subsection, the
+8 legislature shall prescribe the percentage of value which
+9 shall be assessed within each designated class. All taxable
+10 property shall be valued at its full value as defined by the
+11 legislature except agricultural and grazing lands which shall
+12 be valued according to the capability of the land to produce
+13 agricultural products under normal conditions. The percentage
+14 of value prescribed for industrial property shall not be more
+15 than forty percent (40%) higher nor more than four (4)
+16 percentage points more than the percentage prescribed for
+17 residential real property or more than forty percent (40%)
+18 higher nor more than four (4) percentage points more than the
+19 percentage prescribed for all other property other than
+20 minerals and residential real property. The percentage of
+21 value prescribed for residential real property shall be zero
+22 percent (0%) and no property tax shall be assessed on
+23 residential real property.
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0107
+Working Draft
+0.2
+1
+2 (c) Except as provided in this subsection The
+3 legislature shall not create new classes or subclasses or
+4 authorize any property to be assessed at a rate other than
+5 the rates set for authorized classes. The legislature may
+6 create a subclass of residential real property for owner
+7 occupied primary residences.
+8
+9 Section 2. That the Secretary of State shall endorse
+10 the following statement on the proposed amendment:
+11
+12 The adoption of this amendment would require the percentage
+13 of taxable value of residential real property to be set at
+14 zero percent (0%) of the full value of the residential real
+15 property, which would eliminate the imposition of the
+16 property tax on residential real property.
+17
+18 (END)
+3 [Bill Number]

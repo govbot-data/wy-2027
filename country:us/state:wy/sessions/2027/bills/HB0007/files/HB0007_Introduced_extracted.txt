@@ -1,0 +1,335 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0029
+HOUSE BILL NO. HB0007
+Geographic information systems governance structure.
+Sponsored by: Joint Transportation, Highways & Military
+Affairs Interim Committee
+A BILL
+for
+1 AN ACT relating to administration of the government;
+2 creating the geospatial resources division within the
+3 department of enterprise technology services; creating the
+4 Wyoming geospatial governance council; specifying powers
+5 and duties of the division and council; providing for the
+6 development, operation and maintenance of a Wyoming
+7 geospatial data portal; making conforming amendments;
+8 providing definitions; requiring reporting; providing
+9 appropriations; authorizing positions; and providing for an
+10 effective date.
+11
+12 Be It Enacted by the Legislature of the State of Wyoming:
+13
+14 Section 1. W.S. 9-2-2908 and 9-2-2909 are created to
+15 read:
+16
+1 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 9-2-2908. Geospatial resources division; duties;
+2 powers.
+3
+4 (a) The administrator of the geospatial resources
+5 division shall be the geospatial information officer.
+6
+7 (b) The geospatial resources division shall:
+8
+9 (i) Assist, support and coordinate with the
+10 University of Wyoming in the development, operation and
+11 maintenance of a Wyoming geospatial data portal. The
+12 Wyoming geospatial data portal shall:
+13
+14 (A) Be hosted and maintained by the
+15 University of Wyoming, in coordination with the division;
+16
+17 (B) Function as a statewide geospatial data
+18 clearinghouse and serve as the state's central access point
+19 for publicly available geospatial data while authorizing
+20 each person contributing geospatial data to maintain
+21 stewardship of the person's geospatial data in accordance
+22 with the rules of the council;
+23
+2 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 (C) Provide centralized search, mapping and
+2 related tools to discover, access, integrate and reuse
+3 publicly available geospatial data;
+4
+5 (D) Comply with the standards and policies
+6 adopted by the council.
+7
+8 (ii) Coordinate the sharing of geospatial data
+9 among state agencies and, as appropriate, federal agencies,
+10 local governments, tribal governments, post secondary
+11 institutions and other public entities;
+12
+13 (iii) Administer, implement and enforce rules
+14 promulgated by the council and guidance issued by the
+15 council pursuant to W.S. 9-2-2909.
+16
+17 (c) The geospatial resources division may:
+18
+19 (i) Provide, to the greatest extent possible,
+20 and at the request of state agencies and local governments,
+21 technical assistance to state agencies and local
+22 governments regarding geographic information systems and
+23 geospatial data;
+3 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1
+2 (ii) Subject to W.S. 9-1-208, apply for,
+3 receive, accept and administer federal, state or other
+4 grants to enhance statewide coordination and implementation
+5 of geographic information systems and to acquire, develop,
+6 maintain or enhance shared geographic information systems,
+7 including geospatial data;
+8
+9 (iii) Subject to W.S. 9-1-208, enter into
+10 agreements with federal and state agencies, local
+11 governments, tribal governments, post secondary
+12 institutions and other public entities regarding the
+13 development, maintenance, administration and operation of
+14 the Wyoming geospatial data portal and the coordination,
+15 sharing and use of geographic information systems and
+16 geospatial data.
+17
+18 9-2-2909. Wyoming geospatial governance council.
+19
+20 (a) There is created the Wyoming geospatial
+21 governance council. The council shall consist of nine (9)
+22 voting members, including eight (8) members who are
+23 residents of Wyoming appointed by the governor with the
+4 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 advice and consent of the senate and one (1) member who is
+2 the geographic information officer. The eight (8) members
+3 of the council appointed by the governor shall, to the
+4 extent possible, collectively represent public and private
+5 users of geographic information systems and geospatial
+6 data, including state agencies, local governments, tribal
+7 governments, private industry and post secondary
+8 institutions.
+9
+10 (b) The terms of the council members appointed by the
+11 governor shall be three (3) years, except that upon initial
+12 appointment three (3) members shall serve for three (3)
+13 years, three (3) members shall serve for two (2) years and
+14 two (2) members shall serve for (1) year as designated by
+15 the initial appointment. The initial appointments shall be
+16 made not later than July 1, 2027. The geographic
+17 information officer shall not serve for a fixed term but
+18 shall serve on the council for as long as the officer
+19 serves as the geographic information officer.
+20
+21 (c) The governor may remove any council member
+22 appointed by the governor as provided by W.S. 9-1-202. If a
+23 vacancy occurs for a council member appointed by the
+5 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 governor, the governor shall appoint a new member as
+2 provided in W.S. 28-12-101.
+3
+4 (d) The chairman of the council shall be the
+5 geographic information officer. The council shall annually
+6 elect a vice-chairman and secretary from among the members
+7 of the council appointed by the governor. The council shall
+8 have not less than four (4) regularly scheduled meetings
+9 each year and may meet at the call of the chairman or upon
+10 request of a majority of the members at other times. For
+11 the purpose of conducting council business, five (5)
+12 members constitute a quorum.
+13
+14 (e) The council is subject to the requirements of:
+15
+16 (i) The Wyoming Administrative Procedure Act;
+17
+18 (ii) The Public Records Act;
+19
+20 (iii) The public meetings requirements of W.S.
+21 16-4-401 through 16-4-408.
+22
+23 (f) The council shall:
+6 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1
+2 (i) Promulgate rules establishing statewide
+3 standards and policies for the acquisition, maintenance,
+4 documentation, sharing, use and security of geospatial data
+5 and related geographic information resources within the
+6 Wyoming geospatial data portal;
+7
+8 (ii) Promulgate rules establishing statewide
+9 standards and policies for framework geospatial data,
+10 including designating framework data themes and
+11 authoritative sources for framework data;
+12
+13 (iii) Advise the University of Wyoming and the
+14 geospatial resources division on the development, operation
+15 and maintenance of the Wyoming geospatial data portal;
+16
+17 (iv) Advise the geospatial resources division on
+18 statewide coordination, priorities, strategic planning,
+19 data sharing and standards for geographic information
+20 systems, including geospatial data and geospatial framework
+21 data and on budget recommendations for the geospatial
+22 resources division.
+23
+7 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 Section 2. W.S. 9-2-2902(a) by creating a new
+2 paragraph (iii), 9-2-2904(a) by creating new paragraphs
+3 (xii) through (xiv), 9-2-2905(b) and 9-2-2906(b)(x) are
+4 amended to read:
+5
+6 9-2-2902. Department divisions.
+7
+8 (a) The department shall consist of the following
+9 divisions in addition to the office of the director of the
+10 department:
+11
+12 (iii) Geospatial resources division.
+13
+14 9-2-2904. Definitions.
+15
+16 (a) As used in this article:
+17
+18 (xii) "Council" means the Wyoming geospatial
+19 governance council;
+20
+21 (xiii) "Geospatial data" means information that
+22 is tied to a location on, above or below the surface of the
+23 earth that identifies or describes the geographic location,
+8 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 boundaries, characteristics or phenomena of natural or
+2 human-constructed features or the earth's inhabitants.
+3 "Geospatial data" may be represented by latitude and
+4 longitude, state plane coordinates, other coordinate
+5 systems, identification codes or associated descriptive
+6 data;
+7
+8 (xiv) "Geospatial framework data" means
+9 geospatial data consisting of foundational data themes that
+10 are broadly used by public or private organizations within
+11 a geographic area to develop, display, analyze or integrate
+12 other geospatial data or thematic data layers.
+13
+14 9-2-2905. Duties of the department in assisting the
+15 governor.
+16
+17 (b) This article shall be construed to provide the
+18 governor, through the department, with a more coordinated
+19 and responsive system of information technology management
+20 of the executive branch of state government, and to
+21 preserve and protect the separation of powers mandated by
+22 article 2, section 1 of the Wyoming constitution. The
+23 legislature and the judiciary shall cooperate with the
+9 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 department and may utilize the services and assistance of
+2 the department to achieve economy in government, but
+3 procedures concerning information technology, procedures
+4 geographic information systems and geospatial data
+5 affecting the administration of the legislature shall be
+6 determined by the legislature and the management council,
+7 and procedures concerning information technology,
+8 procedures geographic information systems and geospatial
+9 data affecting the administration of the judiciary shall be
+10 determined by the judges for their respective courts, and
+11 they shall not be bound by rules and regulations
+12 promulgated by the department.
+13
+14 9-2-2906. Office of the state chief information
+15 officer and director; authority; duties of department.
+16
+17 (b) The department shall carry out the following
+18 coordination and management functions:
+19
+20 (x) Enhance geographic information systems
+21 coordination among all governmental users of geographic
+22 information systems through the geospatial resources
+10 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 division and subject to the rules of the council as
+2 provided in W.S. 9-2-2908 and 9-2-2909;
+3
+4 Section 3.
+5
+6 (a) The department of enterprise technology services
+7 is authorized three (3) full-time positions for the period
+8 beginning July 1, 2027 and ending June 30, 2028 for
+9 purposes of implementing this act.
+10
+11 (b) There is appropriated three hundred forty-two
+12 thousand eight hundred thirty-one dollars ($342,831.00)
+13 from the general fund to the department of enterprise
+14 technology services for purposes of funding the positions
+15 created by subsection (a) of this section for the period
+16 beginning July 1, 2027 and ending June 30, 2028. This
+17 appropriation shall not be transferred or expended for any
+18 other purpose and any unexpended, unobligated funds
+19 remaining from this appropriation on June 30, 2028 shall
+20 revert as provided by law.
+21
+22 (c) It is the intent of the legislature that the
+23 positions authorized under subsection (a) of this section
+11 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 be included, and the appropriation in subsection (b) of
+2 this section be included and doubled, in the standard
+3 budget for the department of enterprise technology services
+4 for the immediately succeeding fiscal biennium.
+5
+6 (d) There is appropriated seven hundred thirty-three
+7 thousand four hundred twenty dollars ($733,420.00) from the
+8 general fund to the department of enterprise technology
+9 services for purposes of entering into a contract or
+10 agreement with the University of Wyoming for the
+11 development, operation and maintenance of the Wyoming
+12 geospatial data portal as required by this act. This
+13 appropriation shall be for the period beginning with the
+14 effective date of this act and ending June 30, 2028. This
+15 appropriation shall not be transferred or expended for any
+16 other purpose and any unexpended, unobligated funds
+17 remaining from this appropriation shall revert as provided
+18 by law on June 30, 2028. It is the intent of the
+19 legislature that this appropriation be included and doubled
+20 in the standard budget of the department of enterprise
+21 technology services for the immediately succeeding fiscal
+22 biennium.
+23
+12 HB0007
+
+2027 STATE OF WYOMING 27LSO-0029
+1 Section 4. Not later than October 1, 2027 and each
+2 October 1 thereafter through October 1, 2032, the
+3 department of enterprise technology services shall annually
+4 report to the joint transportation, highways and military
+5 affairs interim committee on the development, operation and
+6 maintenance of the Wyoming geospatial data portal.
+7
+8 Section 5. This act is effective immediately upon
+9 completion of all acts necessary for a bill to become law
+10 as provided by Article 4, Section 8 of the Wyoming
+11 Constitution.
+12
+13 (END)
+13 HB0007

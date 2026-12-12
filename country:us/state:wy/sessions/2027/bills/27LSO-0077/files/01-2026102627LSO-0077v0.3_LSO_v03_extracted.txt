@@ -1,0 +1,73 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0077
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+SENATE FILE NO.
+Prohibition on noncompete agreements-amendments.
+Sponsored by: Senator(s) Nethercott
+A BILL
+for
+1 AN ACT relating to miscellaneous contracts and actions;
+2 repealing an applicability section related to the
+3 prohibition on noncompete agreements; and providing for an
+4 effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. 2025 Wyoming Session Laws, Chapter 170,
+9 Section 2 is repealed.
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14
+15 The repealed language is as follows:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0077
+Working Draft
+0.3
+1
+2 Section 2.
+3
+4 (a) This act shall apply to contracts entered into on
+5 and after July 1, 2025.
+6
+7 (b) Nothing in this act shall be construed to alter,
+8 amend or impair any contract or agreement entered into
+9 before July 1, 2025.
+10
+11 For the Committee's information, by essentially removing
+12 the grandfather clause pertaining to the use of noncompete
+13 agreements in Wyoming, the bill draft might be argued to
+14 violate the Contracts Clause of the United States
+15 Constitution. That clause states that no law shall be made
+16 that impairs the obligation of contracts. This bill draft
+17 would change the applicability of the 2025 legislation to
+18 affect all noncompete agreements, regardless of when they
+19 were written, and so might be argued to impair contracts
+20 that were entered into (and were legal at the time) before
+21 the legislation was enacted. Further, by repealing the
+22 grandfather clause in the 2025 legislation, this
+23 legislation might invalidate contractual noncompete clauses
+24 that were originally valid under the 2025 legislation.
+25
+26 ***********************************************************
+27 *******************
+28
+29 Section 2. This act is effective July 1, 2027.
+30
+31 (END)
+2 [Bill Number]

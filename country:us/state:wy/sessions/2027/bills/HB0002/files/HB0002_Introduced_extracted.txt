@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0022
+HOUSE BILL NO. HB0002
+Regulation of produced water for oil and gas purposes.
+Sponsored by: Joint Minerals, Business & Economic
+Development Interim Committee
+A BILL
+for
+1 AN ACT relating to oil and gas; authorizing the oil and gas
+2 conservation commission to regulate produced water used for
+3 oil and gas purposes as specified; and providing for an
+4 effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 30-5-104(d)(vi) by creating a new
+9 subparagraph (C) is amended to read:
+10
+11 30-5-104. Oil and gas conservation commission; powers
+12 and duties; investigations; rules and regulations.
+13
+14 (d) The commission has authority:
+15
+1 HB0002
+
+2027 STATE OF WYOMING 27LSO-0022
+1 (vi) To regulate, excluding discharges permitted
+2 under the national pollutant discharge elimination system,
+3 the:
+4
+5 (C) Location, construction, operation and
+6 reclamation of all produced water pits, pipelines and other
+7 infrastructure used solely for the storage, transport and
+8 treatment of produced water used in oil and gas exploration
+9 and production, including transfers of produced water for
+10 reuse in oil and gas exploration and production.
+11
+12 Section 2. This act is effective July 1, 2027.
+13
+14 (END)
+2 HB0002

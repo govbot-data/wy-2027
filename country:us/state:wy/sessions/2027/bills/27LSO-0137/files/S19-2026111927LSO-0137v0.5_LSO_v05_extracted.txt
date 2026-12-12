@@ -1,0 +1,3798 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Model Money Transmission Modernization Act.
+Sponsored by: Select Committee on Blockchain, Financial
+Technology and Digital Innovation Technology
+A BILL
+for
+1 AN ACT relating to trade and commerce; adopting the Money
+2 Transmission Modernization Act; establishing a
+3 comprehensive framework for the licensure, regulation,
+4 supervision and enforcement of persons engaged in money
+5 transmission; providing exemptions from licensure and
+6 regulation under the act; providing for recognition of
+7 money transmission licenses issued by other states;
+8 requiring specified federally insured depository financial
+9 institutions to obtain money transmission licenses under
+10 specified conditions; providing civil and criminal
+11 penalties; repealing the Wyoming Money Transmitters Act;
+12 making conforming amendments; providing definitions;
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 requiring rulemaking; specifying applicability; and
+2 providing for effective dates.
+3
+4 Be It Enacted by the Legislature of the State of Wyoming:
+5
+6 ***********************************************************
+7 *******************
+8 STAFF COMMENT
+9 This bill draft adopts the Model Money Transmission
+10 Modernization Act (Model Act). As of the date of this bill
+11 draft, 31 states have enacted the Model Act. This bill
+12 draft amends the Model Act to conform to Wyoming's
+13 formatting and style guidelines. Limited substantive
+14 changes have been made to the Model Act language. When a
+15 substantive change has been made, a staff comment generally
+16 notes the change, explains the reason for the change or
+17 identifies an issue with the Model Act language for the
+18 Select Committee's consideration.
+19
+20 The Model Act also contains an optional virtual currency
+21 article that treats certain virtual currency business
+22 activities as money transmission and requires a money
+23 transmission license for those activities. A total of 3
+24 states have enacted the optional virtual currency article.
+25 This bill draft does not include the optional virtual
+26 currency article and instead retains an exemption regarding
+27 virtual currency similar to the current exemption in the
+28 Wyoming Money Transmitters Act in W.S. 40-22-104(a)(vi).
+29 The Select Committee may wish to consider whether to retain
+30 the virtual currency exemption as drafted or to include the
+31 virtual currency article of the Model Act.
+32
+33 This bill draft also includes two provisions that are not
+34 included in the Model Act at the request of the Select
+35 Committee at its July meeting: (1) A provision limiting the
+36 federally insured depository financial institution
+37 exemption if the institution's chartering or organizing
+38 state requires a Wyoming special purpose depository
+39 institution to obtain a money transmission license in that
+40 state and (2) a license recognition provision authorizing
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 recognition of equivalent out-of-state money transmission
+2 licenses.
+3 ***********************************************************
+4 *******************
+5
+6 Section 1. W.S. 40-33-101 through 40-33-1107 are
+7 created to read:
+8
+9 CHAPTER 33
+10 MONEY TRANSMISSION MODERNIZATION ACT
+11
+12 ARTICLE 1
+13 SHORT TITLE
+14
+15 40-33-101. Short title.
+16
+17 This chapter may be cited as the "Money Transmission
+18 Modernization Act".
+19
+20 ARTICLE 2
+21 DEFINITIONS
+22
+23 40-33-201. Definitions.
+24
+25 (a) As used in this chapter:
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (i) "Acting in concert" means persons knowingly
+3 acting together with a common goal of jointly acquiring
+4 control of a licensee whether or not pursuant to an express
+5 agreement;
+6
+7 (ii) "Authorized delegate" means a person who is
+8 designated by a licensee to engage in money transmission on
+9 behalf of the licensee;
+10
+11 (iii) "Average daily money transmission
+12 liability" means the amount of the licensee's outstanding
+13 money transmission obligations in this state at the end of
+14 each day over a specified period of time, added together
+15 and divided by the total number of days in the specified
+16 period of time. To calculate the average daily money
+17 transmission liability under this chapter for any licensee
+18 required to do so, the specified period of time shall be
+19 the quarters of the year ending March 31, June 30,
+20 September 30 and December 31;
+21
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (iv) "Bank Secrecy Act" means the federal Bank
+2 Secrecy Act, 31 U.S.C. § 5311 et seq., as amended and its
+3 implementing regulations;
+4
+5 (v) "Closed loop stored value" means stored value
+6 that is redeemable by the issuer only for goods or services
+7 provided by the issuer, an affiliate of the issuer, a
+8 franchisee of the issuer or an affiliate of a franchisee of
+9 the issuer, except to the extent required by applicable law
+10 to be redeemable in cash for its cash value;
+11
+12 (vi) "Commissioner" means the state banking
+13 commissioner;
+14
+15 (vii) "Control" means the power to:
+16
+17 (A) Vote, directly or indirectly, not less
+18 than twenty-five percent (25%) of the outstanding voting
+19 shares or voting interests of a licensee or person in
+20 control of a licensee. To determine the percentage of a
+21 licensee controlled by any person, the interest of the
+22 person shall be aggregated with the interest of any other
+23 immediate family member of the person, including the
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 person's spouse, parents, children, siblings, mothers-in-
+2 law, fathers-in-law, sons-in-law, daughters-in-law,
+3 brothers-in-law, sisters-in-law and any other person who
+4 shares the person's home;
+5
+6 (B) Elect or appoint a majority of key
+7 persons or executive officers, managers, directors,
+8 trustees or other persons exercising managerial authority
+9 of a licensee or a person in control of a licensee; or
+10
+11 (C) Exercise, directly or indirectly, a
+12 controlling influence over the management or policies of a
+13 licensee or person in control of a licensee. For purposes
+14 of this subparagraph, a person shall be presumed to
+15 exercise a controlling influence when the person holds the
+16 power to vote, directly or indirectly, not less than ten
+17 percent (10%) of the outstanding voting shares or voting
+18 interests of a licensee or person in control of a licensee.
+19 A person presumed to exercise a controlling influence under
+20 this subparagraph may rebut the presumption of control if
+21 the person is a passive investor.
+22
+23 (viii) "Division" means the division of banking;
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (ix) "Eligible rating" means a credit rating of
+3 any of the three (3) highest rating categories provided by
+4 an eligible rating service, whereby each category may
+5 include rating category modifiers. In the event the
+6 "eligible rating" differs among eligible rating services,
+7 the highest rating shall apply when determining whether a
+8 security bears an eligible rating. "Eligible rating" shall
+9 include:
+10
+11 (A) Long-term credit ratings if the rating
+12 is not less than an "A-" or the equivalent from any
+13 eligible rating service;
+14
+15 (B) Short-term credit ratings if the rating
+16 is not less than "A-2" or "SP-2" or the equivalent from any
+17 eligible rating service.
+18
+19 (x) "Eligible rating service" shall mean any
+20 nationally recognized statistical rating organization as
+21 defined by the United States securities and exchange
+22 commission and any other organization designated by the
+23 commissioner by rule or order;
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 ***********************************************************
+3 *******************
+4 STAFF COMMENT
+5 The Model Act authorizes the Commissioner to act "by rule
+6 or order" throughout the Act. This bill draft retains that
+7 formulation throughout. The Select Committee may wish to
+8 consider whether any of these authorities should be limited
+9 to rulemaking when the Commissioner is establishing
+10 generally applicable standards, requirements or exemptions,
+11 while preserving the use of orders for case-specific
+12 determinations or enforcement actions.
+13 ***********************************************************
+14 *******************
+15
+16 (xi) "Federally insured depository financial
+17 institution" means a bank, credit union, savings and loan
+18 association, trust company, savings association, savings
+19 bank, industrial bank or industrial loan company that is
+20 organized under the laws of the United States or any state
+21 of the United States and that has federally insured
+22 deposits;
+23
+24 (xii) "In this state" means at a physical
+25 location within this state for a transaction requested in
+26 person. For a transaction requested electronically or by
+27 telephone, the provider of money transmission shall
+28 determine if the person requesting the transaction is "in
+29 this state" by relying on information provided by the
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 person regarding the location of the person's residential
+2 address, principal place of business or other physical
+3 address location and any records associated with the person
+4 that the provider of money transmission may have that
+5 indicate the location, including an address associated with
+6 an account;
+7
+8 (xiii) "Key person" means any natural person
+9 ultimately responsible for establishing or directing
+10 policies and procedures of a licensee, including an
+11 executive officer, manager, director or trustee;
+12
+13 (xiv) "Licensee" means a person licensed under
+14 this chapter;
+15
+16 (xv) "Material litigation" means litigation that
+17 according to United States generally accepted accounting
+18 principles is significant to a person's financial health
+19 and would be required to be disclosed in the person's
+20 annual audited financial statements, report to shareholders
+21 or similar records;
+22
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (xvi) "Monetary value" means a medium of
+2 exchange, whether or not redeemable in money;
+3
+4 (xvii) "Money" means a medium of exchange that is
+5 authorized or adopted by the United States or a foreign
+6 government. "Money" shall include a monetary unit of
+7 account established by an intergovernmental organization or
+8 by an agreement between two (2) or more governments;
+9
+10 (xviii) "Money transmission:"
+11
+12 (A) Shall include any of the following:
+13
+14 (I) Selling or issuing payment
+15 instruments to a person located in this state;
+16
+17 (II) Selling or issuing stored value to
+18 a person located in this state;
+19
+20 (III) Receiving money for transmission
+21 from a person located in this state.
+22
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (B) Shall not include the sole provision of
+2 online or telecommunications services or network access.
+3
+4 (xix) "Money services business accredited state"
+5 means a state agency that is accredited by the conference
+6 of state bank supervisors and the money transmitter
+7 regulators association for money transmission licensing and
+8 supervision;
+9
+10 (xx) "Multistate licensing process" means any
+11 agreement entered into by and among state regulators
+12 relating to coordinated processing of applications for
+13 money transmission licenses, applications for the
+14 acquisition or control of a licensee, control
+15 determinations or notice and information requirements for a
+16 change of key persons;
+17
+18 (xxi) "NMLS" means the nationwide multistate
+19 licensing system and registry maintained by the State
+20 Regulatory Register, LLC;
+21
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (xxii) "Outstanding money transmission
+2 obligations" means as established and extinguished in
+3 accordance with applicable state law, the following:
+4
+5 (A) Any payment instrument or stored value
+6 issued or sold by the licensee to a person located in the
+7 United States or reported as sold by an authorized delegate
+8 of the licensee to a person that is located in the United
+9 States that has not yet been paid or refunded by or for the
+10 licensee or escheated in accordance with applicable
+11 abandoned property laws; or
+12
+13 (B) Any money received for transmission by
+14 the licensee or an authorized delegate in the United States
+15 from a person located in the United States that has not
+16 been received by the payee or refunded to the sender or
+17 escheated in accordance with applicable abandoned property
+18 laws.
+19
+20 (xxiii) "Passive investor" means a person that
+21 meets all of the following:
+22
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (A) Does not have the power to elect a
+2 majority of key persons or executive officers, managers,
+3 directors, trustees or other persons exercising managerial
+4 authority of a licensee or a person in control of a
+5 licensee;
+6
+7 (B) Is not employed by and does not have any
+8 managerial duties of the licensee or person in control of a
+9 licensee;
+10
+11 (C) Does not have the power to exercise,
+12 directly or indirectly, a controlling influence over the
+13 management or policies of a licensee or person in control
+14 of a licensee;
+15
+16 (D) Either:
+17
+18 (I) Attests to subparagraphs (A)
+19 through (C) of this paragraph in a form and manner as
+20 prescribed by the commissioner; or
+21
+13 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (II) Commits to the passivity
+2 characteristics of subparagraphs (A) through (C) of this
+3 paragraph in a written document.
+4
+5 (xxiv) "Payment instrument" means any written or
+6 electronic check, draft, money order, traveler's check or
+7 other written or electronic instrument for the transmission
+8 or payment of money or monetary value, whether or not the
+9 instrument is negotiable. "Payment instrument" shall not
+10 include any instrument that:
+11
+12 (A) Is redeemable by the issuer only for
+13 goods or services provided by the issuer, an affiliate of
+14 the issuer, a franchisee of the issuer or an affiliate of a
+15 franchisee of the issuer, except to the extent required by
+16 applicable law to be redeemable in cash for its cash value;
+17 or
+18
+19 (B) Is not sold to the public but is issued
+20 and distributed as part of a loyalty, rewards or
+21 promotional program.
+22
+14 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (xxv) "Payroll processing services" means
+2 receiving money for transmission under a contract with a
+3 person to deliver wages or salaries, make payment of
+4 payroll taxes to state and federal agencies, make payments
+5 relating to employee benefit plans or make distributions of
+6 other authorized deductions from wages or salaries.
+7 "Payroll processing services" shall not include an employer
+8 performing payroll processing services on its own behalf or
+9 on behalf of the employer's affiliate or a professional
+10 employer organization subject to regulation under other
+11 applicable state law;
+12
+13 (xxvi) "Receiving money for transmission" or
+14 "money received for transmission" means receiving money or
+15 monetary value in the United States for transmission within
+16 or outside the United States by electronic or other means;
+17
+18 (xxvii) "Stored value" means monetary value that
+19 represents a claim against the issuer evidenced by an
+20 electronic or digital record and that is intended and
+21 accepted for use as a means of redemption for money or
+22 monetary value or payment for goods or services. "Stored
+23 value" shall include prepaid access as defined in 31 C.F.R.
+15 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 1010.100(ww). "Stored value" shall not include a payment
+2 instrument or closed loop stored value or stored value not
+3 sold to the public but issued and distributed as part of a
+4 loyalty, rewards or promotional program;
+5
+6 (xxviii) "Tangible net worth" means the aggregate
+7 assets of a licensee, excluding all intangible assets, less
+8 liability, as determined in accordance with United States
+9 generally accepted accounting principles;
+10
+11 (xxix) "Virtual currency" means any type of
+12 digital representation of value that:
+13
+14 (A) Is used as a medium of exchange, unit of
+15 account or store of value; and
+16
+17 (B) Is not recognized as legal tender by the
+18 United States government.
+19
+20 ARTICLE 3
+21 EXEMPTIONS
+22
+23 40-33-301. Exemptions.
+16 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (a) This chapter shall not apply to:
+3
+4 (i) An operator of a payment system to the extent
+5 the payment system provides processing, clearing or
+6 settlement services, between or among persons exempted by
+7 this section or a licensee, in connection with wire
+8 transfers, credit card transactions, debit card
+9 transactions, stored value transactions, automated clearing
+10 house transfers or similar money transfers;
+11
+12 (ii) A person appointed as an agent of a payee to
+13 collect and process a payment from a payor to a payee for
+14 goods or services, other than money transmission itself,
+15 provided to the payor, if:
+16
+17 (A) There exists a written agreement between
+18 the payee and the agent directing the agent to collect and
+19 process payments from payors on the payee's behalf;
+20
+21 (B) The payee holds the agent out to the
+22 public as accepting payments for goods or services on the
+23 payee's behalf; and
+17 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (C) Payment for the goods and services is
+3 treated as received by the payee upon receipt by the agent
+4 so that the payor's obligation is extinguished and the
+5 payor does not bear the risk that the agent will fail to
+6 remit the funds to the payee.
+7
+8 (iii) A person that acts as an intermediary by
+9 processing payments between an entity that has directly
+10 incurred an outstanding money transmission obligation to a
+11 sender and the recipient designated by that sender, if the
+12 entity:
+13
+14 (A) Is properly licensed or is exempt from
+15 licensing requirements under this chapter;
+16
+17 (B) Provides a receipt, electronic record or
+18 other written confirmation to the sender identifying the
+19 person as the provider of money transmission in the
+20 transaction; and
+21
+22 (C) Bears sole responsibility to satisfy the
+23 outstanding money transmission obligation to the sender,
+18 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 including the obligation to make the sender whole in
+2 connection with any failure to transmit the money to the
+3 sender's designated recipient.
+4
+5 (iv) The United States or a department, agency or
+6 instrumentality of the United States or its agent;
+7
+8 (v) Money transmission by the United States
+9 postal service or by an agent of the United States postal
+10 service;
+11
+12 (vi) A state or any political subdivision
+13 thereof;
+14
+15 (vii) Subject to subsection (d) of this section,
+16 a depository financial institution, bank holding company,
+17 office of an international banking corporation, foreign
+18 bank that establishes a federal branch pursuant to the
+19 federal International Bank Act, 12 U.S.C. § 3102, a
+20 corporation organized pursuant to the federal Bank Service
+21 Corporation Act, 12 U.S.C. §§ 1861 through 1867, as amended
+22 or any corporation organized under the Edge Act, 12 U.S.C.
+23 §§ 611 through 633, as amended;
+19 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (viii) An electronic funds transfer of
+3 governmental benefits for a federal, state, county or
+4 governmental agency by a contractor on behalf of the United
+5 States or a department, agency or instrumentality thereof
+6 or on behalf of a state or governmental subdivision, agency
+7 or instrumentality of a state;
+8
+9 (ix) A board of trade designated as a contract
+10 market under the federal Commodity Exchange Act, 7 U.S.C.
+11 §§ 1 through 25, as amended, or a person that, in the
+12 ordinary course of business provides clearance and
+13 settlement services for a board of trade to the extent of
+14 its operation as or for such a board;
+15
+16 (x) A person registered as a futures commission
+17 merchant under the federal commodities laws to the extent
+18 of the person's operation as a merchant;
+19
+20 (xi) A person registered as a securities broker-
+21 dealer under federal or state securities laws to the extent
+22 of the person's operation as a broker-dealer;
+23
+20 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (xii) A person employed by a licensee, an
+2 authorized delegate or a person exempt from the licensing
+3 requirements under this chapter, if the employee acts
+4 within the scope of employment, under the supervision of
+5 the licensee, authorized delegate or exempted person and
+6 not as an independent contractor;
+7
+8 (xiii) A person expressly appointed as a third-
+9 party service provider to or agent of an entity exempt
+10 under paragraph (vii) of this subsection, solely to the
+11 extent that:
+12
+13 (A) The service provider or agency is
+14 engaging in money transmission on behalf of and under a
+15 written agreement with the exempt entity that sets forth
+16 the specific functions that the service provider or agent
+17 is to perform; and
+18
+19 (B) The exempt entity assumes all risk of
+20 loss and all legal responsibility for satisfying the
+21 outstanding money transmission obligations owed to
+22 purchasers and holders of the outstanding money
+23 transmission obligations upon receipt of the purchaser's or
+21 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 holder's money or monetary value by the service provider or
+2 agent.
+3
+4 (xiv) A person exempted by rule or order of the
+5 commissioner if the commissioner finds an exemption to be
+6 in the public interest;
+7
+8 (xv) Buying, selling, issuing or taking custody
+9 of virtual currency or receiving virtual currency for
+10 transmission to a location within or outside the United
+11 States by any means.
+12
+13 ***********************************************************
+14 *******************
+15 STAFF COMMENT
+16 This paragraph exempts buying, selling, issuing or taking
+17 custody of virtual currency or receiving virtual currency
+18 for transmission to a location within or outside the United
+19 States by any means. This exemption is similar to the
+20 current exemption under the Wyoming Money Transmitters Act
+21 in W.S. 40-22-104(a)(vi).
+22
+23 The Model Act contains virtual currency provisions that
+24 classify virtual currency business activities as a form of
+25 money transmission and require a money transmission
+26 license. The Select Committee may wish to consider whether
+27 to include the virtual currency provisions as provided in
+28 the Model Act or retain the virtual currency exemption as
+29 currently drafted in this bill draft.
+30 ***********************************************************
+31 *******************
+32
+22 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (b) The commissioner may require a person claiming to
+2 be exempt under subsection (a) of this section to provide
+3 information and documentation to the commissioner
+4 demonstrating that the person qualifies for the claimed
+5 exemption.
+6
+7 (c) The Financial Technology Sandbox Act shall apply
+8 to this chapter.
+9
+10 ***********************************************************
+11 *******************
+12 STAFF COMMENT
+13 The Wyoming Money Transmitters Act currently provides that
+14 the Financial Technology Sandbox Act applies to that act.
+15 The Select Committee may wish to consider whether to retain
+16 this application in this bill draft or remove it.
+17 ***********************************************************
+18 *******************
+19
+20
+21 (d) Notwithstanding paragraph (a)(vii) of this
+22 section, if the commissioner determines that another state
+23 requires a special purpose depository institution chartered
+24 under title 13 of the Wyoming statutes to obtain a license
+25 to engage in money transmission in that state, an entity
+26 described in paragraph (a)(vii) of this section that is
+27 chartered or organized under the laws of that state shall
+28 not be exempt under paragraph (a)(vii) of this section and
+23 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 shall obtain a license under this chapter before engaging
+2 in money transmission in this state if the commissioner
+3 determines that withdrawing the exemption and requiring the
+4 entity to obtain a license does not conflict with federal
+5 or Wyoming law. An entity required to obtain a license
+6 under this subsection shall be subject to supervision,
+7 examination, enforcement, reporting and compliance
+8 requirements under this chapter to the extent that those
+9 requirements do not conflict with federal or Wyoming law.
+10 The commissioner may waive or modify any application
+11 requirement under W.S. 40-33-503 or 40-33-504 for an entity
+12 required to obtain a license under this subsection if the
+13 commissioner determines that the requirement is unnecessary
+14 to protect the public interest.
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19 Subsection (d) of this section is not included in the Model
+20 Act. This subsection was added at the request of the Select
+21 Committee at its July meeting.
+22 ***********************************************************
+23 *******************
+24
+25 ARTICLE 4
+26 IMPLEMENTATION, CONFIDENTIALITY, SUPERVISION AND
+27 RELATIONSHIP TO FEDERAL LAW
+24 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 40-33-401. Powers and duties of the commissioner.
+3
+4 (a) To carry out the purposes of this chapter, the
+5 commissioner may, subject to the provisions of W.S. 40-33-
+6 402 and 40-33-403:
+7
+8 (i) Enter into agreements or relationships with
+9 other government officials or federal and state regulatory
+10 agencies and regulatory associations to improve
+11 efficiencies and reduce regulatory burden by standardizing
+12 methods or procedures and sharing resources, records or
+13 related information obtained under this chapter;
+14
+15 (ii) Use, hire, contract or employ analytical
+16 systems, methods or software to examine or investigate any
+17 person subject to this chapter;
+18
+19 (iii) Accept from other state or federal
+20 governmental agencies or officials, any licensing,
+21 examination or investigation reports made by those state or
+22 federal government agencies or officials;
+23
+25 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (iv) Accept audit reports prepared by an
+2 independent certified public accountant or other qualified
+3 third-party auditor for an applicant or licensee and
+4 incorporate those audit reports into any report of
+5 examination or investigation.
+6
+7 (b) The commissioner shall have the authority to:
+8
+9 (i) Administer, interpret and enforce this
+10 chapter;
+11
+12 (ii) Adopt rules implementing this chapter,
+13 including rules to conform to applicable federal
+14 regulations;
+15
+16 (iii) Recover the cost of administering and
+17 enforcing this chapter by imposing and collecting
+18 proportionate and equitable fees and costs associated with
+19 applications, examinations and investigations;
+20
+21 (iv) Take other reasonable actions required to
+22 achieve the purposes of this chapter.
+23
+26 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 40-33-402. Confidentiality.
+2
+3 (a) Except as otherwise provided in subsections (b)
+4 and (d) of this section, all information or reports
+5 obtained by the commissioner from an applicant, licensee or
+6 authorized delegate and all information contained in or
+7 related to an examination, investigation, operating report
+8 or condition report prepared by, on behalf of or for the
+9 use of the commissioner or financial statements, balance
+10 sheets or authorized delegate information shall be
+11 confidential and shall not be subject to disclosure under
+12 the Public Records Act.
+13
+14 (b) The commissioner may disclose information
+15 described in subsection (a) of this section to
+16 representatives of state or federal agencies who agree to
+17 maintain the confidentiality of the information or if the
+18 commissioner finds that disclosure is reasonably necessary
+19 to protect the public interest.
+20
+21 (c) Nothing in this section shall be construed to
+22 prohibit the commissioner from disclosing to the public a
+27 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 list of all licensees or the aggregated financial or
+2 transactional data concerning those licenses.
+3
+4 (d) The following information contained in the records
+5 of the division shall not be confidential under subsection
+6 (a) of this section and may be made available to the public
+7 either on the division's website, in NMLS or upon receipt
+8 by the division of a written request:
+9
+10 (i) The name, business address, telephone number
+11 and unique identifier of a licensee;
+12
+13 (ii) The business address of a licensee's
+14 registered agent for service;
+15
+16 (iii) The name, business address and telephone
+17 number of each authorized delegate;
+18
+19 (iv) The terms of or copy of any bond filed by a
+20 licensee as long as confidential information, including the
+21 prices and fees of the bond is redacted;
+22
+28 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (v) Copies of any nonconfidential final orders of
+2 the division relating to any violation of this chapter or
+3 rules implementing this chapter;
+4
+5 (vi) The imposition of an administrative fine or
+6 civil penalty under this chapter.
+7
+8 40-33-403. Supervision.
+9
+10 (a) The commissioner may conduct an examination or
+11 investigation of a licensee or authorized delegate and may
+12 take any other independent action authorized by this
+13 chapter or by a rule adopted or order issued under this
+14 chapter as reasonably necessary or appropriate to
+15 administer and enforce this chapter, rules adopted under
+16 this chapter and other applicable law.
+17
+18 (b) The commissioner may:
+19
+20 (i) Conduct an examination either on site or off
+21 site as the commissioner may reasonably require;
+22
+29 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (ii) Conduct an examination in conjunction with
+2 an examination conducted by representatives of another
+3 agency of this state, an agency of another state or an
+4 agency of the federal government;
+5
+6 (iii) Accept the examination report of another
+7 agency of this state, an agency of another state or an
+8 agency of the federal government or a report prepared by an
+9 independent accounting firm. A report accepted under this
+10 paragraph shall be considered for all purposes as an
+11 official report of the commissioner;
+12
+13 (iv) Summon and examine under oath a key person
+14 or employee of a licensee or authorized delegate and
+15 require the person to produce records regarding any matter
+16 relating to the condition and business of the licensee or
+17 authorized delegate.
+18
+19 (c) Each licensee or authorized delegate shall
+20 provide, and the commissioner shall have full and complete
+21 access to, all records the commissioner may reasonably
+22 require to conduct a complete examination. The records
+23 shall be provided at the location and in the format
+30 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 specified by the commissioner, provided that the
+2 commissioner may utilize multistate record production
+3 standards and examination procedures when those standards
+4 will reasonably achieve the requirements of this
+5 subsection.
+6
+7 (d) Unless otherwise directed by the commissioner, a
+8 licensee shall pay all costs reasonably incurred by the
+9 commissioner in connection with an examination of the
+10 licensee or any authorized delegate of the licensee under
+11 this section.
+12
+13 40-33-404. Networked supervision.
+14
+15 (a) To efficiently and effectively administer and
+16 enforce this chapter and to minimize regulatory burden, the
+17 commissioner may participate in multistate supervisory
+18 processes that are established between states for all
+19 licensees that hold licenses in this state and other
+20 states.
+21
+22 (b) If the commissioner participates in multistate
+23 supervisory processes, the commissioner shall:
+31 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (i) Cooperate, coordinate and share information
+3 with other state and federal regulators in accordance with
+4 W.S. 40-33-402;
+5
+6 (ii) Enter into written cooperation, coordination
+7 or information-sharing contracts or agreements with
+8 organizations the membership of which consists of state or
+9 federal government agencies;
+10
+11 (iii) Cooperate, coordinate and share information
+12 with organizations whose members are state or federal
+13 governmental agencies, provided that the organizations
+14 agree, in writing, to maintain the confidentiality and
+15 security of the shared information in accordance with W.S.
+16 40-33-402.
+17
+18 (c) The commissioner shall not waive and nothing in
+19 this section constitutes a waiver of the commissioner's
+20 authority to conduct an examination or investigation or
+21 otherwise take independent action authorized by W.S. 40-33-
+22 403 or a rule adopted or order issued under this chapter to
+23 enforce compliance with applicable state or federal law.
+32 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (d) The commissioner's participation in a joint
+3 examination or investigation or acceptance of an
+4 examination or investigation report shall not waive an
+5 examination assessment provided for in this chapter.
+6
+7 40-33-405. Relationship with federal law.
+8
+9 (a) In the event state money transmission jurisdiction
+10 is conditioned on a federal law, any inconsistency between
+11 a provision of this chapter and federal law governing money
+12 transmission shall be governed by the applicable federal
+13 law to the extent of the inconsistency.
+14
+15 (b) In the event of any inconsistency between this
+16 chapter and applicable federal law governing money
+17 transmission under subsection (a) of this section, the
+18 commissioner may provide guidance that identifies the
+19 inconsistency and the appropriate means of compliance with
+20 federal law.
+21
+22 ARTICLE 5
+23 MONEY TRANSMISSION LICENSES
+33 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 40-33-501. License required.
+3
+4 (a) Except as provided by subsection (b) of this
+5 section, no person shall engage in the business of money
+6 transmission or advertise, solicit or make representations
+7 that the person may provide money transmission unless the
+8 person is licensed under this chapter.
+9
+10 (b) Subsection (a) of this section shall not apply to:
+11
+12 (i) A person that is an authorized delegate of a
+13 person licensed under this chapter who is acting within the
+14 scope of authority conferred by a written contract with the
+15 licensee;
+16
+17 (ii) A person that is exempt pursuant to W.S. 40-
+18 33-301 and does not engage in money transmission outside
+19 the scope of the exemption.
+20
+21 (c) The commissioner may recognize an active license
+22 to engage in money transmission issued by another state as
+23 satisfying all or part of the requirements for licensure
+34 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 under this chapter if the commissioner determines that the
+2 other state's licensing requirements are substantially
+3 equivalent to or more stringent than the requirements of
+4 this chapter. A person seeking recognition under this
+5 subsection shall, before engaging in money transmission in
+6 this state, submit a request for recognition in the manner
+7 and form prescribed by the commissioner and shall submit
+8 any information required by the commissioner by rule or
+9 order. The commissioner may condition recognition under
+10 this subsection on the person's satisfaction of any
+11 specific requirement under this chapter. A person whose
+12 out-of-state license is recognized under this subsection
+13 shall be deemed licensed under this chapter to the extent
+14 recognized by the commissioner and shall be subject to
+15 supervision, examination, enforcement, reporting and
+16 compliance requirements under this chapter. Nothing in this
+17 subsection shall be construed to limit the commissioner's
+18 authority to deny, suspend, revoke, condition or terminate
+19 recognition of an out-of-state license if the person fails
+20 to comply with this chapter or if the recognition would not
+21 be in the public interest.
+22
+35 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 Subsection (c) of this section is not included in the Model
+5 Act. This subsection was added at the request of the Select
+6 Committee at its July meeting.
+7 ***********************************************************
+8 *******************
+9
+10 40-33-502. Consistent state licensing.
+11
+12 (a) To establish consistent licensing between Wyoming
+13 and other states, the commissioner may:
+14
+15 (i) Implement all licensing provisions of this
+16 chapter in a manner that is consistent with other states
+17 that have adopted laws regulating money transmission that
+18 are similar to the provisions of this chapter or multistate
+19 licensing processes;
+20
+21 (ii) Participate in nationwide protocols for
+22 licensing cooperation and coordination among state
+23 regulators if those protocols are consistent with this
+24 chapter.
+25
+36 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (b) The commissioner may establish relationships or
+2 contracts with NMLS or any other entity designated by NMLS
+3 to enable the commissioner to:
+4
+5 (i) Collect and maintain records;
+6
+7 (ii) Coordinate multistate licensing processes
+8 and supervision processes;
+9
+10 (iii) Process fees;
+11
+12 (iv) Facilitate communication between Wyoming and
+13 licensees or other persons subject to this chapter.
+14
+15 (c) The commissioner may utilize NMLS for all aspects
+16 of licensing in accordance with this chapter, including
+17 license applications, applications for acquisitions of
+18 control, surety bonds, reporting criminal history
+19 background checks, credit checks, fee processing and
+20 examinations.
+21
+22 (d) The commissioner may utilize NMLS forms, processes
+23 and functions in accordance with this chapter. If NMLS does
+37 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 not provide a form, process or function for a provision of
+2 this chapter, the commissioner may implement that provision
+3 in a manner that facilitates uniformity in the licensing,
+4 supervision, reporting and regulation of licensee that are
+5 licensed in multiple jurisdictions.
+6
+7 (e) The commissioner, shall establish and adopt
+8 requirements for participation in NMLS by applicants and
+9 licensees.
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14 Subsection (e) uses the Model Act alternative language
+15 requiring the Commissioner to establish and adopt by rule
+16 requirements for participation in NMLS by applicants and
+17 licensees. The Model Act also contains broader alternative
+18 language that authorizes the Commissioner, for purposes of
+19 participating in NMLS, to waive or modify by rule or order
+20 any or all requirements of the chapter and to establish new
+21 requirements as reasonably necessary to participate in
+22 NMLS. The broader alternative language is provided below
+23 for the Committee's reference.
+24
+25 (e) For the purposes of participating in NMLS, the
+26 commissioner may waive or modify, in whole or in part, by
+27 rule or order any or all of the requirements of this
+28 chapter and establish new requirements as reasonably
+29 necessary to participate in the NMLS.
+30
+31 The broader language may raise concerns regarding an
+32 unlawful delegation of legislative authority by authorizing
+33 the Commissioner to waive or modify statutory requirements
+34 and establish new requirements. The Select Committee may
+35 wish to consider whether to retain subsection (e) as
+38 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 currently drafted or incorporate some or all of the broader
+2 Model Act alternative language provided above.
+3 ***********************************************************
+4 *******************
+5
+6 40-33-503. Application for license.
+7
+8 (a) Each applicant for a license under this chapter
+9 shall apply with the commissioner in a manner and form as
+10 prescribed by the commissioner. Each application shall, at
+11 a minimum, include the following:
+12
+13 (i) The legal name and residential and business
+14 addresses of the applicant and any fictitious or trade name
+15 used by the applicant in conducting the applicant's
+16 business;
+17
+18 (ii) A list of any criminal convictions of the
+19 applicant and any material litigation in which the
+20 applicant has been involved in the ten (10) year period
+21 immediately preceding the submission of this application;
+22
+23 (iii) A description of any money transmission
+24 previously provided by the applicant and the money
+39 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 transmission that the applicant seeks to provide in this
+2 state;
+3
+4 (iv) A list of the applicant's proposed
+5 authorized delegates and the locations in this state where
+6 the applicant and the applicant's authorized delegates
+7 propose to engage in money transmission;
+8
+9 (v) A list of other states where the applicant is
+10 licensed to engage in money transmission and any license
+11 revocations, suspensions or other disciplinary action taken
+12 against the applicant in another state;
+13
+14 (vi) Information concerning any bankruptcy or
+15 receivership proceedings affecting the applicant or a
+16 person in control of an applicant;
+17
+18 (vii) A sample form of contract for authorized
+19 delegates, if applicable;
+20
+21 (viii) A sample form of payment instrument or
+22 stored value, if applicable;
+23
+40 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (ix) The name and address of any federally
+2 insured depository financial institution through which the
+3 applicant plans to conduct money transmission;
+4
+5 (x) Any other information the commissioner or
+6 NMLS reasonably requires with respect to the applicant.
+7
+8 (b) If an applicant is a corporation, limited
+9 liability company, partnership or other legal entity, the
+10 applicant shall provide, in addition to the application
+11 requirements under subsection (a) of this section, the
+12 following:
+13
+14 (i) The date of the applicant's incorporation or
+15 formation and state or country of incorporation or
+16 formation;
+17
+18 (ii) If applicable, a certificate of good
+19 standing from the state or country where the applicant is
+20 incorporated or formed;
+21
+22 (iii) A brief description of the structure or
+23 organization of the applicant, including any parents or
+41 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 subsidiaries of the applicant and whether the applicant or
+2 any parents or subsidiaries are publicly traded;
+3
+4 (iv) The legal name, any fictitious or trade name
+5 and all business and residential addresses and, as
+6 applicable, the employment history for the ten (10) year
+7 period immediately preceding the submission of the
+8 application for each key person and person in control of
+9 the applicant;
+10
+11 (v) A list of any criminal convictions and any
+12 material litigation involving each person in control of the
+13 applicant that is not a natural person during then ten (10)
+14 year period immediately preceding the submission of the
+15 application;
+16
+17 (vi) A copy of audited financial statements of
+18 the applicant for the most recent fiscal year and for the
+19 two (2) year period immediately preceding the submission of
+20 the application or if determined to be acceptable to the
+21 commissioner, certified unaudited financial statements for
+22 the most recent fiscal year or other period acceptable to
+23 the commissioner;
+42 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (vii) A certified copy of unaudited financial
+3 statements of the applicant for the most recent fiscal
+4 quarter;
+5
+6 (viii) If the applicant is a publicly traded
+7 corporation or a wholly owned subsidiary of a publicly
+8 traded corporation, the following information, if
+9 applicable:
+10
+11 (A) If the applicant is a publicly traded
+12 corporation, a copy of the most recent report filed with
+13 the United States securities and exchange commission under
+14 section 13 of the federal Securities Exchange Act of 1934,
+15 15 U.S.C. § 78m, as amended.
+16
+17 (B) If the applicant is a wholly owned
+18 subsidiary of:
+19
+20 (I) A corporation publicly traded in
+21 the United States, a copy of audited financial statements
+22 for the parent corporation for the most recent fiscal year
+23 or a copy of the parent corporation's most recent report
+43 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 filed under section 13 of the federal Securities Exchange
+2 Act of 1934, 15 U.S.C. § 78m, as amended; or
+3
+4 (II) A corporation publicly traded
+5 outside the United States, a copy of documentation similar
+6 to the documentation required in subdivision (I) of this
+7 subparagraph filed with the regulator of the parent
+8 corporation's domicile outside the United States.
+9
+10 (ix) The name and address of the applicant's
+11 registered agent in this state;
+12
+13 (x) Any other information the commissioner
+14 reasonably requires with respect to the applicant.
+15
+16 (c) For good cause, the commissioner may waive one (1)
+17 or more requirements under subsections (a) and (b) of this
+18 section or may permit an applicant to submit any other
+19 information in lieu of the required information.
+20
+21 (d) Each application shall be accompanied by a
+22 nonrefundable application fee of not more than three
+44 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 thousand dollars ($3,000.00) for each license applied for,
+2 as set by rule of the commissioner.
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 The Model Act establishes a fixed application fee amount.
+8 This subsection, similar to the Wyoming Money Transmitters
+9 Act W.S. 40-22-109 allows the Commissioner to set the
+10 application fee in an amount not to exceed three thousand
+11 dollars ($3,000.00). The Select Committee may wish to
+12 consider whether to impose a different maximum application
+13 fee amount.
+14 ***********************************************************
+15 *******************
+16
+17 40-33-504. Information requirements for certain
+18 persons.
+19
+20 (a) Any person in control of a licensee or applicant,
+21 any person that seeks to acquire control of a licensee and
+22 each key person shall furnish to the commissioner, through
+23 NMLS, the following:
+24
+25 (i) Fingerprints for submission to the federal
+26 bureau of investigation and any governmental agency or
+27 entity authorized to receive that information for a state,
+28 national and international criminal history background
+29 check, unless the person currently resides outside of the
+45 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 United States and has resided outside of the United States
+2 for the last ten (10) years;
+3
+4 (ii) Personal history and experience in a manner
+5 and form as prescribed by the commissioner to obtain the
+6 following:
+7
+8 (A) An independent credit report from a
+9 consumer reporting agency, unless the person does not have
+10 a social security number;
+11
+12 (B) Information related to any criminal
+13 convictions or pending charges;
+14
+15 (C) Information related to any regulatory or
+16 administrative action and any civil litigation involving
+17 claims of fraud, misrepresentation, conversion,
+18 mismanagement of funds, breach of fiduciary duty or breach
+19 of contract.
+20
+21 (iii) If the person has resided outside of the
+22 United States at any time in the last ten (10) years, the
+23 person shall also provide to the commissioner an
+46 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 investigative background report prepared by an independent
+2 search firm that meets the following requirements:
+3
+4 (A) The search firm shall, at a minimum:
+5
+6 (I) Demonstrate that it has sufficient
+7 knowledge, resources and employs accepted and reasonable
+8 methodologies to conduct the research of the background
+9 report;
+10
+11 (II) Not be affiliated with or have an
+12 interest with the person the firm is researching.
+13
+14 (B) The investigative background report
+15 shall be in writing in the English language and shall, at a
+16 minimum, include:
+17
+18 (I) If available, a comprehensive court
+19 records report or any equivalent information obtained or
+20 generated by the independent search firm, including a
+21 search of court records in each country, province, state,
+22 city, town or other jurisdiction where the person resided
+23 or worked;
+47 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (II) Criminal records information for
+3 the past ten (10) years, including felonies, misdemeanors
+4 or similar convictions for violations of law in the
+5 countries, provinces, states, cities, towns and areas where
+6 the person resided and worked;
+7
+8 (III) Employment history;
+9
+10 (IV) Media history, including an
+11 electronic search of national and local publications, wire
+12 services and business applications;
+13
+14 (V) Financial services-related
+15 regulatory history, including money transmission,
+16 securities, banking, insurance and mortgage-related
+17 industries.
+18
+19 40-33-505. Issuance of license.
+20
+21 (a) When an application for an original license
+22 includes all the requirements under W.S. 40-33-503 and, if
+23 applicable, W.S. 40-33-504, as determined by the
+48 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 commissioner, the commissioner shall deem the application
+2 complete and notify the applicant, in writing, of the date
+3 that the application was deemed complete.
+4
+5 (b) After an application is deemed complete, the
+6 commissioner shall investigate the financial condition and
+7 responsibility, financial and business experience,
+8 competence, character and general fitness of the applicant.
+9 The commissioner may conduct an onsite investigation of the
+10 applicant and the applicant shall pay all costs reasonably
+11 incurred by the commissioner in connection with the
+12 investigation.
+13
+14 (c) The commissioner shall approve or deny every
+15 application for an original license not later than one
+16 hundred twenty (120) days after the date the application is
+17 deemed complete, unless the commissioner for good cause and
+18 upon written notice to the applicant, extends the deadline
+19 for approving or denying the application. If the
+20 commissioner does not approve or deny the application
+21 within the deadline specified in this subsection, including
+22 any extension, the application shall be deemed approved and
+49 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 the commissioner shall issue the license effective on the
+2 first business day after the deadline has expired.
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 Several provisions in this bill draft authorize the
+8 Commissioner, for good cause and upon notice when
+9 specified, to extend statutory deadlines for approving,
+10 denying or renewing applications or approvals. See W.S. 40-
+11 33-505(c), 40-33-506(e), and 40-33-601(g). The Model Act
+12 does not appear to limit the length or number of
+13 extensions.
+14
+15 The Select Committee may wish to consider whether to
+16 specify a maximum extension period or otherwise limit the
+17 Commissioner's extension authority to avoid the possibility
+18 of an indefinite extension of a statutory deadline,
+19 particularly where the deadline is tied to deemed approval.
+20 ***********************************************************
+21 *******************
+22
+23 (d) The commissioner shall approve an application and
+24 issue an original license if:
+25
+26 (i) The applicant has met all the requirements
+27 under W.S. 40-33-503 and, if applicable, W.S. 40-33-504;
+28 and
+29
+30 (ii) The financial condition and responsibility,
+31 financial and business experience, competence, character
+32 and general fitness of the applicant and the competence
+50 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 experience, character and general fitness of the key
+2 persons in control of the applicant indicate that it is in
+3 the interest of the public to permit the applicant to
+4 engage in money transmission.
+5
+6 (e) If an applicant uses or is otherwise subject to a
+7 multistate licensing process, the commissioner:
+8
+9 (i) May accept the investigation results of a
+10 lead investigative state for the purpose of subsection (b)
+11 of this section if the lead investigative state has
+12 sufficient staffing and expertise and applies minimum
+13 standards established through the multistate licensing
+14 process; or
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19 The multistate licensing process provisions are based on
+20 language from the Model Act. The Model Act allows the
+21 Commissioner to accept the determination or investigation
+22 results of a lead investigative state if the lead
+23 investigative state has sufficient staffing, expertise and
+24 minimum standards. However, the Model Act does not specify
+25 what those minimum standards apply to or how they are
+26 established.
+27
+28 For clarity, this bill draft has required that the minimum
+29 standards be established through the multistate licensing
+51 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 process. Similar language appears in W.S. 40-33-601(j)(i),
+2 40-33-601(p)(i) and 40-33-602(d)(i).
+3
+4 The Select Committee may wish to consider whether this
+5 approach reflects the Select Committee's intent. As an
+6 alternative, the Select Committee may wish to consider
+7 authorizing the Commissioner to determine whether the lead
+8 investigative state applies minimum standards acceptable to
+9 the Commissioner.
+10 ***********************************************************
+11 *******************
+12
+13 (ii) May investigate the applicant under
+14 subsection (b) of this section in accordance with the
+15 timeframes established by agreement through the multistate
+16 licensing process, if Wyoming is the lead investigative
+17 state.
+18
+19 (f) The commissioner shall issue a formal written
+20 notice of the denial of a license application not later
+21 than thirty (30) days after the decision to deny the
+22 application. The commissioner shall set forth in the notice
+23 of the denial the specific reasons for the denial of the
+24 application. An applicant aggrieved by a denial issued by
+25 the commissioner under this section may, not later than
+26 thirty (30) days after receipt of the written notice of the
+27 denial, request a hearing before the commissioner.
+28
+52 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (g) The term of an original license shall begin on the
+2 date the application is approved by the commissioner. The
+3 original license shall expire on December 31 of the year in
+4 which the license term began, unless the original license
+5 was issued between November 1 and December 31, in which
+6 case the original license term shall expire on December 31
+7 of the immediately succeeding year.
+8
+9 (h) No license issued under this section shall be
+10 transferable or assignable.
+11
+12 40-33-506. Renewal of license.
+13
+14 (a) Each license issued under this chapter shall be
+15 renewed annually.
+16
+17 (b) A licensee shall pay an annual license renewal fee
+18 not later than sixty (60) days before the expiration of the
+19 license. The annual license renewal fee shall be in an
+20 amount set by rule of the commissioner.
+21
+22 ***********************************************************
+23 *******************
+24 STAFF COMMENT
+53 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 The Model Act establishes a fixed annual renewal fee
+3 amount. This subsection, similar to the Wyoming Money
+4 Transmitters Act W.S. 40-22-111(a), authorizes the
+5 Commissioner to set the annual license renewal fee amount
+6 by rule.
+7 ***********************************************************
+8 *******************
+9
+10 (c) The renewal term shall be for a period of one (1)
+11 year and shall begin on January 1 of each year after the
+12 original license term and shall expire on December 31 of
+13 the year the renewal term begins.
+14
+15 (d) A licensee shall submit a renewal report with the
+16 annual renewal fee in a manner and form as prescribed by
+17 the commissioner. The renewal report shall state or contain
+18 a description of each material change in information
+19 submitted by the licensee in its original license
+20 application that has not been reported to the commissioner.
+21
+22 (e) The commissioner may, for good cause, extend the
+23 deadline for renewal.
+24
+25 (f) The commissioner may utilize NMLS for the
+26 processing of license renewals if the NMLS process is
+27 consistent with the requirements of this section.
+54 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 40-33-507. Maintenance of license.
+3
+4 (a) If a licensee fails to continue to meet the
+5 qualifications or satisfy the requirements for an applicant
+6 for a new money transmission license, the commissioner may
+7 suspend or revoke the licensee's license in accordance with
+8 the procedures established by this chapter or any other
+9 applicable state law for such suspension or revocation.
+10
+11 (b) Each applicant for a money transmission license
+12 shall demonstrate that the applicant meets, or upon
+13 licensure will meet, the applicable requirements of W.S.
+14 40-33-1001 through 40-33-1003. Each licensee shall at all
+15 times maintain compliance with W.S. 40-33-1001 through 40-
+16 33-1003.
+17
+18 ARTICLE 6
+19 ACQUISITION OF CONTROL AND CHANGE OF KEY PERSON
+20
+21 40-33-601. Acquisition of control.
+22
+55 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (a) Any person or group of persons acting in concert
+2 that seeks to acquire control of a licensee shall obtain
+3 the written approval of the commissioner before acquiring
+4 control. A person shall not be deemed to acquire control of
+5 a licensee and shall not be subject to this section if the
+6 person becomes a key person in the ordinary course of
+7 business.
+8
+9 (b) Any person or group of persons acting in concert
+10 that seeks to acquire control of a licensee shall:
+11
+12 (i) Submit an application in a manner and form as
+13 prescribed by the commissioner; and
+14
+15 (ii) Submit with the application a nonrefundable
+16 application fee in an amount set by rule of the
+17 commissioner.
+18
+19 ***********************************************************
+20 *******************
+21 STAFF COMMENT
+22 The Model Act establishes a fixed approval fee amount. As
+23 currently drafted, the bill draft authorizes the
+24 Commissioner to set the fee amount.
+25
+26 In addition, the Model Act also requires the application to
+27 be submitted "in cooperation with the licensee." This bill
+56 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 draft deletes that phrase for clarity because it is unclear
+2 what cooperation with the licensee requires and subsection
+3 (b) of this section places the application obligation on
+4 the person or group of persons seeking to acquire control.
+5 ***********************************************************
+6 *******************
+7
+8 (c) Upon request, the commissioner may authorize the
+9 person or group of persons to submit the application
+10 required by the commissioner under paragraph (b)(i) of this
+11 section or any information required to be included with the
+12 application, without using NMLS.
+13
+14 (d) The application required under paragraph (b)(i) of
+15 this section shall include information required by W.S. 40-
+16 33-504 for any new key persons who have not previously
+17 completed the requirements of W.S. 40-33-504 for a
+18 licensee.
+19
+20 (e) When an application for acquisition of control
+21 submitted under paragraph (b)(i) of this section includes
+22 all the requirements under this section, as determined by
+23 the commissioner, the commissioner shall deem the
+24 application complete and shall notify the applicant, in
+25 writing, of the date that the application was deemed
+26 complete.
+57 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (f) After an application is deemed complete, the
+3 commissioner shall investigate the financial condition and
+4 responsibility, financial and business experience,
+5 competence, character and general fitness of the applicant.
+6
+7 (g) The commissioner shall approve or deny every
+8 application seeking to acquire control of a licensee not
+9 later than sixty (60) days from the date the application is
+10 deemed complete, unless the commissioner for good cause and
+11 upon notice to the applicant, extends the deadline for
+12 approving or denying the application. If the commissioner
+13 does not approve or deny the application within the
+14 deadline specified in this subsection, including any
+15 extension, the application shall be deemed approved and the
+16 applicant may acquire control.
+17
+18 (h) The commissioner shall approve an application
+19 seeking to acquire control of a licensee if:
+20
+21 (i) The applicant has met all the requirements
+22 under subsections (b) and (d) of this section;
+23
+58 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (ii) The financial condition and responsibility,
+2 financial and business experience, competence, character
+3 and general fitness of the person or groups of persons
+4 acting in concert, seeking to acquire control and the
+5 competence experience, character and general fitness of the
+6 key persons and persons that would be in control of the
+7 licensee after the acquisition of control indicate that it
+8 is in the interest of the public to permit the person or
+9 group of persons acting in concert to control the licensee.
+10
+11 (j) If an applicant uses or is otherwise subject to a
+12 multistate licensing process, the commissioner:
+13
+14 (i) May accept the investigation results of a
+15 lead investigative state for the purpose of subsection (f)
+16 of this section if the lead investigative state has
+17 sufficient staffing and expertise and applies minimum
+18 standards established through the multistate licensing
+19 process; or
+20
+21 (ii) May investigate the applicant under
+22 subsection (f) of this section in accordance with the
+23 timeframes established by agreement through the multistate
+59 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 licensing process, if Wyoming is the lead investigative
+2 state.
+3
+4 (k) The commissioner shall issue a formal written
+5 notice of the denial of an application to acquire control
+6 not later than thirty (30) days after the decision to deny
+7 the application. The commissioner shall set forth in the
+8 notice of the denial the specific reasons for the denial of
+9 the application. An applicant aggrieved by a denial issued
+10 by the commissioner under this section may not later than
+11 thirty (30) days after receipt of the written notice of the
+12 denial request a hearing before the commissioner.
+13
+14 (m) This section shall not apply to:
+15
+16 (i) A person that acts as a proxy for a
+17 shareholder or holder of voting shares or voting interests,
+18 solely for the purpose of voting at a designated meeting of
+19 the shareholders or holders of voting shares or voting
+20 interests of a licensee or a person in control of a
+21 licensee;
+22
+60 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (ii) A person that the commissioner determines is
+2 not subject to subsection (a) of this section based on the
+3 public interest;
+4
+5 (iii) A person that acquires control of a
+6 licensee by devise or descent;
+7
+8 (iv) A person that acquires control of a licensee
+9 as a personal representative, custodian, guardian,
+10 conservator or trustee or as an officer appointed by a
+11 court of competent jurisdiction or by operation of law;
+12
+13 (v) A person that is exempt under W.S. 40-33-
+14 301(a)(vii);
+15
+16 (vi) A public offering of securities of a
+17 licensee or a person in control of a licensee;
+18
+19 (vii) An internal reorganization of a person in
+20 control of a licensee where the ultimate person in control
+21 of the licensee remains the same;
+22
+61 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (viii) A person that has complied with and
+2 received approval to engage in money transmission under
+3 this chapter or was identified as a person in control in a
+4 prior application filed with and approved by the
+5 commissioner or by another accredited state pursuant to a
+6 multistate licensing process, if all of the following
+7 apply:
+8
+9 (A) The person has not had a license revoked
+10 or suspended or has not controlled a licensee that has had
+11 a license revoked or suspended while the person was in
+12 control of the licensee in the past five (5) years;
+13
+14 (B) The person is a licensee, the person is
+15 well managed and has received not less than a satisfactory
+16 rating for compliance at its most recent examination by an
+17 accredited state if a rating was given;
+18
+19 (C) The licensee to be acquired is projected
+20 to meet the requirements of W.S. 40-33-1001 through 40-33-
+21 1003 after the acquisition of control is completed and if
+22 the person acquiring control is a licensee that licensee is
+62 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 also projected to meet the requirements of W.S. 40-33-1001
+2 through 40-33-1003 after the acquisition is completed;
+3
+4 (D) The licensee to be acquired will not
+5 implement any material changes to its business plan as a
+6 result of the acquisition of control and if the person
+7 acquiring control is a licensee, that licensee also will
+8 not implement any material changes to its business plan as
+9 a result of the acquisition of control;
+10
+11 (E) The person provides notice of the
+12 acquisition in cooperation with the licensee and attests to
+13 the conditions specified in subparagraphs (A) through (D)
+14 of this paragraph in a manner and form as prescribed by the
+15 commissioner. The notice shall be deemed approved if the
+16 commissioner does not disapprove the notice within thirty
+17 (30) days after the date on which the commissioner deemed
+18 the notice complete.
+19
+20 ***********************************************************
+21 *******************
+22 STAFF COMMENT
+23 The language in subparagraph (E) is from the Model Act.
+24 However, the Model Act starts the thirty (30) day deemed-
+25 approval period on the date the Commissioner deems the
+26 notice complete, but does not require the Commissioner to
+63 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 determine whether the notice is complete within a specified
+2 timeframe or to notify the person of the completeness
+3 determination. Without a deadline for the completeness
+4 determination, the beginning of the deemed-approval period
+5 may be unclear.
+6
+7 The Select Committee may wish to consider requiring the
+8 Commissioner to determine whether the notice is complete
+9 and if the notice is incomplete to notify the person in
+10 writing of the information required to complete the notice.
+11 Proposed language is provided below for the Select
+12 Committee's reference:
+13
+14 The commissioner shall determine whether the notice under
+15 this subparagraph is complete not later than fifteen (15)
+16 days after receipt of the notice. If the commissioner
+17 determines that the notice is incomplete, the commissioner
+18 shall notify the person, in writing, of the information
+19 required to complete the notice. The notice shall be deemed
+20 approved if the commissioner does not disapprove the notice
+21 within thirty (30) days after the date on which the
+22 commissioner deemed the notice complete.
+23 ***********************************************************
+24 *******************
+25
+26 (n) Persons described in paragraphs (m)(iii) through
+27 (vii) shall, in cooperation with the licensee, notify the
+28 commissioner not later than fifteen (15) days after the
+29 acquisition of control of a licensee.
+30
+31 (o) Before filing an application for approval to
+32 acquire control of a licensee, a person may request, in
+33 writing, a determination from the commissioner as to
+34 whether the person would be considered a person in control
+35 of a licensee upon consummation of a proposed transaction.
+64 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 If the commissioner determines that the person would not be
+2 a person in control of a licensee, the proposed person and
+3 transaction shall not be subject to the requirements of
+4 subsections (a) and (b) of this section.
+5
+6 (p) If a multistate licensing process includes a
+7 determination under subsection (o) of this section and an
+8 applicant uses or is otherwise subject to the multistate
+9 licensing process, the commissioner:
+10
+11 (i) May accept the control determination of a
+12 lead investigative state for the purpose of subsection (o)
+13 of this section if the lead investigative state has
+14 sufficient staffing and expertise and applies minimum
+15 standards established through the multistate licensing
+16 process; or
+17
+18 (ii) May investigate the applicant under
+19 subsection (o) of this section with the timeframes
+20 established by agreement through the multistate licensing
+21 process, if Wyoming is the lead investigative state.
+22
+65 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 40-33-602. Notice and information requirements for a
+2 change of key persons.
+3
+4 (a) Each licensee adding or replacing any key person
+5 shall provide:
+6
+7 (i) Notice in a manner prescribed by the
+8 commissioner not later than fifteen (15) days after the
+9 effective date of the key person's appointment;
+10
+11 (ii) Information as required by W.S. 40-33-504
+12 not later than forty-five (45) days after the effective
+13 date of the key person's appointment.
+14
+15 (b) The commissioner may issue a notice of disapproval
+16 of a key person not later than ninety (90) days after the
+17 date on which the notice provided under subsection (a) of
+18 this section was determined to be complete if the
+19 commissioner determines that permitting the person to be a
+20 key person of the licensee would not be in the best
+21 interests of the public or the customers of the licensee
+22 based on the person's competence, experience, character or
+23 integrity. If the commissioner does not issue a notice of
+66 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 disapproval within the deadline specified in this
+2 subsection, the notice shall be deemed approved and the
+3 person may serve as a key person of the licensee.
+4
+5 ***********************************************************
+6 *******************
+7 STAFF COMMENT
+8 The language in subsection (b) is based on the Model Act.
+9 However, the Model Act starts the ninety (90) day
+10 disapproval period on the date the notice is determined to
+11 be complete, but does not require the Commissioner to
+12 determine whether the notice is complete within a specified
+13 timeframe or to notify the licensee of the completeness
+14 determination. Without a deadline for the completeness
+15 determination, the beginning of the ninety (90) day review
+16 period may be unclear.
+17
+18 The Select Committee may wish to consider requiring the
+19 Commissioner to determine whether the notice and required
+20 information are complete not later than fifteen (15) days
+21 after receipt of the information required under paragraph
+22 (a)(ii) of this section and, if incomplete, to notify the
+23 licensee in writing of the information required to complete
+24 the notice.
+25
+26 Proposed language is provided below for the Select
+27 Committee’s reference:
+28
+29 The commissioner shall determine whether the notice and
+30 information provided under subsection (a) of this section
+31 are complete not later than fifteen (15) days after receipt
+32 of the information required under paragraph (a)(ii) of this
+33 section. If the commissioner determines that the notice or
+34 information is incomplete, the commissioner shall notify
+35 the licensee, in writing, of the information required to
+36 complete the notice. The commissioner may issue a notice of
+37 disapproval of a key person not later than ninety (90) days
+38 after the date on which the commissioner deemed the notice
+39 and information complete if the commissioner determines
+40 that permitting the person to be a key person of the
+41 licensee would not be in the best interests of the public
+67 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 or the customers of the licensee based on the person’s
+2 competence, experience, character or integrity.
+3 ***********************************************************
+4 *******************
+5
+6 (c) A notice of disapproval issued under subsection
+7 (b) of this section shall be in writing, set forth the
+8 specific reasons for the disapproval and shall be provided
+9 to the licensee and the disapproved person. A licensee
+10 aggrieved by a notice of disapproval issued by the
+11 commissioner under this section may not later than thirty
+12 (30) days after receipt of the written notice of
+13 disapproval, request a hearing before the commissioner.
+14
+15 ***********************************************************
+16 *******************
+17 STAFF COMMENT
+18 The appeal language in subsection (c) of this section is
+19 based on the Model Act and currently allows only the
+20 licensee to appeal a notice of disapproval of a key person.
+21 The Select Committee may wish to consider whether the
+22 disapproved key person should also be authorized to request
+23 a hearing because the disapproval directly affects that
+24 person's ability to serve as a key person of the licensee.
+25
+26 Allowing only the licensee to appeal may be appropriate if
+27 the Committee intends for the licensee to control the
+28 regulatory relationship with the Commissioner and to decide
+29 whether to contest the disapproval. However, the Committee
+30 may wish to consider whether due process or practical
+31 fairness supports allowing either the licensee or the
+32 disapproved person to request a hearing.
+33 ***********************************************************
+34 *******************
+35
+68 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (d) If a multistate licensing process includes a key
+2 person notice review and disapproval process under this
+3 section and a licensee uses or is otherwise subject to the
+4 multistate licensing process, the commissioner:
+5
+6 (i) May accept the determination of a lead
+7 investigative state for the purpose of subsection (b) of
+8 this section if the lead investigative state has sufficient
+9 staffing and expertise and applies minimum standards
+10 established through the multistate licensing process; or
+11
+12 (ii) May investigate the key person under
+13 subsection (b) of this section in accordance with the
+14 timeframes established by agreement through the multistate
+15 licensing process, if Wyoming is the lead investigative
+16 state.
+17
+18 ARTICLE 7
+19 REPORTING AND RECORDS
+20
+21 40-33-701. Report of condition.
+22
+69 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (a) Each licensee shall submit a report of condition
+2 to the commissioner not later than forty-five (45) days
+3 after the end of each calendar quarter or within any
+4 extended time as the commissioner by rule may prescribe.
+5
+6 (b) The report of condition under subsection (a) of
+7 this section shall include, at a minimum:
+8
+9 (i) Financial information at the licensee level;
+10
+11 (ii) Nationwide and state-specific money
+12 transmission transaction information in every jurisdiction
+13 in the United States where the licensee is located to
+14 engage in money transmission;
+15
+16 (iii) A permissible investments report;
+17
+18 (iv) Transaction destination country reporting
+19 for money received for transmission, if applicable;
+20
+21 (v) Any other information the commissioner
+22 reasonably requires with respect to the licensee.
+23
+70 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (c) The information required by paragraph (b)(iv) of
+2 this section shall be included only in a report of
+3 condition submitted to the commissioner not later than
+4 forty-five (45) days after the end of the fourth calendar
+5 quarter of each year.
+6
+7 40-33-702. Audited financials.
+8
+9 (a) Each licensee shall not later than ninety (90)
+10 days after the end of each fiscal year or within any
+11 extended time as the commissioner by rule may prescribe,
+12 file with the commissioner:
+13
+14 (i) An audited financial statement of the
+15 licensee for the fiscal year prepared in accordance with
+16 United States generally accepted accounting principles;
+17
+18 (ii) Any other information as the commissioner
+19 may reasonably require.
+20
+21 (b) The audited financial statements required under
+22 paragraph (a)(i) of this section shall:
+23
+71 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (i) Be prepared by an independent certified
+2 public accountant or independent public accountant who is
+3 satisfactory to the commissioner;
+4
+5 (ii) Include or be accompanied by a certificate
+6 of opinion of the independent certified public accountant
+7 or independent public accountant that is satisfactory in
+8 form and content to the commissioner. If the certificate of
+9 opinion is qualified, the commissioner may order the
+10 licensee to take any action as the commissioner may find
+11 necessary to enable the independent or certified public
+12 accountant or independent public accountant to remove the
+13 qualification.
+14
+15 40-33-703. Authorized delegate reporting.
+16
+17 (a) Each licensee shall submit a report of all
+18 authorized delegates to the commissioner not later than
+19 forty-five (45) days after the end of each calendar
+20 quarter. The commissioner may utilize NMLS for the
+21 submission of the report required by this subsection if the
+22 NMLS process is consistent with the requirements of this
+23 section.
+72 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (b) The authorized delegate report under subsection
+3 (a) of this section shall include, at a minimum, the
+4 following information for each authorized delegate:
+5
+6 (i) Company legal name;
+7
+8 (ii) Taxpayer employer identification number;
+9
+10 (iii) Principal provider identifier;
+11
+12 (iv) Physical address;
+13
+14 (v) Mailing address;
+15
+16 (vi) Any business conducted in other states;
+17
+18 (vii) Any fictitious or trade names;
+19
+20 (viii) Contact person name, phone number and
+21 email;
+22
+73 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (ix) Start date as licensee's authorized
+2 delegate;
+3
+4 (x) End date acting as licensee's authorized
+5 delegate, if applicable;
+6
+7 (xi) Any other information the commissioner
+8 reasonably requires with respect to the authorized
+9 delegate.
+10
+11 40-33-704. Reports of certain events.
+12
+13 (a) Each licensee shall file a report with the
+14 commissioner not later than one (1) business day after the
+15 licensee has reason to know of the occurrence of one (1) or
+16 more of the following events:
+17
+18 (i) The filing of a petition by or against the
+19 licensee under the United States bankruptcy code for
+20 bankruptcy or reorganization;
+21
+22 (ii) The filing of a petition by or against the
+23 licensee for receivership, the commencement of any other
+74 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 judicial or administrative proceeding for the licensee's
+2 dissolution or reorganization or the making of a general
+3 assignment for the benefit of the licensee's creditors;
+4
+5 (iii) The commencement of a proceeding to revoke
+6 or suspend its license in a state or country in which the
+7 licensee engages in business or is licensed.
+8
+9 (b) Each licensee shall file a report with the
+10 commissioner not later than three (3) business days after
+11 the licensee has reason to know of the occurrence of one
+12 (1) or more of the following events:
+13
+14 (i) A felony charge or conviction of the licensee
+15 or of a key person or person in control of the licensee;
+16
+17 (ii) A felony charge or conviction of an
+18 authorized delegate.
+19
+20 40-33-705. Money laundering reports.
+21
+22 Each licensee and authorized delegate shall file all
+23 reports required by federal currency reporting, record-
+75 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 keeping and suspicious activity reporting requirements as
+2 set forth in the federal Bank Secrecy Act and any other
+3 federal or state laws governing money laundering. A timely
+4 filing of a complete and accurate report required under
+5 this section with the appropriate federal or state agency
+6 shall be deemed compliant with the requirements of this
+7 section.
+8
+9 ***********************************************************
+10 *******************
+11 STAFF COMMENT
+12 This section requires each licensee and authorized delegate
+13 to file all reports required by federal currency reporting,
+14 recordkeeping and suspicious activity reporting
+15 requirements under the Bank Secrecy Act and any other
+16 federal or state laws governing money laundering.
+17
+18 The Select Committee may wish to consider whether this
+19 section is necessary.
+20 ***********************************************************
+21 *******************
+22
+23 40-33-706. Records.
+24
+25 (a) Each licensee shall maintain the following records
+26 for determining the licensee's compliance with this chapter
+27 for not less than three (3) years after the creation of the
+28 records:
+29
+76 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (i) A record of each outstanding money
+2 transmission obligation sold;
+3
+4 (ii) A general ledger posted not less than
+5 monthly containing all asset, liability, capital, income
+6 and expense accounts;
+7
+8 (iii) Bank statements and bank reconciliation
+9 records;
+10
+11 (iv) Records of outstanding money transmission
+12 obligations;
+13
+14 (v) Records of each outstanding money
+15 transmission obligation paid within the three (3) year
+16 period;
+17
+18 (vi) A list of the last-known names and addresses
+19 of all the licensee's authorized delegates;
+20
+21 (vii) Any other records the commissioner
+22 reasonably requires.
+23
+77 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (b) The records required under subsection (a) of this
+2 section may be maintained:
+3
+4 (i) In any form of record;
+5
+6 (ii) Outside this state if the records are made
+7 accessible to the commissioner not later than seven (7)
+8 business days after receipt of the commissioner's request.
+9
+10 (c) Records under paragraphs (a)(i) through (iii)
+11 shall be open to inspection by the commissioner pursuant to
+12 W.S. 40-33-403.
+13
+14 ARTICLE 8
+15 AUTHORIZED DELEGATES
+16
+17 40-33-801. Relationship between licensees and
+18 authorized delegates.
+19
+20 (a) As used in this section, "remit" means to make
+21 direct payments of money to a licensee or the licensee's
+22 representative authorized to receive money or to deposit
+23 money in a bank in an account specified by the licensee.
+78 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 ***********************************************************
+3 *******************
+4 STAFF COMMENT
+5 The definition of remit in subsection (a) is based on
+6 language from the Model Act and is limited to depositing
+7 money in a bank account specified by the licensee. The
+8 Select Committee may wish to consider whether the
+9 definition should also include other financial
+10 institutions.
+11
+12 The current definition of "remit" under the Wyoming Money
+13 Transmitters Act, W.S. 40-22-102(a)(xvii), includes
+14 depositing money "in a bank, credit union or savings and
+15 loan association or other similar financial institution."
+16 The Select Committee may wish to consider whether to
+17 incorporate similar language in this bill draft.
+18 ***********************************************************
+19 *******************
+20
+21 (b) Before a licensee may conduct business through an
+22 authorized delegate or allow a person to act as the
+23 licensee's authorized delegate, the licensee shall:
+24
+25 (i) Adopt and update, as necessary, written
+26 policies and procedures reasonably designed to ensure that
+27 the licensee's authorized delegates comply with applicable
+28 federal and state law;
+29
+30 (ii) Enter into a written contract that complies
+31 with subsection (d) of this section;
+32
+79 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (iii) Conduct a risk-based background
+2 investigation reasonably sufficient for the licensee to
+3 determine whether the authorized delegate has complied and
+4 will likely comply with applicable federal and state law.
+5
+6 (c) An authorized delegate shall operate in full
+7 compliance with this chapter.
+8
+9 (d) A written contract required under paragraph
+10 (b)(ii) of this section shall, at a minimum:
+11
+12 (i) Be signed by the licensee and the authorized
+13 delegate;
+14
+15 (ii) Appoint the person signing the contract as
+16 the licensee's authorized delegate with the authority to
+17 conduct money transmission on behalf of the licensee;
+18
+19 (iii) Set forth the nature and scope of the
+20 relationship between the licensee and the authorized
+21 delegate and the respective rights and responsibilities of
+22 each party;
+23
+80 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (iv) Require the authorized delegate to agree to
+2 fully comply with all applicable federal and state laws
+3 governing money transmission;
+4
+5 (v) Require the authorized delegate to remit and
+6 handle money and monetary value in accordance with the
+7 terms of the contract between the licensee and the
+8 authorized delegate;
+9
+10 (vi) Impose a trust on money and monetary value
+11 net of fees received for money transmission for the benefit
+12 of the licensee;
+13
+14 (vii) Require the authorized delegate to prepare
+15 and maintain records as required by this chapter or as
+16 reasonably requested by the commissioner;
+17
+18 (viii) Acknowledge that the authorized delegate
+19 consents to examination or investigation by the
+20 commissioner;
+21
+22 (ix) State that the licensee is subject to
+23 regulation by the commissioner and that as part of that
+81 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 regulation, the commissioner may suspend or revoke an
+2 authorized delegate designation or require the licensee to
+3 terminate an authorized delegate designation;
+4
+5 (x) Acknowledge receipt of the written policies
+6 and procedures required under paragraph (b)(i) of this
+7 section.
+8
+9 (e) If a licensee's license is suspended, revoked,
+10 surrendered or expired, the licensee shall promptly notify
+11 all applicable authorized delegates of the suspension,
+12 revocation, surrender or expiration. The licensee shall
+13 provide documentation to the commissioner not later than
+14 five (5) business days after the suspension, revocation,
+15 surrender or expiration of the license that the licensee
+16 has provided the notice required by this subsection. Upon
+17 receiving notice or otherwise having actual knowledge of
+18 the suspension, revocation, surrender or expiration of the
+19 license, all applicable authorized delegates shall
+20 immediately cease to provide money transmission as an
+21 authorized delegate of the licensee.
+22
+82 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (f) Each authorized delegate of a licensee holds in
+2 trust for the benefit of the licensee all money net of fees
+3 received from money transmission. If any authorized
+4 delegate commingles any funds received from money
+5 transmission with any other funds or property owned or
+6 controlled by the authorized delegate, all commingled funds
+7 and other property shall be considered held in trust in
+8 favor of the licensee in an amount equal to the amount of
+9 money net of fees received from money transmission.
+10
+11 (g) No authorized delegate shall use a subdelegate to
+12 conduct money transmission on behalf of a licensee.
+13
+14 40-33-802. Unauthorized activities.
+15
+16 No person shall engage in the business of money
+17 transmission on behalf of a person that is not licensed
+18 under this chapter or not exempt under W.S. 40-33-301. A
+19 person that violates this section shall be deemed to be
+20 engaging in money transmission in violation of W.S. 40-33-
+21 501 and shall be jointly and severally liable with the
+22 unlicensed or nonexempt person for the money transmission
+23 activity.
+83 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 ARTICLE 9
+3 TIMELY TRANSMISSION, REFUNDS AND DISCLOSURES
+4
+5 ***********************************************************
+6 *******************
+7 STAFF COMMENT
+8 The Model Act contains an optional section in Article 9
+9 relating to notice to customers. This optional language
+10 would require each licensee or authorized delegate to
+11 include, on a receipt or in a disclosure on the licensee's
+12 website or mobile application, the name and phone number of
+13 the division and a statement that the licensee's customers
+14 may contact the division with questions or complaints about
+15 the licensee's money transmission services.
+16
+17 This optional section is not currently included in this
+18 bill draft. The Select Committee may wish to consider
+19 whether to include the optional notice requirement.
+20 ***********************************************************
+21 *******************
+22
+23 40-33-901. Timely transmission.
+24
+25 (a) Each licensee shall forward all money received for
+26 transmission in accordance with the terms of the agreement
+27 between the licensee and the sender unless the licensee has
+28 a reasonable belief or a reasonable basis to believe that
+29 the sender may be a victim of fraud or that a crime or
+30 violation of law has occurred, is occurring or may occur.
+31
+84 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (b) If a licensee fails to forward money received for
+2 transmission in accordance with subsection (a) of this
+3 section, the licensee shall respond to inquiries by the
+4 sender with the reason for the failure unless providing a
+5 response would violate a law.
+6
+7 40-33-902. Refunds.
+8
+9 (a) Each licensee shall refund to the sender, not
+10 later than ten (10) days after receipt of the sender's
+11 written request for a refund, any and all money received
+12 for transmission, unless one (1) or more of the following
+13 occurs:
+14
+15 (i) The money has been forwarded not later than
+16 ten (10) days after the date on which the money was
+17 received for transmission;
+18
+19 (ii) Instructions have been given committing an
+20 equivalent amount of money to the person designated by the
+21 sender not later than ten (10) days after the date on which
+22 the money was received for transmission;
+23
+85 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (iii) The agreement between the licensee and the
+2 sender instructs the licensee to forward the money at a
+3 time that is beyond ten (10) days after the date on which
+4 the money was received for transmission, unless the sender
+5 requests a refund before the money has been forwarded, in
+6 which case the licensee shall refund the money to the
+7 sender not later than ten (10) days after receipt of the
+8 sender's written request for a refund;
+9
+10 ***********************************************************
+11 *******************
+12 STAFF COMMENT
+13 The language in paragraph (iii) is based on the Model Act.
+14 The Model Act provides that if the funds have not yet been
+15 forwarded in accordance with the agreement, the licensee
+16 shall issue a refund "in accordance with the other
+17 provisions of this section."
+18
+19 For clarity, this bill draft revises the Model Act language
+20 to expressly state that if the sender requests a refund
+21 before the money has been forwarded then the licensee shall
+22 refund the money to the sender not later than ten (10) days
+23 after receipt of the sender's written request for a refund.
+24 This revision is intended to avoid a general cross-
+25 reference to the "other provisions" of the section.
+26 ***********************************************************
+27 *******************
+28
+29 (iv) The refund is requested for a transaction
+30 that the licensee has not completed based on a reasonable
+31 belief or a reasonable basis to believe that a crime or
+32 violation of law has occurred, is occurring or may occur;
+86 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (v) The refund request does not enable the
+3 licensee to:
+4
+5 (A) Identify the sender's name and address
+6 or telephone number; or
+7
+8 (B) Identify the particular transaction to
+9 be refunded in the event the sender has multiple
+10 transactions occurring.
+11
+12 (b) Subsection (a) of this section shall not apply to:
+13
+14 (i) Money received for transmission subject to
+15 the federal remittance rule in 12 C.F.R. part 1005, subpart
+16 B;
+17
+18 (ii) Money received for transmission under a
+19 written agreement between the licensee and payee to process
+20 payments for goods or services provided by the payee.
+21
+22 40-33-903. Receipts.
+23
+87 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (a) As used in this section, "receipt" means a paper
+2 receipt, electronic record or other written confirmation.
+3 For a transaction conducted in person, a receipt may be
+4 provided electronically if the sender requests or agrees to
+5 receive an electronic receipt. For a transaction conducted
+6 electronically or by telephone, a receipt may be provided
+7 electronically. All electronic receipts shall be provided
+8 in a retainable form.
+9
+10 (b) Each licensee or the licensee's authorized
+11 delegate shall provide the sender a receipt for money
+12 received for transmission. The receipt shall, at a minimum:
+13
+14 (i) Include the following information:
+15
+16 (A) The name of the sender;
+17
+18 (B) The name of the designated recipient;
+19
+20 (C) The date of the transaction;
+21
+22 (D) The unique transaction or identification
+23 number;
+88 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (E) The name of the licensee, NMLS unique
+3 identifier, the licensee's business address and the
+4 licensee's customer service telephone number;
+5
+6 (F) The amount of the transaction in United
+7 States dollars;
+8
+9 (G) Any fee charged by the licensee to the
+10 sender for the transaction, if any;
+11
+12 (H) Any taxes collected by the licensee from
+13 the sender for the transaction, if any.
+14
+15 (ii) Be in the English language and in the
+16 language principally used by the licensee or authorized
+17 delegate, if the language is other than English, to
+18 advertise, solicit or negotiate either orally or in writing
+19 for a transaction conducted in person, electronically or by
+20 telephone.
+21
+22 (c) This section shall not apply to:
+23
+89 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (i) Money received for transmission subject to
+2 the federal remittance rule in 12 C.F.R. part 1005, subpart
+3 B;
+4
+5 (ii) Money received for transmission that is not
+6 primarily for personal, family or household purposes;
+7
+8 (iii) Money received for transmission under a
+9 written agreement between the licensee and payee to process
+10 payments for goods or services provided by the payee;
+11
+12 (iv) Payroll processing services.
+13
+14 40-33-904. Disclosures for payroll processing
+15 services.
+16
+17 (a) Each licensee that provides payroll processing
+18 services shall:
+19
+20 (i) Issue reports to clients detailing client
+21 payroll obligations in advance of the payroll money being
+22 deducted from an account;
+23
+90 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (ii) Make available employer pay stubs or an
+2 equivalent statement to employees.
+3
+4 (b) Subsection (a) of this section shall not apply to
+5 a licensee providing payroll processing services where the
+6 licensee's client designates the intended recipients to the
+7 licensee and is responsible for providing the disclosures
+8 required under paragraph (a)(ii) of this section.
+9
+10 ARTICLE 10
+11 PRUDENTIAL STANDARDS
+12
+13 40-33-1001. Net worth.
+14
+15 (a) Each licensee under this chapter shall maintain,
+16 at all times, a tangible net worth of the greater of:
+17
+18 (i) One hundred thousand dollars ($100,000.00);
+19
+20 (ii) Three percent (3%) of total assets for the
+21 first one hundred million dollars ($100,000,000.00) of
+22 total assets;
+23
+91 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (iii) Two percent (2%) of additional total assets
+2 greater than one hundred million dollars ($100,000,000.00)
+3 but not more than one billion dollars ($1,000,000,000.00);
+4 and
+5
+6 (iv) One-half percent (0.5%) of additional total
+7 assets greater than one billion dollars
+8 ($1,000,000,000.00).
+9
+10 ***********************************************************
+11 *******************
+12 STAFF COMMENT
+13 Subsection (a) requires each licensee to maintain a
+14 tangible net worth based on a percentage of the licensee's
+15 "total assets." The term "tangible net worth" is defined in
+16 the bill draft as the aggregate assets of a licensee,
+17 excluding all intangible assets, less liabilities, as
+18 determined in accordance with United States generally
+19 accepted accounting principles. However, the term "total
+20 assets" is not defined in the Model Act or this bill draft.
+21
+22 The Select Committee may wish to consider whether to define
+23 "total assets" or otherwise clarify whether "total assets"
+24 means aggregate assets before excluding intangible assets
+25 and liabilities, aggregate tangible assets, assets
+26 determined in accordance with United States generally
+27 accepted accounting principles or another asset measure.
+28 ***********************************************************
+29 *******************
+30
+31 (b) The tangible net worth required by subsection (a)
+32 of this section shall be demonstrated at initial
+33 application by the applicant's most recent audited or
+92 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 unaudited financial statements pursuant to W.S. 40-33-
+2 503(b)(vi) and (b)(vii).
+3
+4 (c) Notwithstanding subsections (a) and (b) of this
+5 section, the commissioner shall have the authority, for
+6 good cause shown, to exempt, in whole or in part, an
+7 applicant or licensee from the requirements of this
+8 section.
+9
+10 40-33-1002. Surety bond.
+11
+12 (a) Each applicant for a money transmission license
+13 shall provide, and each licensee shall at all times
+14 maintain, security in accordance with this section. The
+15 security shall consist of a surety bond in a form
+16 satisfactory to the commissioner or, with the
+17 commissioner's approval, a deposit instead of a surety
+18 bond.
+19
+20 (b) The amount of the security required under
+21 subsection (a) of this section shall be:
+22
+23 (i) The greater of:
+93 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (A) One hundred thousand dollars
+3 ($100,000.00);
+4
+5 (B) An amount equal to one hundred percent
+6 (100%) of the licensee's average daily money transmission
+7 liability in this state calculated for the most recently
+8 completed three (3) month period but not more than five
+9 hundred thousand dollars ($500,000.00).
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14 The security amounts in subsection (b) of this section are
+15 placeholder amounts from the Model Act. The Select
+16 Committee may wish to consider whether these amounts are
+17 appropriate for Wyoming or whether the amounts should be
+18 amended.
+19
+20 For example, Colorado's Model Act requires a minimum
+21 security amount of two hundred fifty thousand dollars
+22 ($250,000.00) and caps the required security amount at one
+23 million dollars ($1,000,000.00).
+24 ***********************************************************
+25 *******************
+26
+27 (c) Each licensee that maintains security of five
+28 hundred thousand dollars ($500,000.00) shall not be
+29 required to calculate its average daily money transmission
+30 liability in this state for purposes of this section.
+94 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 40-33-1003. Maintenance of permissible investments.
+3
+4 (a) Each licensee shall maintain at all times
+5 permissible investments that have a market value computed
+6 in accordance with United States generally accepted
+7 accounting principles of not less than the aggregate amount
+8 of all of its outstanding money transmission obligations.
+9
+10 (b) Except for permissible investments enumerated in
+11 W.S. 40-33-1004, the commissioner, with respect to a
+12 licensee, may by rule or order limit the extent to which a
+13 specific investment maintained by a licensee within a class
+14 of permissible investments may be considered a permissible
+15 investment if the specific investment represents undue risk
+16 to customers not reflected in the market value of
+17 investments.
+18
+19 (c) Permissible investments, even if commingled with
+20 other assets of a licensee, are held in trust for the
+21 benefit of persons to whom the licensee's outstanding money
+22 transmission obligations are owed in the event of one (1)
+23 or more of the following:
+95 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (i) Insolvency;
+3
+4 (ii) The filing of a petition by or against the
+5 licensee under the federal bankruptcy code for bankruptcy
+6 or reorganization;
+7
+8 (iii) The filing of a petition by or against the
+9 licensee for receivership;
+10
+11 (iv) The commencement of any other judicial or
+12 administrative proceeding for the licensee's dissolution or
+13 reorganization;
+14
+15 (v) An action against the licensee by a creditor
+16 that is not a beneficiary of the statutory trust.
+17
+18 (d) Permissible investments held in trust under
+19 subsection (c) of this section shall not be subject to
+20 attachment, levy of execution or sequestration by order of
+21 any court, except for a beneficiary of the statutory trust.
+22
+96 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (e) Upon the establishment of a statutory trust in
+2 accordance with subsection (c) of this section or when
+3 money is drawn on a letter of credit pursuant to W.S. 40-
+4 33-1004(a)(iv), the commissioner shall notify the
+5 applicable regulator of each state where the licensee is
+6 licensed to engage in money transmission that the statutory
+7 trust has been established or that money has been drawn on
+8 the letter of credit. The notice under this subsection
+9 shall be deemed satisfied if performed pursuant to a
+10 multistate agreement or through NMLS. Money drawn on a
+11 letter of credit and any other permissible investments held
+12 in trust for the benefit of persons to whom the licensee's
+13 outstanding money transmission obligations are owed shall
+14 be deemed held in trust for those persons on a pro rata and
+15 equitable basis under the laws of this state and any other
+16 applicable state governing the maintenance of permissible
+17 investments. A statutory trust established under subsection
+18 (c) of this section shall terminate upon extinguishment of
+19 all of the licensee's outstanding money transmission
+20 obligations.
+21
+22 (f) The commissioner may promulgate rules to allow
+23 other types of investments that the commissioner determines
+97 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 are of sufficient liquidity and quality to be a permissible
+2 investment. The commissioner may participate in efforts
+3 with other state regulators to determine whether other
+4 types of investments are of sufficient liquidity and
+5 quality to be a permissible investment.
+6
+7 40-33-1004. Types of permissible investments.
+8
+9 (a) The following investments are permissible
+10 investments under W.S. 40-33-1003:
+11
+12 (i) Cash, including demand deposits, savings
+13 deposits, money in accounts held for the benefit of the
+14 licensee's customers in a federally insured depository
+15 financial institution and cash equivalents;
+16
+17 ***********************************************************
+18 *******************
+19 STAFF COMMENT
+20 This paragraph is similar to the language in the Model
+21 Money Act. However, this bill draft does not include the
+22 language that cash includes the following:
+23 "ACH items in transit to the licensee and ACH items or
+24 international wires in transit to a payee, cash in transit
+25 via armored car, cash in smart safes, cash in licensee-
+26 owned locations, debit card or credit card-funded
+27 transmission receivable owed by a bank or money market
+28 mutual funds rated "AAA" by S&P global ratings or the
+29 equivalent from any eligible rating service."
+98 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 The Select Committee may wish to consider whether to retain
+3 the language in this bill draft or to include the more
+4 detailed language from the Model Act.
+5 ***********************************************************
+6 *******************
+7
+8 (ii) Certificates of deposit or senior debt
+9 obligations of an insured depository institution as defined
+10 in 12 U.S.C. § 1813(c)(3) or insured credit union as
+11 defined in 12 U.S.C. § 1752(7);
+12
+13 (iii) An obligation of the United States or a
+14 commission, agency or instrumentality thereof, an
+15 obligation that is guaranteed fully as to principal and
+16 interest by the United States or an obligation of a state
+17 or a governmental subdivision, agency or instrumentality
+18 thereof;
+19
+20 (iv) The full drawable amount of an irrevocable
+21 standby letter of credit for which the stated beneficiary
+22 is the commissioner and that provides that the beneficiary
+23 may obtain funds in an amount of not more than the letter
+24 of credit amount, by presenting a sight draft and the items
+25 required by subparagraph (E) of this paragraph, with
+26 payment to be made not later than seven (7) days after
+99 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 presentation. The letter of credit under this paragraph
+2 shall:
+3
+4 (A) Be issued by a federally insured
+5 depository financial institution, a foreign bank that is
+6 authorized under federal law to maintain a federal agency
+7 or federal branch office in a state or states or a foreign
+8 bank that is authorized under state law to maintain a
+9 branch in a state that bears an eligible rating or whose
+10 parent company bears an eligible rating and is regulated,
+11 supervised and examined by the United States federal or
+12 state authorities having regulatory authority over banks,
+13 credit unions and trust companies;
+14
+15 (B) Be irrevocable, unconditional and
+16 indicate that it is not subject to any condition or
+17 qualification outside of the letter of credit;
+18
+19 (C) Not contain reference to any other
+20 agreements, documents or entities or otherwise provide for
+21 any security interest in the licensee;
+22
+100 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (D) Contain an issue date and expiration
+2 date and expressly provide for automatic extension without
+3 a written amendment for successive additional periods of
+4 one (1) year from the present or each future expiration
+5 date, unless the issuer of the letter of credit notifies
+6 the commissioner in writing by certified or registered
+7 mail, courier mail or other receipted means not later than
+8 sixty (60) days before any expiration date that the
+9 irrevocable letter of credit will not be extended. In the
+10 event of any notice of expiration or non-extension of a
+11 letter of credit issued under this subparagraph, the
+12 licensee shall demonstrate to the satisfaction of the
+13 commissioner, not later than fifteen (15) days before
+14 expiration of the letter of credit, that the licensee
+15 maintains and will maintain permissible investments in
+16 accordance with W.S. 40-33-1003 upon the expiration of the
+17 letter of credit. If the licensee fails to demonstrate that
+18 it maintains and will maintain permissible investments as
+19 required by this subparagraph, the commissioner may draw on
+20 the letter of credit in an amount not to exceed the amount
+21 necessary to meet the licensee's requirements to maintain
+22 permissible investments in accordance with W.S. 40-33-1003.
+23 Any draw on the letter of credit shall be offset against
+101 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 the licensee's outstanding money transmission obligations.
+2 The drawn funds shall be held in trust by the commissioner
+3 or the commissioner's designated agent, to the extent
+4 authorized by law, as agent for the benefit of persons to
+5 whom the licensee's outstanding money transmission
+6 obligations are owed;
+7
+8 (E) Provide that the issuer of the letter of
+9 credit will honor, at sight, a presentation made by the
+10 beneficiary to the issuer of the following documents on or
+11 prior to the expiration of the letter of credit:
+12
+13 (I) The original letter of credit,
+14 including any amendments;
+15
+16 (II) A written statement from the
+17 beneficiary stating that one (1) or more of the following
+18 events have occurred:
+19
+20 a. The filing of a petition by or
+21 against the licensee under the United States bankruptcy
+22 code for bankruptcy or reorganization;
+23
+102 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 b. The filing of a petition by or
+2 against the licensee for receivership or the commencement
+3 of any other judicial or administrative proceeding for its
+4 dissolution or reorganization;
+5
+6 c. The seizure of assets of a
+7 licensee by a commissioner pursuant to an emergency order
+8 issued in accordance with applicable law, on the basis of
+9 an action, violation or condition that has caused or is
+10 likely to cause the insolvency of the licensee;
+11
+12 d. The beneficiary has received
+13 notice of expiration or non-extension of a letter of credit
+14 and the licensee failed to demonstrate to the satisfaction
+15 of the beneficiary that the licensee will maintain
+16 permissible investments in accordance with W.S. 40-33-1003
+17 upon the expiration or non-extension of the letter of
+18 credit.
+19
+20 (b) The commissioner may designate an agent to serve
+21 on the commissioner's behalf as a beneficiary to a letter
+22 of credit if the agent and letter of credit meets the
+23 requirements established by the commissioner. The
+103 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 commissioner's agent may serve as an agent for multiple
+2 licensing authorities for a single irrevocable letter of
+3 credit if the proceeds of the drawable amount for the
+4 purposes of paragraph (a)(iv) of this section are assigned
+5 to the commissioner.
+6
+7 (c) The commissioner may participate in multistate
+8 processes designed to facilitate the issuance and
+9 administration of letters of credit, including services
+10 provided by NMLS.
+11
+12 (d) In addition to the permissible investments
+13 described in subsection (a) of this section, the following
+14 investments are permissible investments under W.S. 40-33-
+15 1003 only to the extent specified in this subsection,
+16 unless the commissioner by rule or order permits a licensee
+17 to exceed the limits set forth in this subsection:
+18
+19 (i) Except as provided in paragraph (ii) of this
+20 subsection, receivables that are payable to a licensee from
+21 the licensee's authorized delegates in the ordinary course
+22 of business that are less than seven (7) days old shall be
+104 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 not more than fifty percent (50%) of the aggregate value of
+2 the licensee's total permissible investments;
+3
+4 (ii) Of the receivables permissible under
+5 paragraph (i) of this subsection, receivables that are
+6 payable to a licensee from a single authorized delegate in
+7 the ordinary course of business shall be not more than ten
+8 percent (10%) of the aggregate value of the licensee's
+9 total permissible investments;
+10
+11 (iii) The following investments are permissible
+12 provided the investment shall not exceed twenty percent
+13 (20%) per category and the total of all categories shall
+14 not exceed fifty percent (50%) of the aggregate value of
+15 the licensee's total permissible investments:
+16
+17 (A) A short-term investment of not more than
+18 six (6) months bearing an eligible rating;
+19
+20 (B) Commercial paper bearing an eligible
+21 rating;
+22
+105 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (C) A bill, note, bond or debenture bearing
+2 an eligible rating;
+3
+4 (D) United States tri-party repurchase
+5 agreements collateralized at one hundred percent (100%) or
+6 more with United States government or agency securities,
+7 municipal bonds or other securities bearing an eligible
+8 rating;
+9
+10 (E) Money market mutual funds rated less
+11 than "AAA" and equal to or higher than "A-" or an
+12 equivalent rating by an eligible rating service;
+13
+14 (F) A mutual fund or other investment fund
+15 composed solely and exclusively of one (1) or more
+16 permissible investments listed in paragraphs (a)(i) through
+17 (iii).
+18
+19 (iv) Cash, including demand deposits, savings
+20 deposits and cash in account held for the benefit of the
+21 licensee's customers at foreign depository institutions are
+22 permissible investments of not more than ten percent (10%)
+23 of the aggregate value of the licensee's total permissible
+106 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 investments if the licensee has received a satisfactory
+2 rating in the licensee's most recent examination and if the
+3 foreign depository institution:
+4
+5 (A) Has an eligible rating;
+6
+7 (B) Is registered under the federal Foreign
+8 Account Tax Compliance Act;
+9
+10 (C) Is not located in any country subject to
+11 sanctions from the office of foreign asset control;
+12
+13 (D) Is not located in a high-risk or non-
+14 cooperative jurisdiction as designated by the financial
+15 action task force.
+16
+17 ARTICLE 11
+18 ENFORCEMENT
+19 ***********************************************************
+20 *******************
+21 STAFF COMMENT
+22 The Model Act contains optional enforcement provisions,
+23 including suspension and revocation of licenses, suspension
+24 and revocation of authorized delegates, orders to cease and
+25 desist, consent orders, criminal penalties, civil penalties
+26 and orders relating to unlicensed persons.
+27
+107 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 This bill draft includes these enforcement provisions
+2 because these are the enforcement provisions currently
+3 included in the Wyoming Money Transmitters Act in W.S. 40-
+4 22-120 through 40-22-126.
+5
+6 The Select Committee may wish to consider whether to retain
+7 all of these enforcement provisions in this bill draft or
+8 to remove or revise any enforcement provisions.
+9 ***********************************************************
+10 *******************
+11
+12 40-33-1101. License suspension or revocation.
+13
+14 (a) The commissioner may suspend or revoke a license
+15 if any of the following occurs:
+16
+17 (i) The licensee violates this chapter or a rule
+18 or order issued by the commissioner under this chapter;
+19
+20 (ii) The licensee does not cooperate with an
+21 examination or investigation by the commissioner;
+22
+23 (iii) The licensee engages in fraud, intentional
+24 misrepresentation or gross negligence;
+25
+26 (iv) An authorized delegate is convicted of a
+27 violation of federal or state law governing anti-money
+28 laundering or violates a rule adopted or an order issued
+108 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 under this chapter as a result of the licensee's willful
+2 misconduct or willful blindness;
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 This paragraph authorizes the Commissioner to suspend or
+8 revoke a license if an authorized delegate violates certain
+9 laws ore requirements as a result of the licensee's
+10 "willful misconduct or willful blindness." The term
+11 "willful blindness" is not currently used in Wyoming
+12 statutes and is not defined in this bill draft.
+13
+14 The Select Committee may wish to consider whether to define
+15 "willful blindness," replace the term with terminology more
+16 commonly used in Wyoming statutes, such as "knew or
+17 reasonably should have known of the authorized delegate's
+18 conduct," or remove the term.
+19 ***********************************************************
+20 *******************
+21
+22 (v) The competence, experience, character or
+23 general fitness of the licensee, authorized delegate,
+24 person in control of a licensee, key person or responsible
+25 person of the authorized delegate indicates that it is not
+26 in the public interest to permit the person to provide
+27 money transmission;
+28
+29 (vi) The licensee engages in an unsafe or unsound
+30 practice;
+31
+109 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (vii) The licensee is insolvent, suspends payment
+2 of its obligations or makes a general assignment for the
+3 benefit of its creditors;
+4
+5 (viii) The licensee does not remove an authorized
+6 delegate after the commissioner issues and serves upon the
+7 licensee a final order, including a finding that the
+8 authorized delegate has violated this chapter.
+9
+10 (b) In determining whether a licensee is engaging in
+11 an unsafe or unsound practice under paragraph (a)(vi) of
+12 this section, the commissioner may consider the:
+13
+14 (i) Size and condition of the licensee's money
+15 transmission;
+16
+17 (ii) Magnitude of the loss;
+18
+19 (iii) Gravity of the violation of this chapter or
+20 rule adopted or order issued under this chapter;
+21
+22 (iv) Previous conduct of the person involved.
+23
+110 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 40-33-1102. Suspension or revocation of authorized
+2 delegates.
+3
+4 (a) The commissioner may issue an order to the
+5 licensee suspending or revoking the designation of an
+6 authorized delegate if the commissioner finds that:
+7
+8 (i) The authorized delegate violated this chapter
+9 or a rule adopted or an order issued under this chapter;
+10
+11 (ii) The authorized delegate did not cooperate
+12 with an examination or investigation by the commissioner;
+13
+14 (iii) The authorized delegate engaged in fraud,
+15 intentional misrepresentation or gross negligence;
+16
+17 (iv) The authorized delegate has been convicted
+18 of a violation of federal or state law governing anti-money
+19 laundering;
+20
+21 (v) The competence, experience, character or
+22 general fitness of the authorized delegate or a person in
+23 control of the authorized delegate indicates that it is not
+111 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 in the public interest to permit the authorized delegate to
+2 provide money transmission;
+3
+4 (vi) The authorized delegate is engaging in an
+5 unsafe or unsound practice.
+6
+7 (b) In determining whether an authorized delegate is
+8 engaging in an unsafe or unsound practice under paragraph
+9 (a)(vi) of this section, the commissioner may consider the:
+10
+11 (i) Size and condition of the authorized
+12 delegate's provision of money transmission;
+13
+14 (ii) Magnitude of the loss;
+15
+16 (iii) Gravity of the violation of this chapter or
+17 a rule adopted or order issued under this chapter;
+18
+19 (iv) Previous conduct of the authorized delegate.
+20
+21 (c) An authorized delegate may apply for relief from a
+22 suspension or revocation of designation as an authorized
+112 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 delegate according to procedures prescribed by the
+2 commissioner.
+3
+4 40-33-1103. Orders to cease and desist.
+5
+6 (a) If the commissioner determines that a violation of
+7 this chapter or of a rule adopted or an order issued under
+8 this chapter by a licensee or authorized delegate is likely
+9 to cause immediate and irreparable harm to the licensee,
+10 the licensee's customers or the public as a result of the
+11 violation or is likely to cause insolvency or significant
+12 dissipation of assets of the licensee, the commissioner may
+13 issue an order requiring the licensee or authorized
+14 delegate to cease and desist from the violation. An order
+15 under this section becomes effective upon service upon the
+16 licensee or authorized delegate.
+17
+18 (b) The commissioner may issue an order against a
+19 licensee to cease and desist from providing money
+20 transmission services through an authorized delegate of the
+21 licensee that is the subject of a separate order by the
+22 commissioner.
+23
+113 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (c) An order to cease and desist shall remain
+2 effective and enforceable pending the completion of an
+3 administrative proceeding under the Wyoming Administrative
+4 Procedure Act.
+5
+6 (d) A licensee or an authorized delegate that is
+7 served with an order to cease and desist may petition the
+8 appropriate court for a judicial order setting aside,
+9 limiting or suspending the enforcement, operation or
+10 effectiveness of the order pending the completion of an
+11 administrative proceeding under the Wyoming Administrative
+12 Procedure Act.
+13
+14 ***********************************************************
+15 *******************
+16 STAFF COMMENT
+17 The language in subsection (d) is based on the Model Act
+18 and provides a separate mechanism for a licensee or
+19 authorized delegate to seek interim judicial relief from a
+20 cease and desist order while the administrative proceeding
+21 is pending, rather than providing for judicial review of a
+22 final agency decision. The Select Committee may wish to
+23 consider whether subsection (d) is necessary in light of
+24 the judicial review available under the Wyoming
+25 Administrative Procedure Act.
+26 ***********************************************************
+27 *******************
+28
+29 (e) An order to cease and desist shall expire unless
+30 the commissioner commences an administrative proceeding
+114 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 under the Wyoming Administrative Procedure Act not later
+2 than ten (10) days after the commissioner issues the order.
+3
+4 40-33-1104. Consent orders.
+5
+6 The commissioner may enter into a consent order at any time
+7 with a person to resolve a matter arising under this
+8 chapter or a rule adopted or order issued under this
+9 chapter. A consent order shall be signed by the person to
+10 whom it is issued or by the person's authorized
+11 representative and shall indicate agreement with the terms
+12 contained in the order. A consent order may provide that it
+13 does not constitute an admission by a person that this
+14 chapter or a rule adopted or an order issued under this
+15 chapter has been violated.
+16
+17 40-33-1105. Criminal penalties.
+18
+19 ***********************************************************
+20 *******************
+21 STAFF COMMENT
+22 The Model Act imposes felony criminal penalties for
+23 subsections (a) and (b) of this section and a misdemeanor
+24 criminal penalty for subsection (c) but does not specify
+25 the applicable terms of imprisonment or fine amounts. This
+26 bill draft imposes the most common felony and misdemeanor
+27 criminal penalties found in Wyoming statutes.
+115 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 This is different from the criminal penalties under the
+3 Wyoming Money Transmitters Act (W.S. 40-22-125), which
+4 imposes criminal penalties with a minimum of three years
+5 imprisonment and a fine of not less than ten thousand
+6 dollars ($10,000.00), or both.
+7
+8 The Select Committee may wish to consider whether to retain
+9 those penalties or revise the criminal penalties under
+10 these subsections.
+11 ***********************************************************
+12 *******************
+13
+14 (a) A person who intentionally makes a false
+15 statement, misrepresentation or false certification in a
+16 record filed or required to be maintained under this
+17 chapter or who intentionally makes a false entry or omits a
+18 material entry in the record is guilty of a felony,
+19 punishable for not more than five (5) years imprisonment, a
+20 fine of not more than ten thousand dollars ($10,000.00) or
+21 both.
+22
+23 (b) A person who knowingly engages in any activity for
+24 which a license is required under this chapter without
+25 being licensed under this chapter and who receives more
+26 than five hundred dollars ($500.00) in compensation within
+27 a thirty (30) day period from this activity is guilty of a
+28 felony punishable for not more than five (5) years
+116 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 imprisonment, a fine of not more than ten thousand dollars
+2 ($10,000.00) or both.
+3
+4 (c) A person who knowingly engages in any activity for
+5 which a license is required under this chapter without
+6 being licensed under this chapter and who receives not more
+7 than five hundred dollars ($500.00) in compensation within
+8 a thirty (30) day period from this activity is guilty of a
+9 misdemeanor punishable by imprisonment for not more than
+10 six (6) months, a fine of not more than seven hundred fifty
+11 dollars ($750.00) or both.
+12
+13 40-33-1106. Civil penalties.
+14
+15 The commissioner may impose a civil penalty upon a person
+16 who violates this chapter or a rule adopted or an order
+17 issued under this chapter in an amount of not more than one
+18 thousand dollars ($1,000.00) per day for each day the
+19 violation is outstanding, plus the state's costs and
+20 expenses for the investigation and prosecution of the
+21 matter, including reasonable attorney's fees. The
+22 commissioner may collect this state's share of a civil
+23 penalty agreed to by the licensee, the commissioner and the
+117 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 other participating states as part of a multistate
+2 enforcement action. The amount allocated to this state
+3 under the agreement may exceed the maximum civil penalty
+4 amount provided in this section.
+5
+6 ***********************************************************
+7 *******************
+8 STAFF COMMENT
+9 The civil penalty amount in this section is based on the
+10 Model Act, which has a placeholder maximum civil penalty
+11 amount of one thousand dollars ($1,000.00). The current
+12 Wyoming Money Transmitters Act under W.S. 40-22-124
+13 authorizes a maximum civil penalty of five hundred dollars
+14 ($500.00). The Select Committee may wish to consider
+15 whether to retain the placeholder maximum civil penalty
+16 amount or whether to amend the civil penalty amount.
+17
+18 The last two sentences of this section are not included in
+19 the Model Act. These sentences authorize the Commissioner
+20 to collect this state's agreed share of a civil penalty
+21 resulting from a multistate enforcement action, even if the
+22 civil penalty amount otherwise provided in this section.
+23 The Select Committee may wish to consider whether to retain
+24 this exception.
+25 ***********************************************************
+26 *******************
+27
+28 40-33-1107. Unlicensed persons.
+29
+30 (a) If the commissioner has reason to believe that a
+31 person has violated or is violating W.S. 40-33-501, the
+32 commissioner may issue an order to show cause why an order
+33 to cease and desist should not issue requiring that the
+118 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 person cease and desist from the violation of W.S. 40-33-
+2 501.
+3
+4 (b) Nothing in this section shall prohibit the
+5 commissioner from petitioning the district court for a
+6 temporary restraining order.
+7
+8 (c) An order to cease and desist under this section
+9 shall become effective upon service upon the person. An
+10 order to cease and desist shall remain effective and
+11 enforceable pending the completion of an administrative
+12 proceeding under the Wyoming Administrative Procedure Act
+13 unless otherwise directed by a court of competent
+14 jurisdiction.
+15
+16 (d) A person served with an order to cease and desist
+17 for violating W.S. 40-33-501 may petition the district
+18 court for a judicial order setting aside, limiting or
+19 suspending the enforcement, operation or effectiveness of
+20 the order pending the completion of an administrative
+21 proceeding under the Wyoming Administrative Procedure Act.
+22
+119 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (e) An order to cease and desist shall expire unless
+2 the commissioner commences an administrative proceeding not
+3 later than ten (10) days after issuing an order to cease
+4 and desist.
+5
+6 Section 2. W.S. 7-19-106(a)(xxii), 7-19-201(a)(xvi),
+7 13-1-206(f)(ix), 33-1-304(a)(intro), (c)(intro) and (e),
+8 40-32-102(a)(i), 40-32-103(a) and 40-29-103(a) by creating
+9 a new paragraph (xi) are amended to read:
+10
+11 7-19-106. Access to, and dissemination of,
+12 information.
+13
+14 (a) Criminal history record information shall be
+15 disseminated by criminal justice agencies in this state,
+16 whether directly or through any intermediary, only to:
+17
+18 (xxii) The state banking commissioner for
+19 purposes of licensing and registration pursuant to W.S. 40-
+20 14-604, 40-14-634, 40-14-642, 40-22-108, 40-23-103, and 40-
+21 23-125 and 40-33-504;
+22
+120 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 7-19-201. State or national criminal history record
+2 information.
+3
+4 (a) The following persons shall be required to submit
+5 to fingerprinting in order to obtain state and national
+6 criminal history record information:
+7
+8 (xvi) Mortgage lenders, mortgage brokers,
+9 mortgage loan originators, money transmitters and persons
+10 identified in W.S. 40-23-107(b)(i), as necessary to perform
+11 the background checks required by W.S. 40-14-604(a)(vii),
+12 40-14-634(p)(i), 40-14-642(c)(i), 40-22-108(e) and (h)(i),
+13 40-23-103(a)(viii), and 40-23-125(c)(i) and 40-33-
+14 504(a)(i);
+15
+16 13-1-206. Financial institutions; fiduciary and
+17 custodial accounts; bankruptcy and receivership treatment.
+18
+19 (f) As used in this section:
+20
+21 (ix) "Subcustodian" means a third-party that
+22 provides technical services concerning digital asset and
+23 fiat custody and that is a financial institution, licensed
+121 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 money transmitter under W.S. 40-22-101 et seq. the Money
+2 Transmission Modernization Act or a bank organized under
+3 the laws of the United States.
+4
+5 33-1-304. Considering criminal convictions; pre-
+6 application determinations.
+7
+8 (a) Except as specifically required by its licensure,
+9 certification or registration statutes, every board,
+10 commission, commissioner or authority authorized to
+11 establish examination, inspection, permit, license,
+12 certification or registration requirements or fees for any
+13 profession or occupation regulated under this title or
+14 under W.S. 7-4-211, 11-25-201, 15-5-103, 17-4-406, 21-2-
+15 802, 23-2-414, 26-4-101 or 40-22-109 40-33-503 and who
+16 considers criminal convictions as part of its regulatory
+17 duties shall not consider prior convictions that do not
+18 affect the practice of the profession or occupation or the
+19 ability to practice the profession or occupation regulated
+20 by the board, commission, commissioner or authority.
+21 Specifically, the board, commission, commissioner or
+22 authority may cite as state policy the following:
+23
+122 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (c) No board, commission, commissioner or authority
+2 authorized to regulate through licensure, certification or
+3 registration a profession or occupation under this title,
+4 or under W.S. 7-4-211, 11-25-201, 15-5-103, 17-4-406, 21-2-
+5 802, 23-2-414, 26-4-101 or 40-22-109 40-33-503, shall
+6 consider evidence of any conviction more than twenty (20)
+7 years old, or for a lesser period of time if expressly
+8 provided by statute, when analyzing a person's criminal
+9 history pursuant to the board's, commission's,
+10 commissioner's or authority's regulatory duties, except
+11 when:
+12
+13 (e) Any person who has been previously convicted of a
+14 crime may at any time apply to a board, commission,
+15 commissioner or authority authorized to establish
+16 examination, inspection, permit, license, certification or
+17 registration requirements for any profession or occupation
+18 regulated under this title or under W.S. 7-4-211, 11-25-
+19 201, 15-5-103, 17-4-406, 21-2-802, 23-2-414, 26-4-101 or
+20 40-22-103 40-33-501 for a determination as to whether one
+21 (1) or more of the person's criminal convictions will
+22 prevent the person from receiving a license, certification
+23 or registration. Each board, commission, commissioner or
+123 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 authority may by rule establish a procedure by which an
+2 application submitted under this subsection is reviewed and
+3 may by rule delegate the authority to review an application
+4 to a staff member of the board, commission, commissioner or
+5 authority. A board, commission, commissioner or authority
+6 may request criminal history background information for
+7 purposes of reviewing an application under this subsection
+8 in accordance with W.S. 7-19-106(a)(xxxix). The board,
+9 commission, commissioner or authority may by rule establish
+10 and charge a reasonable fee to recover the costs of
+11 researching and developing a determination under this
+12 subsection, provided that any fee shall not exceed the
+13 costs of providing the determination under this subsection.
+14 A determination made by a board, commission, commissioner
+15 or authority under this subsection shall not be binding
+16 upon the board, commission, commissioner or authority.
+17
+18 40-32-102. Virtual currency kiosks authorized;
+19 regulation; penalty.
+20
+21 (a) No person shall own, operate or manage a virtual
+22 currency kiosk in this state unless the person:
+23
+124 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (i) Has been issued a license under the Wyoming
+2 Money Transmitters Act, W.S. 40-22-101 through 40-22-129
+3 Money Transmission Modernization Act; or
+4
+5 40-32-103. Confidentiality of records; exception.
+6
+7 (a) Except as provided by subsection (b) of this
+8 section, all information or reports obtained by the
+9 commissioner relating to the operation of a virtual
+10 currency kiosk from a person who has been issued a license
+11 under the Wyoming Money Transmitters Act, W.S. 40-22-101
+12 through 40-22-129 Money Transmission Modernization Act, a
+13 financial institution that has been granted a charter under
+14 title 13 of the Wyoming statutes or a person acting on
+15 behalf thereof, shall be confidential.
+16
+17 40-29-103. Financial technology sandbox waiver;
+18 applicability of criminal and consumer protection statutes;
+19 referral to investigatory agencies; civil liability.
+20
+21 (a) Notwithstanding any other provision of law, a
+22 person who makes an innovative financial product or service
+23 available to consumers in the financial technology sandbox
+125 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 may be granted a waiver of specified requirements imposed
+2 by statute or rule, or portions thereof, if these statutes
+3 or rules do not currently permit the product or service to
+4 be made available to consumers. A waiver under this
+5 subsection shall be no broader than necessary to accomplish
+6 the purposes and standards set forth in this act, as
+7 determined by the commissioner or secretary. The following
+8 statutes, and the rules adopted under them, or portions of
+9 these statutes and rules, may be waived by the commissioner
+10 or secretary for the sandbox period, upon receipt and
+11 approval of an application made pursuant to W.S. 40-29-104:
+12
+13 (xi) Money Transmission Modernization Act.
+14
+15 Section 3. W.S. 40-22-101 through 40-22-129 and 40-
+16 29-103(a)(ix) are repealed.
+17
+18 Section 4.
+19
+20 (a) This act shall apply to any person applying for an
+21 original license to engage in the business of money
+22 transmission in this state on and after the effective date
+23 of this act.
+126 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1
+2 (b) Except as provided in subsection (c) of this
+3 section, any person holding a license issued under the
+4 Wyoming Money Transmitters Act before the effective date of
+5 this act shall be deemed licensed under this act and shall
+6 comply with the applicable requirements of this act on and
+7 after the effective date of this act. The commissioner may
+8 require any person described in this subsection to submit,
+9 in the manner and form prescribed by the commissioner, any
+10 information necessary to demonstrate compliance with this
+11 act.
+12
+13 (c) Notwithstanding W.S. 40-33-505(g) and 40-33-
+14 506(c), nothing in this act shall be construed to alter the
+15 expiration date of any license that expires on or before
+16 December 31, 2027 and that was issued under the Wyoming
+17 Money Transmitters Act before the effective date of this
+18 act. Any person holding a license described in this
+19 subsection may continue to operate under that license until
+20 the license expires by its original terms or until the
+21 license is suspended, revoked, surrendered or otherwise
+22 terminated before December 31, 2027.
+23
+127 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0137
+Working Draft
+0.5
+1 (d) Nothing in this act shall be construed to impair
+2 or alter any existing contracts, agreements or other
+3 obligations regarding the business of money transmission
+4 executed before July 1, 2027.
+5
+6 Section 5. The banking commissioner shall promulgate
+7 all rules necessary to implement this act.
+8
+9 Section 6.
+10
+11 (a) Except as provided in subsection (b) of this
+12 section, this act is effective July 1, 2027.
+13
+14 (b) Sections 5 and 6 of this act are effective
+15 immediately upon completion of all acts necessary for a
+16 bill to become law as provided by Article 4, Section 8 of
+17 the Wyoming Constitution.
+18
+19 (END)
+128 [Bill Number]

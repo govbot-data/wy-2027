@@ -1,0 +1,352 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.7
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Consensus block grant local funding program.
+Sponsored by: Joint Minerals, Business & Economic
+Development Interim Committee
+A BILL
+for
+1 AN ACT relating to the administration of the government;
+2 creating and codifying the consensus block grant program
+3 for local government projects; specifying requirements and
+4 restrictions for the program; specifying duties; creating
+5 an account; providing for the transfer of funds; requiring
+6 reports; providing definitions; providing for the reversion
+7 of funds; requiring rulemaking; and providing for effective
+8 dates.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 Section 1. W.S. 9-30-101 and 9-30-102 are created to
+2 read:
+3
+4 CHAPTER 30
+5 CONSENSUS BLOCK GRANT FUNDING
+6
+7 9-30-101. Consensus block grant funding program.
+8
+9 (a) As used in this chapter:
+10
+11 (i) "Capital project" means the acquisition,
+12 construction, reconstruction, expansion or substantial
+13 improvement of public facilities and infrastructure
+14 resulting in the creation of a capital asset or materially
+15 extending the useful life, capacity, efficiency or
+16 functionality of an existing capital asset. "Capital
+17 project" includes the acquisition of major equipment or
+18 vehicles integral to the delivery of public services.
+19 "Capital project" shall not include routine operational
+20 expenses, consumable supplies, recurring personnel costs
+21 and ordinary maintenance activities;
+22
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 (ii) "Consensus project list" means a written
+2 infrastructure investment plan adopted by the governing
+3 bodies participating in the county consensus process that
+4 identifies current or future capital projects, categories
+5 of projects or major maintenance and repair of existing
+6 public facilities and infrastructure for which consensus
+7 block grant funding may be expended. The consensus project
+8 list shall include funding priorities, anticipated
+9 timelines and planned future expenditures and shall be
+10 periodically reviewed and updated by the participating
+11 governing bodies. Projects included on the consensus
+12 project list may be modified or replaced by subsequent
+13 agreement of the governing bodies participating in the
+14 county consensus project;
+15
+16 (iii) "Local government entity" means any local
+17 government entity that has authority under Wyoming law to
+18 levy an ad valorem tax;
+19
+20 (iv) "Major maintenance and repair" means
+21 nonroutine rehabilitation, preservation, replacement or
+22 repair of public facilities and infrastructure intended to
+23 maintain structural integrity, operational reliability,
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 regulatory compliance or public safety and substantially
+2 extend the useful life of a capital asset. "Major
+3 maintenance and repair" shall not include recurring
+4 operational, custodial or preventative activities performed
+5 at regular intervals to maintain a facility or asset in
+6 ordinary working condition and that do not materially
+7 extend the useful life or increase the capacity of the
+8 asset;
+9
+10 (v) "Public facilities and infrastructure" means
+11 publicly owned capital assets, buildings, structures,
+12 systems, utilities, equipment and related improvements used
+13 to provide governmental or public services, including
+14 transportation, water, wastewater, storm drainage, public
+15 safety, health care and administrative, recreational,
+16 communications and other similar public service facilities
+17 and systems.
+18
+19 (b) The consensus block grant funding program is
+20 created. The office of state lands and investments shall
+21 administer the program in accordance with this chapter.
+22
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 (c) On and after July 1 of each year, the office of
+2 state lands and investments shall distribute grants from
+3 funds available in the consensus block grant account to
+4 local governments and shall include any funds appropriated
+5 to the consensus block grant account in addition to those
+6 funds transferred under W.S. 9-30-102(b), to be allocated
+7 for each county as follows:
+8
+9 (i) To each county an amount equal to the total
+10 amount allocated in this subsection multiplied by seventy-
+11 five percent (75%) divided by the three (3) year rolling
+12 average of the total estimated state population multiplied
+13 by the three (3) year rolling average of the county's
+14 estimated population; plus
+15
+16 (ii) To each county an amount equal to the total
+17 amount allocated in this subsection multiplied by twenty-
+18 five percent (25%) and then multiplied by each county's
+19 inverse per capita assessed valuation factor, computed as
+20 follows:
+21
+22 (A) Divide each county's assessed valuation
+23 for the immediately preceding tax year by that county's
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 population to compute county assessed valuation per capita
+2 and the total state assessed valuation for the immediately
+3 preceding tax year by the total state population to compute
+4 state assessed valuation per capita;
+5
+6 (B) Divide the state assessed valuation per
+7 capita by each county's assessed valuation per capita to
+8 compute an inverse ratio for each county;
+9
+10 (C) Sum all the county inverse ratios
+11 computed in subparagraph (B) of this paragraph for a state
+12 total inverse ratio;
+13
+14 (D) Divide each county's inverse ratio by
+15 the state total inverse ratio to compute each county's
+16 inverse per capita assessed valuation factor.
+17
+18 (d) Funds granted to counties under subsection (c) of
+19 this section shall only be expended for capital projects,
+20 including capital projects constructed by local government
+21 entities.
+22
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 (e) Grant funds shall be awarded to counties for
+2 distribution to counties and cities, towns and local
+3 government entities within the county in accordance with
+4 all of the following:
+5
+6 (i) Not less than one (1) time each fiscal year,
+7 the board of county commissioners in each county shall
+8 solicit requests for capital projects using grant funding
+9 under this chapter from cities, towns and local government
+10 entities in the county. The board of county commissioners
+11 may determine the county's requests for capital projects
+12 for the county. The board of county commissioners shall
+13 compile the list of requests received from the county and
+14 each city, town and local government entity in the county
+15 and make that list public;
+16
+17 (ii) Each board of county commissioners shall
+18 provide not less than one (1) opportunity for public
+19 comment on the list of proposed capital projects for
+20 funding;
+21
+22 (iii) The board of county commissioners shall
+23 submit to the office of state lands and investments a list
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 of all proposed capital projects for which a consensus of
+2 the board of county commissioners and the governing bodies
+3 of not less than fifty percent (50%) of the incorporated
+4 cities and towns in that county have agreed should be
+5 funded using grant funds awarded under this chapter;
+6
+7 (iv) Upon receipt of a list of capital projects
+8 under paragraph (iii) of this subsection, the office of
+9 state lands and investments shall disburse grant funds to
+10 the county treasurer. The county treasurer shall distribute
+11 grant funds to the county and each city, town and local
+12 government entity that has capital projects that were
+13 included on the list submitted under paragraph (iii) of
+14 this subsection;
+15
+16 (v) The office of state lands and investments may
+17 promulgate rules to establish deadlines by which counties,
+18 cities, towns and local government entities shall comply
+19 with this subsection.
+20
+21 (f) For purposes of this chapter, the population of a
+22 city, town or county shall be determined by the economic
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 analysis division within the department of administration
+2 and information.
+3
+4 (g) Nothing in this chapter shall be construed to
+5 limit the governor from making additional budget
+6 recommendations for appropriations to cities, towns and
+7 counties for capital projects under this chapter.
+8
+9 (h) Funds granted for capital project funding under
+10 this chapter that are in excess of final capital project
+11 costs shall not revert to the consensus block grant account
+12 but may be applied by the recipient governing bodies to any
+13 remaining county-level project agreed upon in the consensus
+14 process under subsection (e) of this section as determined
+15 by the governing bodies. To the extent excess funds are not
+16 sufficient to complete an additional capital project under
+17 this subsection, those excess funds may be held by the
+18 county treasurer for future project use as authorized in
+19 this chapter.
+20
+21 (j) As determined by the applicable governing bodies
+22 in each county, funds granted to a recipient governing body
+23 for a future capital project for which the funds will not
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 be encumbered during a fiscal biennium shall not revert to
+2 the consensus block grant account.
+3
+4 (k) Not later than July 1, 2028 and each July 1
+5 thereafter, each board of county commissioners receiving
+6 grant funds under this chapter shall report to the office
+7 of state lands and investments on the amount of grant funds
+8 received, the projects to which the funds have been
+9 applied, and the status of each capital project funded in
+10 whole or in part by grant funds from the consensus block
+11 grant account.
+12
+13 (m) Not later than November 1, 2028 and each November
+14 1 thereafter, the office of state lands and investments
+15 shall report to the joint appropriations committee and the
+16 joint minerals, business and economic development interim
+17 committee on the consensus block grant funding program
+18 created in this chapter. The report shall include, at a
+19 minimum, the amount of funds granted from the consensus
+20 block grant account to counties, cities, towns and local
+21 government entities during the immediately preceding fiscal
+22 year, the balance of the consensus block grant account as
+23 of July 1, the capital projects approved for funding under
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 the program, the status of all capital projects that were
+2 funded in the immediately preceding fiscal year or that are
+3 not complete as of July 1 of that year and any
+4 recommendations for legislative changes to the program.
+5
+6 9-30-102. Consensus block grant funding program;
+7 account; funding.
+8
+9 (a) The consensus block grant account is hereby
+10 created. Funds in the account are continuously appropriated
+11 to the office of state lands and investments for grants to
+12 counties, cities, towns and local government entities in
+13 accordance with this chapter. The state treasurer shall
+14 invest all funds in the account in accordance with law and
+15 all investment earnings from the account shall be credited
+16 to the account. The office of state lands and investments
+17 may accept, and shall deposit to the account, any gifts,
+18 contributions, donations, grants or other funds
+19 specifically given or appropriated to the office for the
+20 purposes of this chapter.
+21
+22 (b) On July 1, 2027 and again on July 1, 2028, the
+23 state auditor shall transfer one hundred million dollars
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1 ($100,000,000.00) from the legislative stabilization
+2 reserve account to the consensus block grant account.
+3
+4 Section 2. On July 1, 2027, all unexpended,
+5 unobligated funds appropriated to the office of state lands
+6 and investments in 2014 Wyoming Session Laws, Chapter 26,
+7 Section 316, 2012 Wyoming Session Laws, Chapter 26, Section
+8 324, 2011 Wyoming Session Laws, Chapter 88, Section 342,
+9 2008 Wyoming Session Laws, Chapter 48, Sections 328(f) and
+10 329(f) and 2007 Wyoming Session Laws, Chapter 136, Section
+11 328 shall revert and be deposited in the consensus block
+12 grant account created in W.S. 9-30-102(a). Not later than
+13 July 1, 2027, all cities, towns and counties retaining
+14 funds from the appropriations specified in this section
+15 shall remit those funds to the office of state lands and
+16 investments. The office of state lands and investments may
+17 take any action necessary to effectuate the reversions and
+18 transfers specified in this section.
+19
+20 Section 3. The office of state lands and investments
+21 shall promulgate all rules necessary to implement this act.
+22
+23 Section 4.
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0020
+Working Draft
+0.7
+1
+2 (a) Except as provided in subsection (b) of this
+3 section, this act is effective immediately upon completion
+4 of all acts necessary for a bill to become law as provided
+5 by Article 4, Section 8 of the Wyoming Constitution.
+6
+7 (b) Section 1 of this act is effective July 1, 2027.
+8
+9 (END)
+13 [Bill Number]

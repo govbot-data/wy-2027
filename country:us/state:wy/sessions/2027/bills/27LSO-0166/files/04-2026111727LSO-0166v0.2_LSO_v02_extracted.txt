@@ -1,0 +1,85 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.2
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0166
+Working Draft
+0.2
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Modification of charter school resources-1.
+Sponsored by: Representative(s) Andrew
+A BILL
+for
+1 AN ACT relating to charter schools; modifying the
+2 calculation of average daily membership as specified;
+3 providing an appropriation; and providing for an effective
+4 date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 21-3-314(a)(iv) and (v) are amended to
+9 read:
+10
+11 21-3-314. Students counted among district ADM;
+12 determination of charter school funding.
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0166
+Working Draft
+0.2
+1 (a) Each student attending a charter school shall be
+2 counted among the average daily membership of the school
+3 district in which the school is located and the school
+4 shall be included in the district's configuration of
+5 schools reported to the state superintendent under W.S. 21-
+6 13-309(m)(iv). Average daily membership of the charter
+7 school shall be calculated as follows:
+8
+9 (iv) Notwithstanding W.S. 21-13-309(m)(iv)(A),
+10 in the second and third year through seventh years of
+11 charter school operation, the average daily membership of a
+12 charter school shall be based upon the prior school year
+13 average daily membership adjusted by the enrollment count
+14 taken on October 1 of the applicable school year;
+15
+16 (v) Notwithstanding W.S. 21-13-309(m)(iv)(A), for any
+17 charter school in its fourth eighth or subsequent year of
+18 charter school operation and the charter school expands its
+19 enrollment to include one (1) or more consecutive grade
+20 levels above its current school configuration of grades,
+21 the average daily membership for the charter school shall
+22 be adjusted by the enrollment count taken on October 1 of
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0166
+Working Draft
+0.2
+1 the first year of operation under the expanded grade level
+2 or levels.
+3
+4 Section 2. There is appropriated XXX dollars ($XXX)
+5 from the public school foundation program account to the
+6 department of education-school finance for the purpose of
+7 making payments to school districts for increased school
+8 foundation program amounts attributable to the charter
+9 school average daily membership calculation required by
+10 this act for the period beginning July 1, 2027 and ending
+11 June 30, 2028. This appropriation shall not be transferred
+12 or expended for any other purpose and any unexpended,
+13 unobligated funds remaining from this appropriation shall
+14 revert as provided by law on June 30, 2028.
+15
+16 Section 3. This act is effective July 1, 2027.
+17
+18 (END)
+3 [Bill Number]

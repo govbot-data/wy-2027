@@ -1,0 +1,304 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.8
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Department of transportation trust fund account.
+Sponsored by: Joint Transportation, Highways & Military
+Affairs Interim Committee
+A BILL
+for
+1 AN ACT relating to highways; creating the department of
+2 transportation statutory trust fund and income account;
+3 providing for the investment of the trust fund; providing
+4 for distributions from the income account to the department
+5 of transportation; providing an annual spending policy for
+6 the trust fund; distributing specified sales tax revenue
+7 from sales of electricity to data processing services
+8 centers to the trust fund; providing definitions; making
+9 conforming amendments; requiring rulemaking; specifying
+10 applicability; and providing for an effective date.
+11
+12 Be It Enacted by the Legislature of the State of Wyoming:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+1
+2 Section 1. W.S. 24-2-117 is created to read:
+3
+4 24-2-117. Department of transportation trust fund;
+5 income account; investments; earnings; expenditures.
+6
+7 (a) As used in this section:
+8
+9 (i) "Income account" means the department of
+10 transportation trust fund income account created under
+11 subsection (c) of this section;
+12
+13 (ii) "Trust account" means the department of
+14 transportation trust fund account created under subsection
+15 (b) of this section.
+16
+17 (b) The department of transportation trust fund
+18 account is created. The trust account shall consist of
+19 those funds designated to the account by law and all monies
+20 received from federal grants and other contributions,
+21 grants, gifts, transfers, bequests and donations to the
+22 trust account. The Wyoming transportation commission and
+23 the Wyoming department of transportation are authorized to
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+1 accept grants, gifts, transfers, bequests and donations for
+2 the trust account, including those that are limited in
+3 their purpose by the grantor. Except as otherwise provided
+4 in this section, funds deposited within the trust account
+5 are intended to be inviolate and constitute a permanent or
+6 perpetual trust account. The state treasurer shall invest
+7 amounts deposited within the trust account in accordance
+8 with law and all investment earnings shall be credited to
+9 the trust account. The state treasurer, or the treasurer's
+10 designee, who shall be registered under the Investment
+11 Advisor's Act of 1940, as amended, if required to be
+12 registered by the terms of that act, may invest the
+13 unobligated, unencumbered balance of the trust account in
+14 equities, including stocks of corporations. In adopting
+15 investment policy statements of the trust account, the
+16 state loan and investment board, in consultation with the
+17 investment funds committee, shall seek to preserve the
+18 balance of the trust account in a manner that strives for
+19 the highest possible risk-adjusted total net return
+20 consistent with an appropriate level of safety and
+21 liquidity. Earnings from the investment of the trust
+22 account shall be credited to the trust account.
+23
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 This bill draft authorizes the State Treasurer to invest
+5 this trust account in stocks and equities. Trust accounts
+6 with spending policies typically authorize the State
+7 Treasurer to invest in stocks and equities to assist the
+8 account in generating sufficient investment earnings to
+9 support the spending policy amount. Examples include the
+10 Wyoming wildlife and natural resource trust account (W.S.
+11 9-15-103) and the Wyoming cultural trust fund (W.S. 9-2-
+12 2304).
+13
+14 Trust accounts authorized for investment in stocks and
+15 equities often have an inviolate corpus, a large
+16 unobligated or unencumbered balance, or a spending policy
+17 designed to preserve the principal while generating
+18 investment earnings.
+19
+20 Because this bill draft authorizes investment of public
+21 funds in equities, Article 16, Section 6(a)(ii)(B) of the
+22 Wyoming Constitution requires a two-thirds (2/3) vote of
+23 each house for enactment.
+24 ***********************************************************
+25 *******************
+26
+27 (c) The department of transportation trust fund income
+28 account is created. The income account shall consist of
+29 those funds credited to the income account pursuant to
+30 subsection (d) of this section and all other monies
+31 collected from federal grants and other contributions,
+32 grants, gifts, bequests and donations specifically
+33 designated to the income account. Earnings from the
+34 investment of the income account shall be credited to the
+35 trust account created by subsection (b) of this section.
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+1 Funds in the income account are continuously appropriated
+2 to the department of transportation for purposes identified
+3 in subsection (f) of this section.
+4
+5 (d) An amount of monies shall be available for
+6 transfer from the trust account to the income account each
+7 fiscal year in an amount equal to three percent (3%) of the
+8 five (5) year average market value of the trust account,
+9 calculated from the first day of the fiscal year. This
+10 amount shall constitute the spending policy for the trust
+11 account and shall annually be credited to the income
+12 account in accordance with subsection (e) of this section.
+13 This paragraph shall be subject to all of the following:
+14
+15 (i) For purposes of calculating the spending
+16 policy under this paragraph, the five (5) year average
+17 market value of the trust account shall be calculated as
+18 follows:
+19
+20 (A) For fiscal year 2029, the five (5) year
+21 average market value shall be equal to the market value of
+22 the trust account, as calculated on the first day of the
+23 fiscal year;
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+1
+2 (B) For fiscal year 2030, the five (5) year
+3 average market value shall be equal to the previous two (2)
+4 year average market value of the trust account, as
+5 calculated on the first day of the fiscal year;
+6
+7 (C) For fiscal year 2031, the five (5) year
+8 average market value shall be equal to the previous three
+9 (3) year average market value of the trust account, as
+10 calculated on the first day of the fiscal year;
+11
+12 (D) For fiscal year 2032, the five (5) year
+13 average market value shall be equal to the previous four
+14 (4) year average market value of the trust account, as
+15 calculated on the first day of the fiscal year;
+16
+17 (E) For fiscal year 2033 and each fiscal
+18 year thereafter, the five (5) year average market value
+19 shall be equal to the previous five (5) year average market
+20 value of the trust account, as calculated on the first day
+21 of the fiscal year.
+22
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+1 (ii) Nothing in this subsection shall be
+2 construed to limit the Wyoming transportation commission
+3 and the Wyoming department of transportation from expending
+4 funds that are specially appropriated or credited to the
+5 income account when the appropriation, contribution, grant,
+6 gift, transfer, bequest or donation so provides. For
+7 purposes of calculating spending policy amounts, funds
+8 specified in this paragraph shall not be counted within the
+9 spending policy specified in this subsection.
+10
+11 (e) As soon as possible on or after July 1 of each
+12 fiscal year, the state treasurer shall transfer from the
+13 trust account to the income account the amount specified as
+14 the spending policy amount under subsection (d) of this
+15 section or as much thereof as is available in the trust
+16 account.
+17
+18 (f) The department of transportation may expend funds
+19 in the income account upon approval by the Wyoming
+20 transportation commission for any purpose authorized by law
+21 for the department of transportation or the Wyoming
+22 transportation commission.
+23
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+1 Section 2. W.S. 39-15-111 by creating a new subsection
+2 (t) is amended to read:
+3
+4 ***********************************************************
+5 *******************
+6 STAFF COMMENT
+7 This bill draft does not amend the sales tax exemption
+8 under W.S. 39-15-105(a)(viii)(S) for data processing
+9 services centers for the purchase or rental of qualifying
+10 computer equipment or qualifying uninterruptable power
+11 supplies.
+12 ***********************************************************
+13 *******************
+14
+15 39-15-111. Distribution.
+16
+17 (t) Beginning fiscal year 2028 and each fiscal year
+18 thereafter, the department shall annually transfer to the
+19 department of transportation trust fund account created by
+20 W.S. 24‑2‑117(b) twenty‑five percent (25%) of the sales tax
+21 remitted to the department on sales of electricity to data
+22 processing services centers as provided in W.S.
+23 39‑15‑103(a)(i)(E) during the immediately preceding fiscal
+24 year. For purposes of this subsection, the sales tax
+25 remitted to the department shall include only revenues
+26 distributed under paragraphs (b)(i) and (ii) of this
+27 section and shall not include revenues distributed under
+28 paragraph (b)(iii) of this section. The department shall
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+1 credit the department of transportation trust fund account
+2 the required amount not later than ninety (90) days after
+3 the end of the fiscal year. The department shall promulgate
+4 rules necessary to implement this subsection.
+5
+6 ***********************************************************
+7 *******************
+8 STAFF COMMENT
+9 This subsection authorizes the Department of Revenue to
+10 promulgate rules necessary to implement the transfer of
+11 sales tax revenues attributable to sales of electricity to
+12 data processing services centers. This authority would
+13 likely allow the Department to specify by rule the person
+14 from whom the Department will receive information necessary
+15 to determine the amount transferred under this subsection,
+16 including whether that information must be provided by
+17 utility providers or data processing services centers. The
+18 Committee may wish to consider whether the statute should
+19 expressly identify the person responsible for providing
+20 that information to the Department of Revenue.
+21
+22 The Committee may also wish to consider whether the statute
+23 should provide penalties or other consequences if the
+24 Department of Revenue does not receive all information
+25 necessary to implement this subsection or does not receive
+26 that information by the applicable deadline.
+27 ***********************************************************
+28 *******************
+29
+30 Section 3. This act shall apply to sales of
+31 electricity to data processing services centers occurring
+32 on and after July 1, 2027.
+33
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0119
+Working Draft
+0.8
+1 Section 4. The department of revenue shall promulgate
+2 all rules necessary to implement this act.
+3
+4 Section 5.
+5
+6 (a) Except as provided in subsection (b) of this
+7 section, this act is effective July 1, 2027.
+8
+9 (b) Sections 4 and 5 of this act are effective
+10 immediately upon completion of all acts necessary for a
+11 bill to become law as provided by Article 4, Section 8 of
+12 the Wyoming Constitution.
+13
+14 (END)
+10 [Bill Number]

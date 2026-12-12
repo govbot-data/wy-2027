@@ -1,0 +1,58 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0216
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Modified netback-rate of return.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to mine product taxes; revising the
+2 definition of rate of return for purposes of using the
+3 modified netback valuation method to determine the fair
+4 market value of natural gas; and providing for an effective
+5 date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 39-14-201(a)(xxxiii)(intro) is
+10 amended to read:
+11
+12 39-14-201. Definitions.
+13
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0216
+Working Draft
+0.3
+1 (a) As used in this article:
+2
+3 (xxxiii) For the purposes of W.S.
+4 39-14-203(b)(vi)(E), "rate of return" means the weighted
+5 average cost of capital (hereafter referred to as the
+6 "capitalization rate") as calculated under this paragraph
+7 for the ten (10) largest not less than five (5) natural gas
+8 producers in this state that produced not less than ten
+9 million (10,000,000) thousand cubic feet of natural gas on
+10 a production volume basis during the preceding production
+11 year for which the appropriate data is publicly available
+12 (hereafter referred to as the "representative companies")
+13 as determined by the department of revenue. The following
+14 shall apply:
+15
+16 Section 2. This act is effective July 1, 2027.
+17
+18 (END)
+2 [Bill Number]

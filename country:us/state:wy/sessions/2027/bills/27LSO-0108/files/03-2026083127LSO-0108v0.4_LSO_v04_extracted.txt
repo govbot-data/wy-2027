@@ -1,0 +1,98 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0108
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Homeowner property tax exemption.
+Sponsored by: Joint Revenue Interim Committee
+A BILL
+for
+1 AN ACT relating to taxation; establishing a limitation on
+2 the homeowner tax exemption; specifying applicability; and
+3 providing for an effective date.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 39-11-105(a)(xlvi) by creating a new
+8 subparagraph (D) is amended to read:
+9
+10 39-11-105. Exemptions.
+11
+12 (a) The following property is exempt from property
+13 taxation:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0108
+Working Draft
+0.4
+1
+2 (xlvi) A portion of a single family residential
+3 structure and the associated improved land as a homeowner
+4 tax exemption as provided in this paragraph. The following
+5 shall apply to this exemption:
+6
+7 (D) On and after the date the secretary of
+8 state certifies to the department of revenue that the
+9 voters have approved an initiative implementing a
+10 homeowner's property tax exemption and the exemption under
+11 the initiative is enacted into law, an owner who qualifies
+12 and applies for an exemption under this paragraph shall not
+13 qualify for the exemption made available under the
+14 initiative.
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19 The Committee requested two alternatives for the
+20 interaction between the existing 25% homeowner's exemption
+21 and the property tax exemption initiative that is on the
+22 ballot.
+23
+24 The language above would make clear that a person could not
+25 qualify for both exemptions. Below is alternative language
+26 that would effectively repeal the exemption:
+27
+28 (D) If the secretary of state certifies to
+29 the department of revenue that the voters have approved an
+30 initiative implementing a homeowner's property tax
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0108
+Working Draft
+0.4
+1 exemption and the exemption under the initiative is enacted
+2 into law, no exemption shall be granted under this
+3 paragraph for the tax year beginning January 1, 2027 and
+4 thereafter.
+5
+6 Note: The results of the election will be known at the time
+7 of the 2027 session. If the initiative is approved at the
+8 election, another alternative would be to simply repeal the
+9 existing exemption without the need for the contingent
+10 language above.
+11
+12 ***********************************************************
+13 *******************
+14
+15 Section 2. This act shall first apply to the tax year
+16 beginning January 1, 2027.
+17
+18 Section 3. This act is effective immediately upon
+19 completion of all acts necessary for a bill to become law
+20 as provided by Article 4, Section 8 of the Wyoming
+21 Constitution.
+22
+23 (END)
+3 [Bill Number]

@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0153
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Livestock pregnancy determinations by non-veterinarians.
+Sponsored by: Joint Agriculture, State and Public Lands &
+Water Resources Interim Committee
+A BILL
+for
+1 AN ACT relating to professions and occupations; providing
+2 an exception to the Wyoming Veterinary Medical Practice Act
+3 that authorizes non-veterinarians to perform pregnancy
+4 determinations on cattle and sheep; and providing for an
+5 effective date.
+6
+7 Be It Enacted by the Legislature of the State of Wyoming:
+8
+9 Section 1. W.S. 33-30-203(a)(intro) and by creating a
+10 new paragraph (xiv) is amended to read:
+11
+12 33-30-203. License required; exceptions.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0153
+Working Draft
+0.4
+1
+2 (a) Except as otherwise provided by this section, no
+3 person may practice veterinary medicine in the state who is
+4 not a licensed veterinarian or the holder of a valid
+5 temporary permit issued by the board. This act shall not be
+6 construed to prohibit:
+7
+8 (xiv) Any person from performing pregnancy
+9 determinations on cattle and sheep.
+10
+11 ***********************************************************
+12 *******************
+13 STAFF COMMENT
+14
+15 This bill draft does not provide any educational,
+16 professional fitness, examination, certification or
+17 licensure requirements for non-veterinarians to perform
+18 pregnancy determinations on livestock. The Committee may
+19 wish to consider authorizing the Board of Veterinary
+20 Medicine, or a different agency or board of the Committee’s
+21 choosing, to have some sort of approval process for non-
+22 veterinarians to conduct these determinations or allow for
+23 the promulgation of rules regarding this practice. It
+24 should also be noted that many other exceptions in this
+25 subsection state "Any person approved by the board…",
+26 indicating that the Board of Veterinary Medicine has
+27 approved various people to perform duties that would
+28 normally be performed by veterinarians.
+29
+30 ***********************************************************
+31 *******************
+32
+33 Section 2. This act is effective July 1, 2027.
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0153
+Working Draft
+0.4
+1
+2 (END)
+3 [Bill Number]

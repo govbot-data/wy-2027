@@ -1,0 +1,336 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Energy transmission loan program.
+Sponsored by: Joint Minerals, Business & Economic
+Development Interim Committee
+A BILL
+for
+1 AN ACT relating to public utilities; creating the energy
+2 transmission loan program; specifying eligibility and
+3 requirements for the energy transmission loan program;
+4 specifying terms, conditions and obligations for energy
+5 transmission loans; specifying duties; requiring reports;
+6 authorizing funds for borrowing purposes as specified;
+7 providing definitions; requiring rulemaking; and providing
+8 for effective dates.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 ***********************************************************
+13 *******************
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1 STAFF COMMENT
+2
+3 This bill draft is based on another loan program that the
+4 Legislature enacted, simply to provide a format for this
+5 bill draft. The percentages and amounts included in this
+6 bill draft are only included as placeholders.
+7
+8 The Committee will need to make several decisions about
+9 this bill draft and the energy transmission loan program,
+10 including: (1) the agency to administer the program; (2)
+11 the amount of funding available for loans and the source of
+12 that funding; (3) entities eligible for loans under this
+13 program; (4) terms, conditions, and rates for energy
+14 transmission loans; and (5) eligible uses of loan funds
+15 (i.e., new construction only, or maintenance on existing
+16 infrastructure).
+17
+18 For reference, the statutes authorizing the Wyoming Energy
+19 Authority to provide financing for energy-related projects
+20 are included as a separate document in the meeting
+21 materials.
+22
+23 ***********************************************************
+24 *******************
+25
+26 Section 1. W.S. 37-19-101 through 37-19-103 are
+27 created to read:
+28
+29 CHAPTER 19
+30 ENERGY TRANSMISSION LOAN PROGRAM
+31
+32 37-19-101. Definitions.
+33
+34 (a) As used in this chapter:
+35
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1 (i) "Director" means the director of the office
+2 of state lands and investments;
+3
+4 (ii) "Energy transmission infrastructure" means
+5 any property or infrastructure that is used to transport or
+6 deliver electric energy, including but not limited to power
+7 lines, poles, towers, converters, transformers and
+8 substations. "Energy transmission infrastructure" shall not
+9 include any property or facility that generates
+10 electricity;
+11
+12 (iii) "Financial institution" means a bank or
+13 credit union having a place of business within this state
+14 and that is chartered under state or federal law;
+15
+16 (iv) "Office" means the office of state lands and
+17 investments;
+18
+19 (v) "Program" means the energy transmission loan
+20 program created by this chapter;
+21
+22 (vi) "Public utility" means any person, including
+23 cooperative electric utilities, that performs any of the
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1 functions specified in W.S. 37-1-101(a)(vi)(C), that is
+2 authorized to engage in business in Wyoming and that is
+3 primarily engaged in the generation, transmission or sale
+4 of electric energy. "Public utility" includes any electric
+5 utility owned or operated by a city or town.
+6
+7 37-19-102. Energy transmission loan program;
+8 eligibility; requirements.
+9
+10 (a) The energy transmission loan program is hereby
+11 created to provide loans to public utilities for energy
+12 transmission infrastructure.
+13
+14 (b) The office of state lands and investments shall
+15 administer the program in accordance with this chapter.
+16
+17 (c) The state loan and investment board shall:
+18
+19 (i) Promulgate any rules necessary to implement
+20 the program;
+21
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1 (ii) Establish a process by which financial
+2 institutions may register to administer and process energy
+3 transmission loans issued under the program;
+4
+5 (iii) Develop an application for energy
+6 transmission loans, including specifying the documentation
+7 required to apply, and provide applications to
+8 participating financial institutions for distribution;
+9
+10 (iv) Review all applications from public
+11 utilities and participating financial institutions to
+12 ensure that energy transmission loans are approved and made
+13 in accordance with this chapter;
+14
+15 (v) Oversee the disbursement and repayment of
+16 funds from energy transmission loans.
+17
+18 (d) Subject to available funding under W.S. 37-19-103,
+19 energy transmission loans shall be made and disbursed in
+20 accordance with all of the following:
+21
+22 (i) Applications for energy transmission loans
+23 shall be filed with a registered financial institution, or,
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1 if there is no registered financial institution, the
+2 office. In addition to all documents and materials that the
+3 office requires, the application shall include information
+4 on the energy transmission project for which the loan is
+5 sought and whether the project will create new transmission
+6 capacity or expand the transmission capacity of existing
+7 infrastructure;
+8
+9 (ii) Upon receipt of a complete application and
+10 all required documentation, the financial institution and
+11 the office shall review the application and documentation
+12 to determine whether the public utility qualifies for an
+13 energy transmission loan under this chapter. In determining
+14 whether a public utility's application qualifies for a loan
+15 under this chapter, the office may request the assistance
+16 of the public service commission, the Wyoming energy
+17 authority and any other governmental entity. Upon receiving
+18 a request for assistance under this paragraph, the public
+19 service commission, the Wyoming energy authority and any
+20 other applicable local or state governmental entity shall
+21 provide the requested assistance;
+22
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1 (iii) The financial institution and the director
+2 shall forward a recommendation to the state loan and
+3 investment board whether to approve or reject the loan and
+4 any terms or conditions that should be included for the
+5 loan;
+6
+7 (iv) Upon receipt of a recommendation from the
+8 director and the financial institution, the state loan and
+9 investment board shall review the recommendation and ensure
+10 that the applicant public utility qualifies for a loan
+11 under this chapter. Upon the board determining that an
+12 applicant qualifies for a loan under this chapter, the
+13 director may approve the application and, if approved,
+14 shall disburse funds available under W.S. 37-19-103 to the
+15 financial institution for disbursement to the public
+16 utility or, if requested by the public utility, if the
+17 financial institution is unable to accept the funds or if
+18 no financial institution is participating in the
+19 transaction, for disbursement directly to the public
+20 utility, and specify any terms and conditions that shall be
+21 included as part of the loan agreement. Loans qualifying
+22 for disbursement under this subsection shall not require
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1 further approval by the state loan and investment board
+2 beyond the requirements of this paragraph.
+3
+4 (e) Energy transmission loans issued under this
+5 chapter shall be used only for the following purposes:
+6
+7 (i) The construction of new energy transmission
+8 infrastructure in Wyoming;
+9
+10 (ii) The renovation, retrofitting or expansion of
+11 existing energy infrastructure in Wyoming, provided that
+12 the renovation, retrofit or expansion results in increased
+13 electric transmission capacity in Wyoming.
+14
+15 (f) Energy transmission loans issued under this
+16 chapter shall:
+17
+18 (i) Require an origination fee of two percent
+19 (2%) of the loan amount, to be distributed to the financial
+20 institution or, if no financial institution is involved in
+21 the transaction, the office, for processing the loan. The
+22 public utility shall pay the origination fee required under
+23 this paragraph. For purposes of this paragraph, the office
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1 may require an additional origination fee to be paid by the
+2 public utility if the additional fee is necessary to
+3 account for a decreased amount of investment earnings as a
+4 result of the energy transmission loan program;
+5
+6 (ii) Not exceed the aggregate amount specified in
+7 W.S. 37-19-103;
+8
+9 (iii) Not exceed fifty million dollars
+10 ($50,000,000.00) for each public utility applying under
+11 this chapter;
+12
+13 (iv) Be secured by the energy transmission
+14 infrastructure that is constructed, renovated, retrofitted
+15 or expanded using the proceeds of the loan. The director
+16 may require additional collateral or security if necessary
+17 to ensure that the public utility repays the loan in
+18 accordance with the terms and conditions of the loan; and
+19
+20 (v) Contain repayment terms, provided that:
+21
+22 (A) Full repayment shall occur not later
+23 than thirty (30) years after the issuance of the loan;
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1
+2 (B) Interest shall be charged on the loan at
+3 a rate that is not less than the rate of return earned on
+4 the legislative stabilization reserve account in the
+5 previous fiscal year or three percent (3%), whichever is
+6 greater.
+7
+8 (g) Each public utility receiving a loan under this
+9 chapter shall make repayments to the office. Upon receiving
+10 payments, the office shall deposit the funds received,
+11 including interest and any fees associated with the loan,
+12 to the legislative stabilization reserve account.
+13
+14 (h) Not later than October 1 of each year, the office
+15 shall annually review the program and report to the joint
+16 minerals, business and economic development interim
+17 committee on the loans made under the program, all
+18 outstanding loan commitments, repayments received and the
+19 amount remaining available for loans based on W.S. 37-19-
+20 103 and the loans issued under the program.
+21
+22 37-19-103. Energy transmission loans; funding
+23 authority; appropriations.
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1
+2 (a) The director, with approval from the governor, is
+3 authorized to borrow from the legislative stabilization
+4 reserve account up to two hundred million dollars
+5 ($200,000,000.00) as necessary to provide funding for loans
+6 meeting the requirements of this chapter. All loan
+7 repayments, including interest and fees, shall be deposited
+8 in the legislative stabilization reserve account.
+9
+10 (b) The director shall report to the joint
+11 appropriations committee, the joint minerals, business and
+12 economic development interim committee, the president of
+13 the senate and the speaker of the house immediately upon
+14 each exercise of the loan authority granted by this
+15 section.
+16
+17 Section 2. The office of state lands and investments
+18 shall promulgate all rules necessary to implement this act.
+19
+20 Section 3.
+21
+22 (a) Except as provided in subsection (b) of this
+23 section, this act is effective immediately upon completion
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0024
+Working Draft
+0.4
+1 of all acts necessary for a bill to become law as provided
+2 by Article 4, Section 8 of the Wyoming Constitution.
+3
+4 (b) Section 1 of this act is effective July 1, 2027.
+5
+6
+7 (END)
+12 [Bill Number]

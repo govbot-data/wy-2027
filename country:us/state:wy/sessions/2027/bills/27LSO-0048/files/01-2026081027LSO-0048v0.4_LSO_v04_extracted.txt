@@ -1,0 +1,102 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.4
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0048
+Working Draft
+0.4
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Parole eligibility determinations-amendments.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to criminal procedure; specifying how the
+2 determination of acts that render a person ineligible for
+3 parole may be made; and providing for an effective date.
+4
+5 Be It Enacted by the Legislature of the State of Wyoming:
+6
+7 Section 1. W.S. 7-13-402(b)(intro) is amended to read:
+8
+9 7-13-402. General powers and duties of board;
+10 eligibility for parole; immunity.
+11
+12 (b) A prisoner is not eligible for parole on a
+13 sentence if, while serving that sentence, he has been
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0048
+Working Draft
+0.4
+1 convicted in the district court or found by a final
+2 determination of the Wyoming department of corrections
+3 administrative hearing process of having:
+4
+5 (i) Made an assault with a deadly weapon upon
+6 any officer, employee or inmate of any institution; or
+7
+8 ***********************************************************
+9 *******************
+10 STAFF COMMENT
+11
+12 The Board of Parole has suggested the following change to
+13 paragraph (i) above:
+14
+15 (i) Made an Committed aggravated assault with a
+16 deadly weapon and battery as provided in W.S. 6-2-502 upon
+17 any officer, employee or inmate of any institution; or
+18
+19 For reference, the language of W.S. 6-2-502 is included
+20 here:
+21
+22 6-2-502. Aggravated assault and battery; female
+23 genital mutilation; penalty.
+24
+25 (a) A person is guilty of aggravated assault and
+26 battery if he engages in any of the following:
+27
+28 (i) Causes or attempts to cause serious bodily
+29 injury to another intentionally, knowingly or recklessly
+30 under circumstances manifesting extreme indifference to the
+31 value of human life;
+32
+33 (ii) Attempts to cause, or intentionally or
+34 knowingly causes bodily injury to another with a deadly
+35 weapon;
+36
+37 (iii) Threatens to use a drawn deadly weapon on
+38 another unless reasonably necessary in defense of his
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0048
+Working Draft
+0.4
+1 person, property or abode or to prevent serious bodily
+2 injury to another;
+3
+4 (iv) Intentionally, knowingly or recklessly
+5 causes bodily injury to a woman whom he knows is pregnant;
+6
+7 (v) Intentionally, knowingly or recklessly
+8 causes female genital mutilation to be performed on a
+9 person who has not attained the age of eighteen (18) years.
+10
+11 ***********************************************************
+12 *******************
+13
+14 (ii) Escaped, attempted to escape or assisted
+15 others to escape from any institution.
+16
+17 Section 2. This act is effective July 1, 2027.
+18
+19 (END)
+3 [Bill Number]
