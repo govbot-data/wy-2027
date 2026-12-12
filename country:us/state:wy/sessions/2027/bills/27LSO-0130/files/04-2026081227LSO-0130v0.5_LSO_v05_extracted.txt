@@ -1,0 +1,72 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0130
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+K-12 physical education requirements.
+Sponsored by: Joint Education Interim Committee
+A BILL
+for
+1 AN ACT relating to K-12 physical education requirements;
+2 requiring the state board of education to establish minimum
+3 instructional time requirements for physical education;
+4 requiring school districts to adopt a policy prohibiting
+5 removal of students from physical education for
+6 disciplinary purposes; and providing for an effective date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 21-2-304(b)(xviii) and 21-3-110(a) by
+11 creating a new paragraph (xlvii) are amended to read:
+12
+13 21-2-304. Duties of the state board of education.
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0130
+Working Draft
+0.5
+1
+2 (b) In addition to subsection (a) of this section and
+3 any other duties assigned to it by law, the state board
+4 shall:
+5
+6 (xviii) Not later than July 1, 2027, adopt a
+7 model policy that school districts may utilize establishing
+8 minimum instructional time requirements for student
+9 participation in physical education courses.
+10
+11 21-3-110. Duties of boards of trustees.
+12
+13 (a) The board of trustees in each school district
+14 shall:
+15
+16 (xlvii) Not later than July 1, 2027, adopt a
+17 policy prohibiting the removal of a student from physical
+18 education courses for disciplinary purposes, except when the
+19 disciplinary action is directly related to the student’s
+20 conduct in a physical education course.
+21
+22 Section 2. This act is effective immediately upon
+23 completion of all acts necessary for a bill to become law
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0130
+Working Draft
+0.5
+1 as provided by Article 4, Section 8 of the Wyoming
+2 Constitution.
+3
+4 (END)
+3 [Bill Number]

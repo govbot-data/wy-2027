@@ -1,0 +1,395 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Wyoming interstate study and safe highways investment act.
+Sponsored by: Joint Transportation, Highways & Military
+Affairs Interim Committee
+A BILL
+for
+1 AN ACT relating to highways; creating the interstate
+2 highways traffic study task force; specifying members and
+3 duties of the task force; providing a termination date for
+4 the task force; requiring reports; providing for the
+5 construction, improvement and maintenance of highways as
+6 specified; authorizing the investment of state funds in
+7 transportation loans; providing a funding guarantee by
+8 modifying the distribution of revenues; providing
+9 appropriations; providing for the transfer of funds; and
+10 providing for an effective date.
+11
+12 Be It Enacted by the Legislature of the State of Wyoming:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1
+2 Section 1. W.S. 9-4-227 is created to read:
+3
+4 9-4-227. Strategic investments and projects account
+5 highway construction loans; maximum amount; repayment.
+6
+7 (a) The state treasurer shall be authorized to invest
+8 not more than two hundred fifty million dollars
+9 ($250,000,000.00) from the permanent Wyoming mineral trust
+10 fund at any one (1) time to provide loans to the Wyoming
+11 department of transportation for purposes of funding the
+12 construction, improvement and maintenance of highway
+13 projects approved by the transportation commission. The
+14 authority to invest funds under this subsection shall
+15 remain in effect and shall not lapse. The total amount
+16 invested under this subsection shall not exceed two hundred
+17 fifty million dollars ($250,000,000.00) in outstanding
+18 loans to the department of transportation at any one (1)
+19 time.
+20
+21 (b) The interest rates on the loans authorized under
+22 subsection (a) of this section shall be at a fixed interest
+23 rate determined by the state treasurer to be reasonably
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 commensurate with the rates of return of the asset class
+2 for which the monies would be otherwise invested but shall
+3 not exceed two and one-half percent (2.5%). The amounts
+4 invested in loans under subsection (a) of this section
+5 shall be repaid as provided by subsection (e) of this
+6 section and upon repayment, shall be available for
+7 investment or reinvestment under subsection (a) of this
+8 section.
+9
+10 (c) Amounts invested in loans under subsection (a) of
+11 this section shall be public purpose investments for
+12 purposes of the Wyoming constitution and W.S. 9-4-715(n).
+13
+14 (d) In addition to the amounts invested in loans
+15 specified in subsection (a) of this section, the
+16 transportation commission shall direct any available
+17 federal funds to the construction, improvement and
+18 maintenance of highway projects approved by the
+19 transportation commission.
+20
+21 (e) Beginning on October 15, 2028 and on each October
+22 15 thereafter until all loans issued under this section are
+23 repaid, the state auditor shall transfer funds in the
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 amount specified in this subsection from any unexpended,
+2 unobligated funds within the strategic investments and
+3 projects account to the permanent Wyoming mineral trust
+4 fund. The transfer required under this subsection shall be
+5 in accordance with all of the following:
+6
+7 (i) The amount transferred in any one (1) fiscal
+8 year under this subsection shall be the lesser of fifty
+9 million dollars ($50,000,000.00), the amount remaining to
+10 be repaid on all loans issued under this section, including
+11 interest on the amount of outstanding loans as determined
+12 by the state treasurer or the unobligated, unencumbered
+13 balance of the strategic investments and projects account;
+14
+15 (ii) In addition to the amount transferred under
+16 paragraph (i) of this subsection, if the amount remaining
+17 to be repaid on all loans issued under this section
+18 including interest on the amount of outstanding loans as
+19 determined by the state treasurer is more than the amount
+20 transferred from the strategic investments and projects
+21 account under paragraph (i) of this subsection, the state
+22 auditor shall transfer an amount equal to the difference
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 from the legislative stabilization reserve account to the
+2 permanent Wyoming mineral trust fund;
+3
+4 (iii) The state auditor shall cease transferring
+5 funds under this subsection when all loan amounts and
+6 interest are repaid.
+7
+8 Section 2. W.S. 9-4-715(n)(intro) is amended to read:
+9
+10 9-4-715. Permissible investments.
+11
+12 (n) The state treasurer shall not invest state funds
+13 for a specific public purpose authorized or directed by the
+14 legislature in excess of a total of one billion dollars
+15 ($1,000,000,000.00), excluding investments made pursuant to
+16 W.S. 37-5-406 or 37-5-605. By November 1 of each calendar
+17 year, the state treasurer, in consultation with the board,
+18 the Wyoming water development office, the Wyoming business
+19 council, the Wyoming department of transportation and the
+20 office of state lands and investments, shall provide a
+21 report to the select committee on capital financing and
+22 investments and the investment funds committee on all state
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 funds invested for a specific public purpose authorized or
+2 directed by the legislature. The report shall include:
+3
+4 Section 3.
+5
+6 (a) There is created the interstate highways traffic
+7 study task force to consist of the following members:
+8
+9 (i) Six (6) members of the legislature as
+10 follows:
+11
+12 (A) Three (3) members of the Wyoming house
+13 of representatives, appointed by the speaker of the house.
+14 The speaker of the house shall designate one (1) of the
+15 members appointed under this subparagraph to be co-chairman
+16 of the task force;
+17
+18 (B) Three (3) members of the Wyoming
+19 senate, appointed by the president of the senate. The
+20 president of the senate shall designate one (1) of the
+21 members appointed under this subparagraph to be co-chairman
+22 of the task force.
+23
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 (ii) Three (3) members of the Wyoming state
+2 government, as follows:
+3
+4 (A) The governor or the governor's
+5 designee;
+6
+7 (B) The director of the department of
+8 transportation or the director's designee;
+9
+10 (C) The executive director of the office of
+11 tourism or the executive director's designee.
+12
+13 ***********************************************************
+14 *******************
+15 STAFF COMMENT
+16 The Committee may wish to consider whether to include the
+17 Director of the Wyoming Game and Fish Department or the
+18 Director's designee as a member of this task force to
+19 provide input regarding Interstate 80 and wildlife
+20 crossings.
+21 ***********************************************************
+22 *******************
+23
+24 (iii) Six (6) members of the public appointed by
+25 the governor, which shall include members who each
+26 represent at least one (1) of the following:
+27
+28 (A) The trucking industry;
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1
+2 (B) Wyoming local governments;
+3
+4 (C) The mining industry;
+5
+6 (D) The agriculture industry;
+7
+8 (E) The construction industry;
+9
+10 (F) The railroad industry.
+11
+12 ***********************************************************
+13 *******************
+14 STAFF COMMENT
+15 As currently drafted, the members of the public appointed
+16 by the Governor are not required to be Wyoming residents.
+17 The Committee may wish to consider whether to specify that
+18 these members must be Wyoming residents.
+19 ***********************************************************
+20 *******************
+21
+22 (b) The task force shall:
+23
+24 (i) Study traffic and conditions on Wyoming's
+25 interstate highways, focusing specifically on Interstate
+26 80;
+27
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 ***********************************************************
+2 *******************
+3 STAFF COMMENT
+4 The Committee may wish to consider whether to amend the
+5 scope of the Task Force, including which highways to study.
+6 ***********************************************************
+7 *******************
+8
+9 (ii) Study and consider methods for reducing
+10 traffic and highway deterioration on Wyoming's interstate
+11 highways, focusing specifically on Interstate 80,
+12 including:
+13
+14 (A) Methods that use the railroad to
+15 transport commercial motor vehicles across areas served by
+16 interstate highways and that require commercial motor
+17 vehicles to pay a fee for the transportation;
+18
+19 (B) Methods that create additional lanes on
+20 interstate highways.
+21
+22 (iii) Study and explore funding strategies for
+23 the methods considered under paragraph (ii) of this
+24 subsection;
+25
+9 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 (iv) Not later than July 1, 2028, report to the
+2 governor, management council and the joint transportation,
+3 highways and military affairs interim committee on the work
+4 of the task force, including any recommendations for
+5 legislation for consideration by an appropriate legislative
+6 committee.
+7
+8 ***********************************************************
+9 *******************
+10 STAFF COMMENT
+11 The Committee may wish to consider whether to amend the
+12 reporting date. As currently drafted, the task force would
+13 take effect upon enactment (February / March 2027) and
+14 terminate on December 31, 2028. The Task Force would be
+15 required to submit any legislative recommendations by July
+16 1, 2028. The July 1, 2028 reporting date would allow
+17 sufficient time for any recommended legislation to be
+18 drafted, considered, and sponsored by the appropriate
+19 legislative committee before the 2029 General Session.
+20 However, this timeline would provide the Task Force with
+21 approximately 1.5 interim periods, rather than 2 full
+22 interim periods to complete its work and develop
+23 recommendations. Extending the reporting date would provide
+24 additional time for the Task Force's work but may reduce
+25 the opportunity for legislative recommendations to be
+26 considered before and during the 2029 General Session.
+27 ***********************************************************
+28 *******************
+29
+30 (c) The task force shall be staffed by the
+31 legislative service office.
+32
+10 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 (d) The legislative members of the task force shall
+2 receive salary, per diem and travel expenses in the manner
+3 and amount prescribed by W.S. 28-5-101. Task force members
+4 who are state employees or government officials shall be
+5 considered to be acting within the scope of regular
+6 employment or their scope of office when conducting the
+7 official business of the task force and shall receive their
+8 regular pay without additional compensation, except that
+9 those members shall receive mileage and per diem as
+10 provided for other members of the task force under this
+11 subsection if they are not reimbursed by their office or
+12 employer. Task force members who are not state employees
+13 shall receive per diem and mileage in the amount provided
+14 for members of the legislature under W.S. 28-5-101.
+15
+16 (e) The task force shall terminate December 31, 2028.
+17
+18 ***********************************************************
+19 *******************
+20 STAFF COMMENT
+21 The Committee may wish to consider whether to specify
+22 requirements governing Task Force meetings, including when
+23 the meetings must begin and the minimum number of meetings
+24 the Task Force must hold.
+25 ***********************************************************
+26 *******************
+27
+11 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 Section 4.
+2
+3 (a) There is appropriated twenty-five thousand
+4 dollars ($25,000.00) from the general fund to the
+5 legislative service office for purposes of providing
+6 salary, mileage and per diem to the legislative members of
+7 the task force appointed under section 3(a)(i) of this act
+8 and for other expenses of the task force. This
+9 appropriation shall be for the period beginning with the
+10 effective date of this act and ending June 30, 2029. This
+11 appropriation shall not be transferred or expended for any
+12 other purpose and any unexpended, unobligated funds
+13 remaining from this appropriation shall revert as provided
+14 by law on June 30, 2029.
+15
+16 (b) There is appropriated twenty-five thousand
+17 dollars ($25,000.00) from the general fund to the office of
+18 the governor for purposes of providing mileage and per diem
+19 to the members of the task force appointed under section
+20 3(a)(iii) of this act and for providing mileage and per
+21 diem for members of the task force appointed under section
+22 3(a)(ii) of this act, subject to section 3(d) of this act.
+23 This appropriation shall be for the period beginning with
+12 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.5
+1 the effective date of this act and ending June 30, 2029.
+2 This appropriation shall not be transferred or expended for
+3 any other purpose and any unexpended, unobligated funds
+4 remaining from this appropriation shall revert as provided
+5 by law on June 30, 2029.
+6
+7 ***********************************************************
+8 *******************
+9 STAFF COMMENT
+10 The Committee may wish to consider whether to amend the
+11 appropriation amount in this section for the task force.
+12 $25,000 for legislative members and $25,000 for non-
+13 legislative members for a two year task force may not
+14 result in funds being available for a sufficient number of
+15 meeting days.
+16 ***********************************************************
+17 *******************
+18
+19 Section 5. This act is effective immediately upon
+20 completion of all acts necessary for a bill to become law
+21 as provided by Article 4, Section 8 of the Wyoming
+22 Constitution.
+23
+24 (END)
+25
+13 [Bill Number]

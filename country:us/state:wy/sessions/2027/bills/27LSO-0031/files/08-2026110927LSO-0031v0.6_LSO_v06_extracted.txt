@@ -1,0 +1,168 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.6
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0031
+Working Draft
+0.6
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Firefighter survivor pension benefits-amendments.
+Sponsored by: Joint Transportation, Highways & Military
+Affairs Interim Committee
+A BILL
+for
+1 AN ACT relating to retirement; amending death benefits for
+2 firefighter members in the guard firefighter pension plan
+3 and the Firemen's Pension Account Reform Act of 1981;
+4 providing a survivor's pension to eligible surviving
+5 spouses and dependent children for firefighter members in
+6 the guard firefighter pension plan; providing definitions;
+7 repealing a marriage requirement for a surviving spouse to
+8 qualify for a survivor's pension under the Firemen's
+9 Pension Account Reform Act of 1981; specifying
+10 applicability; and providing for an effective date.
+11
+12 Be It Enacted by the Legislature of the State of Wyoming:
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0031
+Working Draft
+0.6
+1
+2 Section 1. W.S. 9-3-431 by creating a new subsection
+3 (j) is amended to read:
+4
+5 9-3-431. Firefighter members; contributions; benefit
+6 eligibility; service and disability retirement benefits;
+7 death benefits; termination of benefits upon failure to
+8 make timely contribution payments.
+9
+10 (j) In lieu of the death benefit provided under W.S.
+11 9-3-421, any eligible surviving spouse or dependent
+12 children of a firefighter member who dies from any cause
+13 while in service before retirement shall be entitled to a
+14 survivor's pension in accordance with the following:
+15
+16 ***********************************************************
+17 *******************
+18 STAFF COMMENT
+19 The Committee may wish to consider whether the phrase "from
+20 any cause" should be retained or narrowed. The phrase is
+21 the same language used for survivor benefits under the
+22 Firefighter B pension plan in W.S. 15-5-406. The phrase may
+23 be interpreted broadly to include deaths resulting from
+24 natural causes, off-duty accidents, intentional self-harm,
+25 drug or alcohol-related causes, and criminal acts or
+26 violence.
+27 ***********************************************************
+28 *******************
+29
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0031
+Working Draft
+0.6
+1 (i) The monthly survivor's pension payable to a
+2 firefighter member's eligible surviving spouse or, if there
+3 is no eligible surviving spouse, then to the firefighter's
+4 eligible surviving dependent children, divided equally
+5 among all eligible dependent children, shall be equal to
+6 the greater of:
+7
+8 (A) Fifty percent (50%) of the firefighter
+9 member's final average salary; or
+10
+11 (B) The account based on service credit
+12 accrued to the date of the firefighter member's death.
+13
+14 (ii) A survivor's pension shall begin the month
+15 following the month in which the firefighter member dies.
+16 If the pension is payable to a surviving spouse who
+17 subsequently dies, it is then payable in the following
+18 month to any dependent children. In the absence of any
+19 dependent children, the survivor's pension shall cease the
+20 month in which the surviving spouse dies;
+21
+22 (iii) Upon the death of the last eligible person
+23 receiving a survivor's pension under this subsection, there
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0031
+Working Draft
+0.6
+1 shall be paid to any other designated beneficiary or in the
+2 absence of a designated beneficiary, to the estate of the
+3 firefighter member, a lump sum equal to the remainder of
+4 the firefighter member's account that may exist at the time
+5 of the firefighter member's death;
+6
+7 (iv) In the absence of a person eligible to
+8 receive a survivor's pension under this subsection, death
+9 benefits shall be paid in accordance with W.S. 9-3-421;
+10
+11 (v) For purposes of this subsection:
+12
+13 (A) "Dependent child" means a person who is
+14 unmarried and:
+15
+16 (I) Is less than eighteen (18) years of
+17 age;
+18
+19 (II) Is at least eighteen (18) years of
+20 age but less than twenty-three (23) years of age and is
+21 attending school on a full-time basis; or
+22
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0031
+Working Draft
+0.6
+1 (III) Is eighteen (18) years of age or
+2 older and is permanently disabled as the result of a
+3 disability that began before the person attained age
+4 eighteen (18).
+5
+6 (B) "Final average salary" means one thirty-
+7 sixth (1/36) of the salary paid to an employee during any
+8 period of thirty-six (36) consecutive months in the
+9 employee's years of service credit in which the employee's
+10 salary was highest.
+11
+12 Section 2. W.S. 15-5-412(b) is repealed.
+13
+14 ***********************************************************
+15 *******************
+16 STAFF COMMENT
+17 The repealed provision is provided below for the
+18 Committee's reference:
+19
+20 15-5-412. Amount of survivor's pension.
+21
+22 (b) If the primary survivor is the surviving spouse,
+23 that person shall have been married to the deceased member
+24 for at least one (1) year before the date of death, unless
+25 the death was the result of an accident.
+26 ***********************************************************
+27 *******************
+28
+29 Section 3. This act shall apply to firefighter members
+30 whose deaths occur on and after July 1, 2027.
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0031
+Working Draft
+0.6
+1
+2 Section 4. This act is effective July 1, 2027.
+3
+4 (END)
+6 [Bill Number]

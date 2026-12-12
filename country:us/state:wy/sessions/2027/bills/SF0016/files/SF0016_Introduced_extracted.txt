@@ -1,0 +1,73 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0117
+SENATE FILE NO. SF0016
+Maximum probation period for misdemeanor offenses.
+Sponsored by: Joint Judiciary Interim Committee
+A BILL
+for
+1 AN ACT relating to criminal procedure; amending the maximum
+2 length of terms of probation for misdemeanor offenses;
+3 making conforming amendments; and providing for an
+4 effective date.
+5
+6 Be It Enacted by the Legislature of the State of Wyoming:
+7
+8 Section 1. W.S. 7-13-302(b) and by creating a new
+9 subsection (c) and 7-13-305(a)(intro) are amended to read:
+10
+11 7-13-302. Placing person convicted on probation;
+12 suspension of imposition or execution of sentence;
+13 imposition of fine; maximum length of probation term.
+14
+15 (b) Unless otherwise authorized by law and except as
+16 provided in subsection (c) of this section, no term of
+1 SF0016
+
+2027 STATE OF WYOMING 27LSO-0117
+1 probation imposed shall exceed the maximum term of
+2 imprisonment allowed by law. Any term of probation imposed
+3 under this section for a felony offense shall in no case
+4 exceed thirty-six (36) months, except that the judge may
+5 impose a term of probation that is not greater than the
+6 maximum term of imprisonment authorized by law for the
+7 offense for good cause shown upon the record and after
+8 considering public safety, rehabilitation, deterrence and
+9 any other goals of sentencing.
+10
+11 (c) Unless otherwise expressly provided by statute, a
+12 court may impose a term of probation for a misdemeanor
+13 offense for a period not to exceed one (1) year.
+14
+15 7-13-305. Determination, continuance or extension;
+16 revocation proceedings.
+17
+18 (a) The period of probation or suspension of sentence
+19 under W.S. 7-13-302 shall be determined by the court and
+20 may be reduced, continued or extended. Any term of
+21 probation including any continuations or extensions shall
+22 not exceed the maximum term of probation authorized under
+23 W.S. 7-13-302(b) or (c), except that the judge may impose a
+2 SF0016
+
+2027 STATE OF WYOMING 27LSO-0117
+1 term of probation that is not greater than the maximum term
+2 of imprisonment authorized by law for the offense for good
+3 cause shown upon the record and after considering public
+4 safety, rehabilitation, deterrence and any other goals of
+5 sentencing. In determining the period of probation or a
+6 modification of an existing probation, the court may
+7 consider, but is not limited to the following factors:
+8
+9 Section 2. This act is effective July 1, 2027.
+10
+11 (END)
+3 SF0016

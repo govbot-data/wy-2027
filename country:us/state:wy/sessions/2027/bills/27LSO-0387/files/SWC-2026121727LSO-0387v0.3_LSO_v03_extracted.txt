@@ -1,0 +1,267 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.3
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0387
+Working Draft
+0.3
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Omnibus water bill-planning.
+Sponsored by: Select Water Committee
+A BILL
+for
+1 AN ACT relating to water development projects; authorizing
+2 specified level I and level II studies; providing
+3 appropriations; requiring reports; providing for the
+4 reversion of unexpended funds; authorizing unobligated
+5 funds to be used to complete other designated projects as
+6 specified; extending an existing Level II study; providing
+7 for groundwater study funding; and providing for an
+8 effective date.
+9
+10 Be It Enacted by the Legislature of the State of Wyoming:
+11
+12 [2027-2028 WATER PROGRAM]
+13 [AUTHORIZED LEVEL I AND LEVEL II STUDIES]
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0387
+Working Draft
+0.3
+1
+2 Section 1. LEVEL I RECONNAISSANCE STUDIES – NEW
+3 DEVELOPMENT. The following sums of money are appropriated
+4 from water development account I, as created by W.S. 41-2-
+5 124(a)(i), to the water development commission to be
+6 expended to conduct the following reconnaissance studies as
+7 defined in W.S. 41-2-114(a)(i). Funds appropriated under
+8 this section for a particular project that are in excess of
+9 the actual amount necessary to complete the study may,
+10 subject to the review and recommendation of the select
+11 water committee, be expended by the commission to complete
+12 the reconnaissance study for any other project listed in
+13 this section. Appropriated funds not expended or obligated
+14 prior to July 1, 2030 shall revert to water development
+15 account I. The commission shall submit a report to the
+16 legislature on each of the following studies prior to the
+17 2029 legislative session:
+18
+19 [LEVEL I RECONNAISSANCE STUDIES - NEW DEVELOPMENT]
+20 PROJECT LOCATION APPROPRIATION
+21
+22 Central Campbell County ISD
+23 Water Master Plan Campbell County $203,000
+24 UW Water Research Program Statewide $ TBD
+25 Wamsutter Water Master Plan Sweetwater County $209,000
+26 Total appropriation for Section 1 $ TBD
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0387
+Working Draft
+0.3
+1
+2 Section 2. LEVEL II FEASIBILITY STUDIES – NEW
+3 DEVELOPMENT. The following sums of money are appropriated
+4 from water development account I, as created by W.S. 41-2-
+5 124(a)(i), to the water development commission to be
+6 expended to conduct the following feasibility studies as
+7 defined in W.S. 41-2-114(a)(ii). Funds appropriated under
+8 this section for a particular project that are in excess of
+9 the actual amount necessary to complete the study may,
+10 subject to the review and recommendation of the select
+11 water committee, be expended by the commission to complete
+12 the feasibility study for any other project listed in this
+13 section. Appropriated funds not expended or obligated prior
+14 to July 1, 2030 shall revert to water development account
+15 I. The commission shall submit a report to the legislature
+16 on each of the following studies prior to the 2029
+17 legislative session:
+18
+19 [LEVEL II FEASIBILITY STUDIES - NEW DEVELOPMENT]
+20 PROJECT LOCATION APPROPRIATION
+21
+22 Douglas Water Source 2027 Converse County $270,000
+23 Hudson Regional
+24 Supply Evaluation Fremont County $211,000
+25 Lake DeSmet Water Supply Johnson, Sheridan Counties $854,000
+26 Total appropriation for Section 2 $1,335,000
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0387
+Working Draft
+0.3
+1
+2 Section 3. LEVEL I RECONNAISSANCE STUDIES –
+3 REHABILITATION. The following sums of money are
+4 appropriated from water development account II, as created
+5 by W.S. 41-2-124(a)(ii), to the water development
+6 commission to be expended to conduct the following
+7 reconnaissance studies as defined in W.S. 41-2-114(a)(i).
+8 Funds appropriated under this section for a particular
+9 project that are in excess of the actual amount necessary
+10 to complete the study may, subject to the review and
+11 recommendation of the select water committee, be expended
+12 by the commission to complete the reconnaissance study for
+13 any other project listed in this section. Appropriated
+14 funds not expended or obligated prior to July 1, 2030 shall
+15 revert to water development account II. The commission
+16 shall submit a report to the legislature on each of the
+17 following studies prior to the 2029 legislative session.
+18
+19 [LEVEL I RECONNAISSANCE STUDIES - REHABILITATION]
+20 PROJECT LOCATION APPROPRIATION
+21
+22 LeClair Irrigation District
+23 Master Plan Fremont County $302,000
+24 Riverton Valley Irrigation
+25 District Master Plan Fremont County $272,000
+26 Total appropriation for Section 3 $574,000
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0387
+Working Draft
+0.3
+1
+2 Section 4. LEVEL II FEASIBILITY STUDIES –
+3 REHABILITATION. The following sums of money are
+4 appropriated from water development account II, as created
+5 by W.S. 41-2-124(a)(ii), to the water development
+6 commission to be expended to conduct the following
+7 feasibility studies as defined in W.S. 41-2-114(a)(ii).
+8 Funds appropriated under this section for a particular
+9 project that are in excess of the actual amount necessary
+10 to complete the study may, subject to the review and
+11 recommendation of the select water committee, be expended
+12 by the commission to complete the feasibility study for any
+13 other project listed in this section. Appropriated funds
+14 not expended or obligated prior to July 1, 2030 shall
+15 revert to water development account II. The commission
+16 shall submit a report to the legislature on each of the
+17 following studies prior to the 2029 legislative session.
+18
+19 [LEVEL II FEASIBILITY STUDIES - REHABILITATION]
+20 PROJECT LOCATION APPROPRIATION
+21
+22 Goshen ID Whalen Dam and
+23 Upper Fort Laramie Canal
+24 Infrastructure Study Goshen County $360,000
+25 Total appropriation for Section 4 $360,000
+26
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0387
+Working Draft
+0.3
+1 Section 5. 2017 Wyoming Session Laws, Chapter 65,
+2 Section 5, as amended by 2022 Wyoming Session Laws, Chapter
+3 84, Section 6 is amended to read:
+4
+5 Section 5.
+6
+7 LEVEL II FEASIBILITY STUDIES – DAMS AND RESERVOIRS.
+8
+9 (a) The following sums of money are
+10 appropriated from water development account III,
+11 as created by W.S. 41-2-124(a)(iii), to the water
+12 development commission to be expended to conduct
+13 the following feasibility studies as defined in
+14 W.S. 41-2-114. Funds appropriated under this
+15 section for a particular project that are in
+16 excess of the actual amount necessary to complete
+17 the study may, subject to the review of the
+18 select water committee, be expended by the
+19 commission to complete any other feasibility
+20 study listed in this section. Except as provided
+21 in subsection (b), appropriated funds not
+22 obligated prior to July 1, 2022 shall revert to
+23 water development account III. Except as provided
+6 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0387
+Working Draft
+0.3
+1 in subsection (b), the commission shall submit a
+2 report to the legislature on each of the
+3 following studies prior to the 2021 legislative
+4 session:
+5
+6 [LEVEL II FEASIBILITY STUDIES – DAMS AND
+7 RESERVOIRS]
+8 PROJECT LOCATION APPROPRIATION
+9 Big Wind River Storage
+10 Study, Phase II Fremont County $475,000
+11 Greybull Valley ID Storage Big Horn and Park
+12 Enlargement, Phase II Counties $500,000
+13 Little Wind River Storage
+14 Study, Phase II Fremont County $625,000
+15 New Fork Lake Dam Enlargement,
+16 Phase II Sublette County $450,000
+17 Stateline Dam Enlargement,
+18 Phase II Uinta County $300,0001
+19 West Fork Reservoir,
+20 Phase III Carbon County $6,220,000
+21 Total 2017 appropriation for Section 5 $8,420,000
+22 Total 2022 appropriation for Section 5 $150,000
+23 Footnotes:
+24
+25 (1) Funds from this appropriation shall not be expended until
+26 the water development commission has accepted the Level II,
+27 Phase I Meeks Cabin Dam Enlargement study.
+28
+29 (b) Funds not obligated prior to July 1,
+30 2027, for the Little Wind River Storage Study,
+31 Phase II study, and July 1, 2032 for the West
+32 Fork Reservoir, Phase III study, shall revert to
+33 water development account III. The commission
+34 shall submit a report to the legislature on each
+7 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0387
+Working Draft
+0.3
+1 of these studies prior to the 2026 legislative
+2 session.
+3
+4 Section 6. W.S. 41-2-119(a) is amended to read:
+5
+6 41-2-119. Groundwater studies.
+7
+8 (a) The Wyoming water development commission may
+9 grant not to exceed eight million eight hundred thousand
+10 dollars ($8,800,000.00) nine million eight hundred thousand
+11 dollars ($9,800,000.00) to incorporated cities and towns,
+12 water and sewer districts and improvement and service
+13 districts in Wyoming for exploration for and feasibility
+14 studies of the use of underground water for municipal and
+15 rural domestic purposes, not to exceed four hundred
+16 thousand dollars ($400,000.00) for any one (1) exploration
+17 or study. The grants shall be made from revenues from water
+18 development account I and those revenues are hereby so
+19 appropriated. Any city or town, water and sewer district or
+20 service and improvement district receiving a grant pursuant
+21 to this section shall provide at least twenty-five percent
+22 (25%) of the cost of the exploration or study from its own
+8 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0387
+Working Draft
+0.3
+1 funds. The commission shall adopt rules and regulations
+2 governing application procedures for the grants.
+3
+4 Section 7. This act is effective immediately upon
+5 completion of all acts necessary for a bill to become law
+6 as provided by Article 4, Section 8 of the Wyoming
+7 Constitution.
+8
+9 (END)
+9 [Bill Number]

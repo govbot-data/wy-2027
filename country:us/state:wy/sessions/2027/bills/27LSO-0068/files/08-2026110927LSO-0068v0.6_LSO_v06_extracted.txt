@@ -1,0 +1,158 @@
+Title: 
+Official Title: 
+Source: versions - LSO v0.6
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.6
+DRAFT ONLY
+NOT APPROVED FOR
+INTRODUCTION
+HOUSE BILL NO.
+Wyoming safe highways investment act.
+Sponsored by: Joint Transportation, Highways & Military
+Affairs Interim Committee
+A BILL
+for
+1 AN ACT relating to highways; providing for the
+2 construction, improvement and maintenance of highways as
+3 specified; authorizing the investment of state funds in
+4 transportation loans; providing a funding guarantee by
+5 modifying the distribution of revenues; providing for the
+6 transfer of funds; and providing for an effective date.
+7
+8 Be It Enacted by the Legislature of the State of Wyoming:
+9
+10 Section 1. W.S. 9-4-227 is created to read:
+11
+1 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.6
+1 9-4-227. Strategic investments and projects account
+2 highway construction loans; maximum amount; repayment.
+3
+4 (a) The state treasurer shall be authorized to invest
+5 not more than two hundred fifty million dollars
+6 ($250,000,000.00) from the permanent Wyoming mineral trust
+7 fund at any one (1) time to provide loans to the Wyoming
+8 department of transportation for purposes of funding the
+9 construction, improvement and maintenance of highway
+10 projects approved by the transportation commission. The
+11 authority to invest funds under this subsection shall
+12 remain in effect and shall not lapse. The aggregate
+13 principal amount of all loans outstanding to the department
+14 of transportation under this subsection shall not exceed
+15 two hundred fifty million dollars ($250,000,000.00) at any
+16 one (1) time.
+17
+18 (b) The interest rates on the loans authorized under
+19 subsection (a) of this section shall be at a fixed interest
+20 rate determined by the state treasurer to be reasonably
+21 commensurate with the rates of return of the asset class
+22 for which the monies would be otherwise invested but shall
+23 not exceed two and one-half percent (2.5%). The amounts
+2 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.6
+1 invested in loans under subsection (a) of this section
+2 shall be repaid as provided by subsection (e) of this
+3 section and upon repayment, shall be available for
+4 investment or reinvestment under subsection (a) of this
+5 section.
+6
+7 (c) Amounts invested in loans under subsection (a) of
+8 this section shall be public purpose investments for
+9 purposes of the Wyoming constitution and W.S. 9-4-715(n).
+10
+11 (d) In addition to the amounts invested in loans
+12 specified in subsection (a) of this section, the
+13 transportation commission shall direct any available
+14 federal funds to the construction, improvement and
+15 maintenance of highway projects approved by the
+16 transportation commission.
+17
+18 (e) Beginning on October 15, 2028 and on each October
+19 15 thereafter until all loans issued under this section and
+20 interest are repaid, the state auditor shall transfer funds
+21 in the amount specified in this subsection from any
+22 unexpended, unobligated funds within the strategic
+23 investments and projects account to the permanent Wyoming
+3 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.6
+1 mineral trust fund. The transfer required under this
+2 subsection shall be in accordance with all of the
+3 following:
+4
+5 (i) The amount transferred in any one (1) fiscal
+6 year under this subsection shall be the lesser of fifty
+7 million dollars ($50,000,000.00), the amount remaining to
+8 be repaid on all loans issued under this section, including
+9 interest on the amount of outstanding loans as determined
+10 by the state treasurer or the unobligated, unencumbered
+11 balance of the strategic investments and projects account;
+12
+13 (ii) In addition to the amount transferred under
+14 paragraph (i) of this subsection, if the amount remaining
+15 to be repaid on all loans issued under this section
+16 including interest on the amount of outstanding loans as
+17 determined by the state treasurer is more than the amount
+18 transferred from the strategic investments and projects
+19 account under paragraph (i) of this subsection but is less
+20 than fifty million dollars ($50,000,000.00), the state
+21 auditor shall transfer an amount equal to the difference
+22 from the legislative stabilization reserve account to the
+23 permanent Wyoming mineral trust fund;
+4 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.6
+1
+2 (iii) The state auditor shall cease transferring
+3 funds under this subsection when all loan amounts and
+4 interest are repaid.
+5
+6 Section 2. W.S. 9-4-715(n)(intro) is amended to read:
+7
+8 9-4-715. Permissible investments.
+9
+10 (n) The state treasurer shall not invest state funds
+11 for a specific public purpose authorized or directed by the
+12 legislature in excess of a total of one billion dollars
+13 ($1,000,000,000.00), excluding investments made pursuant to
+14 W.S. 37-5-406 or 37-5-605. By November 1 of each calendar
+15 year, the state treasurer, in consultation with the board,
+16 the Wyoming water development office, the Wyoming business
+17 council, the Wyoming department of transportation and the
+18 office of state lands and investments, shall provide a
+19 report to the select committee on capital financing and
+20 investments and the investment funds committee on all state
+21 funds invested for a specific public purpose authorized or
+22 directed by the legislature. The report shall include:
+23
+5 [Bill Number]
+
+2027 STATE OF WYOMING 27LSO-0068
+Working Draft
+0.6
+1 Section 3. This act is effective immediately upon
+2 completion of all acts necessary for a bill to become law
+3 as provided by Article 4, Section 8 of the Wyoming
+4 Constitution.
+5
+6 (END)
+7
+6 [Bill Number]
